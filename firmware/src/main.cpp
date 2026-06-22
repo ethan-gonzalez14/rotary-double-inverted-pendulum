@@ -1,18 +1,28 @@
 #include <Arduino.h>
 
-// put function declarations here:
-int myFunction(int, int);
+constexpr uint32_t kDtUs = 2000; // 2000 microseconds = 2 milliseconds
+uint32_t last = 0;
 
 void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
-}
+  uint32_t now = micros();
+if(now - last >= kDtUs) {
+    last += kDtUs;
+    //**************************
+    
 
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    //**************************
+  }
 }
