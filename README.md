@@ -1,1 +1,1 @@
-Repo for the customtriple inverted pendulum project
+A double inverted pendnulum on a rotating disk for faster acceleration without endstops, and custom encoders.
