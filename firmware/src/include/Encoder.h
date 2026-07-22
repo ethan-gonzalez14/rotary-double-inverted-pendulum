@@ -23,7 +23,7 @@ class Encoder
 
         uint8_t i2c_data[2];
 
-        uint16_t encoder_angle;
+        double encoder_angle;
 
     public:
         Encoder(int i2cEncoderChannel);

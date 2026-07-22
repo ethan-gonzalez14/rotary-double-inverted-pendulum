@@ -7,8 +7,8 @@ extern "C" void InitRDIP(void)
 
 extern "C" void RunRDIP(void)
 {
-    //printVal(enc1->GetEncoderAngle());
-
+    printVal(enc1->GetEncoderAngle());
+    //enc1->GetEncoderAngle();
     //HAL_GPIO_TogglePin(SLED.port, SLED.pin);
     //HAL_Delay(1000);
 }
