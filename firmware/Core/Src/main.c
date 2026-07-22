@@ -110,18 +110,15 @@ int main(void)
   }
   MX_TIM3_Init();
   /* USER CODE BEGIN 2 */
-
+  #include "Run.h"
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_2);
-    HAL_Delay(1000);
-
     /* USER CODE END WHILE */
-
+    RunRDIP();
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
