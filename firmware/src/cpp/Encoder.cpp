@@ -25,9 +25,12 @@ double Encoder::GetEncoderAngle()
     HAL_I2C_Mem_Read(hi2c, ENCODER_ADDRESS, LSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[1], 1, HAL_MAX_DELAY);
 
     //printVal(status == HAL_OK ? "OK\r\n" : "FAIL\r\n");
+    /*
+    printVal("0: ");
     printVal((double)i2c_data[0]);
+    printVal("\r\n1: ");
     printVal((double)i2c_data[1]);
-
+    */
     encoder_angle = (360.0 / 16384.0) * ((uint16_t)(i2c_data[0] << 6) | (uint16_t)(i2c_data[1] >> 2));
     
     return encoder_angle;
