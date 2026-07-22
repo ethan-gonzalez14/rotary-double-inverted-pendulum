@@ -25,9 +25,12 @@ class Encoder
 
         double encoder_angle;
 
+        double zero_offset;
+
     public:
         Encoder(int i2cEncoderChannel);
-        double GetEncoderAngle();
+        double GetAngle();
+        double SetZeroOffset();
     
 
 };
