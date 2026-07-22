@@ -1,7 +1,14 @@
 #include "Run.h"
 
-void RunRDIP(void)
+extern "C" void InitRDIP(void)
 {
-    HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_2);
-    HAL_Delay(1000);
+    enc1 = new Encoder(0);
+}
+
+extern "C" void RunRDIP(void)
+{
+    //printVal(enc1->GetEncoderAngle());
+
+    //HAL_GPIO_TogglePin(SLED.port, SLED.pin);
+    //HAL_Delay(1000);
 }
