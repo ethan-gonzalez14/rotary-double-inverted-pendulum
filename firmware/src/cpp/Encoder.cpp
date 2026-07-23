@@ -1,4 +1,5 @@
 #include "Encoder.h"
+#include <cmath>
 
 static const uint8_t MT6701_ADDRESS = 0x06;
 
@@ -18,28 +19,85 @@ Encoder::Encoder(int i2cEncoderChannel)
     }
 
     zero_offset = 0.0;
+    unwrap_prev_angle = 0.0;
+
+    prev_angle_inst_vel = 0.0;
+    prev_time_inst_vel = 0.0;
+
+    unwrapped_encoder_angle = 0.0;
+
+    SetZeroOffset();
 }
 
-double Encoder::GetAngle()
+float Encoder::CalculateRawAngle()
 {
     //Read the most significant and least significant registers, storing them in index 0 and 1 of 'i2c_data'
     HAL_I2C_Mem_Read(hi2c, ENCODER_ADDRESS, MSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[0], 1, HAL_MAX_DELAY);
     HAL_I2C_Mem_Read(hi2c, ENCODER_ADDRESS, LSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[1], 1, HAL_MAX_DELAY);
 
-    //printVal(status == HAL_OK ? "OK\r\n" : "FAIL\r\n");
-    /*
-    printVal("0: ");
-    printVal((double)i2c_data[0]);
-    printVal("\r\n1: ");
-    printVal((double)i2c_data[1]);
-    */
-    encoder_angle = (360.0 / 16384.0) * ((uint16_t)(i2c_data[0] << 6) | (uint16_t)(i2c_data[1] >> 2));
-    encoder_angle -= zero_offset;
-    return encoder_angle;
+    raw_encoder_angle = (360.0 / 16384.0) * ((uint16_t)(i2c_data[0] << 6) | (uint16_t)(i2c_data[1] >> 2));
+    return raw_encoder_angle;
+}
+float Encoder::CalculateWrappedAngle()
+{
+    float angle = GetRawAngle();
+    angle -= zero_offset;
+    wrapped_encoder_angle = std::fmod(360.0 + (std::fmod(angle, 360.0)), 360.0);
+    return wrapped_encoder_angle;
+}
+float Encoder::CalculateUnwrappedAngle()
+{
+    float angle = GetWrappedAngle();
+    unwrap_dtheta = angle - unwrap_prev_angle;
+    unwrap_prev_angle = angle;
+    if(unwrap_dtheta > 180.0)
+    {
+        unwrap_dtheta -= 360.0;
+    }
+    else if(unwrap_dtheta < -180.0)
+    {
+        unwrap_dtheta += 360.0;
+    }
+    unwrapped_encoder_angle += unwrap_dtheta;
+    return unwrapped_encoder_angle;
+}
+float Encoder::GetRawAngle()
+{
+    CalculateRawAngle();
+    return raw_encoder_angle;
+}
+float Encoder::GetWrappedAngle()
+{
+    CalculateWrappedAngle();
+    return wrapped_encoder_angle;
+}
+float Encoder::GetUnwrappedAngle()
+{
+    CalculateUnwrappedAngle();
+    return unwrapped_encoder_angle;
+}
+float Encoder::SetZeroOffset()
+{
+    CalculateRawAngle();
+    zero_offset = GetRawAngle();
+    return zero_offset;
+}
+float Encoder::CalculateVelocity() //instantaneous dtheta/dt
+{
+    /*  basic dtheta/dt velocity calculation    */
+    float angle = GetUnwrappedAngle();
+    float dtheta = angle - prev_angle_inst_vel;
+    float dt = HAL_GetTick() - prev_time_inst_vel;
+    encoder_velocity = dtheta / (dt / 1000.0);
+
+    prev_angle_inst_vel = angle;
+    prev_time_inst_vel = HAL_GetTick();
+
+    return encoder_velocity;
 }
 
-double Encoder::SetZeroOffset()
+float Encoder::GetVelocity()
 {
-    zero_offset = GetAngle();
-    return zero_offset;
+    CalculateVelocity();
+    return encoder_velocity;
 }

@@ -1,6 +1,10 @@
 #pragma once
 #include "main.h"
 
+const int ENC_VEL_SAMPLING_WINDOW_SIZE = 10; // how many dtheta/dt samples to take to calculate velocity;
+
+
+
 struct GPIOpin
 {
     GPIO_TypeDef* port;
@@ -18,3 +22,4 @@ namespace GPIO
     inline constexpr GPIOpin SCL_ENC2{GPIOA, GPIO_PIN_9};
     //
 }
+
