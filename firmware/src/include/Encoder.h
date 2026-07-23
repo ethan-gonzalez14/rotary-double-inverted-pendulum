@@ -23,14 +23,33 @@ class Encoder
 
         uint8_t i2c_data[2];
 
-        double encoder_angle;
+        float CalculateRawAngle();
+            float raw_encoder_angle;
 
-        double zero_offset;
+        float CalculateWrappedAngle();
+            float wrapped_encoder_angle;
+        
+        float CalculateUnwrappedAngle();
+            float unwrapped_encoder_angle;
+            float unwrap_dtheta;
+            float unwrap_prev_angle;
 
+        float CalculateVelocity();
+            float encoder_velocity;
+            float prev_angle_inst_vel;
+            float prev_time_inst_vel;
+
+
+        float zero_offset;
     public:
         Encoder(int i2cEncoderChannel);
-        double GetAngle();
-        double SetZeroOffset();
+
+        float GetRawAngle();
+        float GetWrappedAngle();
+        float GetUnwrappedAngle();
+
+        float SetZeroOffset();
+        float GetVelocity();
     
 
 };

@@ -3,7 +3,7 @@
 #include <cstring>
 #include <string>
 
-void printVal(double value);
+void printVal(float value);
 
 void printVal(const char* value);
 
