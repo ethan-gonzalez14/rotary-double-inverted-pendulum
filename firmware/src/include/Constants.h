@@ -1,7 +1,7 @@
 #pragma once
 #include "main.h"
 
-const uint8_t ENC_VEL_SAMPLING_WINDOW_SIZE = 10; // how many dtheta/dt samples to take to calculate velocity;
+const uint8_t ENC_VEL_SAMPLING_WINDOW_SIZE = 1; // how many dtheta/dt samples to take to calculate velocity;
 
 const uint16_t ENCODER_LOOP_TIME = 1; // 1ms = 1khz loop
 const uint16_t LOGGER_LOOP_TIME = 20; // 20ms = 50hz loop
