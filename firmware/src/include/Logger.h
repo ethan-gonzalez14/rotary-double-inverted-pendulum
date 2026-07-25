@@ -1,7 +1,4 @@
 #pragma once
-#include "usbd_cdc_if.h"
-#include <cstring>
-#include "Constants.h"
 
 namespace Logger
 {
