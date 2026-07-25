@@ -18,6 +18,9 @@ Encoder::Encoder(int i2cEncoderChannel)
         hi2c = &hi2c1; 
     }
 
+    current_tick = 0;
+    last_tick = 0;
+
     zero_offset = 0.0;
     unwrap_prev_angle = 0.0;
 
@@ -27,6 +30,22 @@ Encoder::Encoder(int i2cEncoderChannel)
     unwrapped_encoder_angle = 0.0;
 
     SetZeroOffset();
+}
+
+void Encoder::Service()
+{
+    current_tick = HAL_GetTick();
+
+    if(current_tick - last_tick >= ENCODER_LOOP_TIME)
+    {
+        last_tick = current_tick;
+        
+        CalculateRawAngle();
+        CalculateWrappedAngle();
+        CalculateUnwrappedAngle();
+        CalculateVelocity();
+        CalculateWindowVelocity();
+    }
 }
 
 float Encoder::CalculateRawAngle()
@@ -86,11 +105,11 @@ float Encoder::CalculateVelocity() //instantaneous dtheta/dt
 {
     float angle = GetUnwrappedAngle();
     float dtheta = angle - prev_angle_inst_vel;
-    float dt = HAL_GetTick() - prev_time_inst_vel;
+    float dt = current_tick - prev_time_inst_vel;
     encoder_velocity = dtheta / (dt / 1000.0);
 
     prev_angle_inst_vel = angle;
-    prev_time_inst_vel = HAL_GetTick();
+    prev_time_inst_vel = current_tick;
 
     return encoder_velocity; //good at higher speeds
 }
@@ -108,7 +127,7 @@ float Encoder::CalculateWindowVelocity()
     {
         dts[i] = dts[i+1];
     }
-    float current_time = HAL_GetTick();
+    float current_time = current_tick;
     dts[ENC_VEL_SAMPLING_WINDOW_SIZE - 1] = current_time;
     float dt = current_time - dts[0];
 
