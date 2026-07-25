@@ -9,7 +9,7 @@ namespace // Keep these variables private to the file without making a class
     uint32_t current_tick = 0;
     uint32_t last_tick = 0;    
     
-    std::string msg_queue = "";
+    std::string msg_buffer = "";
 }
 namespace Logger
 {
@@ -21,22 +21,21 @@ namespace Logger
         {
             last_tick = current_tick;
             
-
-            for(uint16_t i = 0; i < msg_queue.size(); i++)
+            if(!msg_buffer.empty())
             {
-                CDC_Transmit_FS(
-                    (uint8_t*)msg_queue.c_str(),
-                    msg_queue.length()
+                uint8_t status = CDC_Transmit_FS(
+                    (uint8_t*)msg_buffer.c_str(),
+                    msg_buffer.length()
                 );
             }
-            
-            //Clear to avoid reprinting when service() is called again but print isn't
-            msg_queue.clear();
+                //Clear to avoid reprinting when service() is called again but print isn't
+            msg_buffer.clear();
         }
     }
 }
 void printVal(float value)
 {
+    
     //Store integer and decimal parts separately to then concatenate 
     int valInt = (int)value;
 
@@ -47,10 +46,13 @@ void printVal(float value)
     char float_msg[32];
     snprintf(float_msg, sizeof(float_msg), "%d.%04d\r\n", valInt, valDec);  
 
-    msg_queue += float_msg;
+    if(msg_buffer.length() + strlen(float_msg) >= MAX_LOGGER_BUFFER_SIZE) return;
+    
+    msg_buffer += float_msg;
 }
 
 void printVal(const char* value)
 {
-    msg_queue += value;
+    if(msg_buffer.length() + strlen(value) >= MAX_LOGGER_BUFFER_SIZE) return;
+    msg_buffer += value;
 }
