@@ -3,6 +3,7 @@
 #include "Constants.h"
 #include "Logger.h"
 #include "Encoder.h"
+#include "Motor.h"
 
 using namespace GPIO;
 
@@ -16,6 +17,8 @@ void RunRDIP(void);
 void RunGetData(void);
 
 Encoder *enc1;
+
+Motor *motor;
 
 #ifdef __cplusplus
 }

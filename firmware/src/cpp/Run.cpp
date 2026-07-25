@@ -3,21 +3,34 @@
 extern "C" void InitRDIP(void)
 {
     enc1 = new Encoder(0);
-    enc1->SetZeroOffset();
+
+    motor = new Motor();
+
 }
-//need to add a service function and potentially a separate logger function
+#include "usbd_cdc_if.h"
+
 extern "C" void RunRDIP(void)   
-
-
 {
-    enc1->Service(); //Update internal values
+    //enc1->Service(); //Update internal values
+    
+    motor->Service();
     Logger::Service();
 
+    //if(HAL_GetTick() - last >= 100)
+    //{
+        //last = HAL_GetTick();
+
+        
+    //}
+
+    motor->SetVel(-180.0);
+
+    /*
     printVal("Unwrapped Angle:    ");
     printVal(enc1->GetUnwrappedAngle());
 
     printVal("Velocity: ");
     printVal(enc1->GetVelocity());
     HAL_GPIO_TogglePin(SLED.port, SLED.pin);
-
+    */
 }
