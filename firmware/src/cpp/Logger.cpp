@@ -1,13 +1,15 @@
 #include "Logger.h"
+#include "usbd_cdc_if.h"
+#include <cstring>
+#include <string>
+#include "Constants.h"
 
 namespace // Keep these variables private to the file without making a class
 {
     uint32_t current_tick = 0;
-    uint32_t last_tick = 0;
-
-    char float_msg[32];
-    char string_msg[32];
-
+    uint32_t last_tick = 0;    
+    
+    std::string msg_queue = "";
 }
 namespace Logger
 {
@@ -18,24 +20,18 @@ namespace Logger
         if(current_tick - last_tick >= LOGGER_LOOP_TIME)
         {
             last_tick = current_tick;
-            //
-            if(float_msg[0] != '\0')
+            
+
+            for(uint16_t i = 0; i < msg_queue.size(); i++)
             {
                 CDC_Transmit_FS(
-                    (uint8_t*)float_msg,
-                    strlen(float_msg)
+                    (uint8_t*)msg_queue.c_str(),
+                    msg_queue.length()
                 );
             }
-            if(float_msg[0] != '\0')
-            {
-                CDC_Transmit_FS(
-                    (uint8_t*)string_msg,
-                    strlen(string_msg)
-                );
-            }
-            //Clear the first element to avoid reprinting when service() is called again but print isn't
-            float_msg[0] = '\0';
-            string_msg[0] = '\0';
+            
+            //Clear to avoid reprinting when service() is called again but print isn't
+            msg_queue.clear();
         }
     }
 }
@@ -48,10 +44,13 @@ void printVal(float value)
     if (decPart < 0) decPart = -decPart;
     int valDec = (int)(decPart + 0.5);
 
+    char float_msg[32];
     snprintf(float_msg, sizeof(float_msg), "%d.%04d\r\n", valInt, valDec);  
+
+    msg_queue += float_msg;
 }
 
 void printVal(const char* value)
 {
-    std::strcpy(string_msg, value);
+    msg_queue += value;
 }
