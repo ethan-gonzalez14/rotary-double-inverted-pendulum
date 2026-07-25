@@ -10,6 +10,10 @@ extern "C" void RunRDIP(void)
 
 
 {
+    enc1->Service(); //Update internal values
+    Logger::Service();
+
+
     /*
     printVal("Unwrapped: ");
     printVal(enc1->GetUnwrappedAngle());
@@ -22,16 +26,16 @@ extern "C" void RunRDIP(void)
     //enc1->GetEncoderAngle();
     printVal("Unwrapped Angle:    ");
     printVal(enc1->GetUnwrappedAngle());
-    HAL_Delay(2);
+    //HAL_Delay(2);
 
     printVal("Velocity: ");
     printVal(enc1->GetVelocity());
     HAL_GPIO_TogglePin(SLED.port, SLED.pin);
-    HAL_Delay(2);
+    //HAL_Delay(2);
 
     printVal("Window Velocity: ");
     printVal(enc1->GetWindowVelocity());
     //HAL_GPIO_TogglePin(SLED.port, SLED.pin);
-    HAL_Delay(2);
+    //HAL_Delay(2);
 
 }

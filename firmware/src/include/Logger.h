@@ -1,7 +1,12 @@
 #pragma once
 #include "usbd_cdc_if.h"
 #include <cstring>
-#include <string>
+#include "Constants.h"
+
+namespace Logger
+{
+    void Service();
+}
 
 void printVal(float value);
 

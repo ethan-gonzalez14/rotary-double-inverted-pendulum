@@ -23,6 +23,9 @@ class Encoder
 
         uint8_t i2c_data[2];
 
+        uint32_t current_tick;
+        uint32_t last_tick;
+
         float CalculateRawAngle();
             float raw_encoder_angle;
 
@@ -47,6 +50,8 @@ class Encoder
         float zero_offset;
     public:
         Encoder(int i2cEncoderChannel);
+        
+        void Service();
 
         float GetRawAngle();
         float GetWrappedAngle();
