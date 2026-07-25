@@ -5,6 +5,11 @@ const uint8_t ENC_VEL_SAMPLING_WINDOW_SIZE = 1; // how many dtheta/dt samples to
 
 const uint16_t ENCODER_LOOP_TIME = 1; // 1ms = 1khz loop
 const uint16_t LOGGER_LOOP_TIME = 20; // 20ms = 50hz loop
+const uint16_t MOTOR_LOOP_TIME = 20; // 20ms = 50hz loop
+
+const uint16_t MAX_LOGGER_BUFFER_SIZE = 512;
+
+const uint16_t MOTOR_PWM_ARR = 5759;
 
 
 struct GPIOpin
@@ -22,6 +27,8 @@ namespace GPIO
     inline constexpr GPIOpin SCL_ENC1{GPIOA, GPIO_PIN_15};
     inline constexpr GPIOpin SDA_ENC2{GPIOF, GPIO_PIN_0};
     inline constexpr GPIOpin SCL_ENC2{GPIOA, GPIO_PIN_9};
-    //
+    //Motor pins
+    inline constexpr GPIOpin DIR_MOTOR{GPIOA, GPIO_PIN_3};
+
 }
 
