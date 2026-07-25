@@ -24,9 +24,6 @@ Encoder::Encoder(int i2cEncoderChannel)
     zero_offset = 0.0;
     unwrap_prev_angle = 0.0;
 
-    prev_angle_inst_vel = 0.0;
-    prev_time_inst_vel = 0.0;
-
     unwrapped_encoder_angle = 0.0;
 
     SetZeroOffset();
@@ -44,7 +41,6 @@ void Encoder::Service()
         CalculateWrappedAngle();
         CalculateUnwrappedAngle();
         CalculateVelocity();
-        CalculateWindowVelocity();
     }
 }
 
@@ -82,17 +78,14 @@ float Encoder::CalculateUnwrappedAngle()
 }
 float Encoder::GetRawAngle()
 {
-    CalculateRawAngle();
     return raw_encoder_angle;
 }
 float Encoder::GetWrappedAngle()
 {
-    CalculateWrappedAngle();
     return wrapped_encoder_angle;
 }
 float Encoder::GetUnwrappedAngle()
 {
-    CalculateUnwrappedAngle();
     return unwrapped_encoder_angle;
 }
 float Encoder::SetZeroOffset()
@@ -101,47 +94,29 @@ float Encoder::SetZeroOffset()
     zero_offset = GetRawAngle();
     return zero_offset;
 }
-float Encoder::CalculateVelocity() //instantaneous dtheta/dt
+float Encoder::CalculateVelocity()
 {
-    float angle = GetUnwrappedAngle();
-    float dtheta = angle - prev_angle_inst_vel;
-    float dt = current_tick - prev_time_inst_vel;
-    encoder_velocity = dtheta / (dt / 1000.0);
-
-    prev_angle_inst_vel = angle;
-    prev_time_inst_vel = current_tick;
-
-    return encoder_velocity; //good at higher speeds
-}
-float Encoder::CalculateWindowVelocity()
-{
-    for(int i = 0; i < ENC_VEL_SAMPLING_WINDOW_SIZE - 1; i++)
+    for(int i = 0; i < ENC_VEL_SAMPLING_WINDOW_SIZE; i++)
     {
         dthetas[i] = dthetas[i+1];
     }
     float current_angle = GetUnwrappedAngle();
-    dthetas[ENC_VEL_SAMPLING_WINDOW_SIZE - 1] = current_angle;
+    dthetas[ENC_VEL_SAMPLING_WINDOW_SIZE] = current_angle;
     float dtheta = current_angle - dthetas[0];
 
-    for(int i = 0; i < ENC_VEL_SAMPLING_WINDOW_SIZE - 1; i++)
+    for(int i = 0; i < ENC_VEL_SAMPLING_WINDOW_SIZE; i++)
     {
         dts[i] = dts[i+1];
     }
     float current_time = current_tick;
-    dts[ENC_VEL_SAMPLING_WINDOW_SIZE - 1] = current_time;
+    dts[ENC_VEL_SAMPLING_WINDOW_SIZE] = current_time;
     float dt = current_time - dts[0];
 
     if(dt <= 0.0) return 0.0;
-    encoder_window_velocity = dtheta / (dt / 1000.0);
-    return encoder_window_velocity; //good at slower speeds, but includes latency
+    encoder_velocity = dtheta / (dt / 1000.0);
+    return encoder_velocity; //good at slower speeds, but includes latency
 }
 float Encoder::GetVelocity()
 {
-    CalculateVelocity();
     return encoder_velocity;
-}
-float Encoder::GetWindowVelocity()
-{
-    CalculateWindowVelocity();
-    return encoder_window_velocity;
 }

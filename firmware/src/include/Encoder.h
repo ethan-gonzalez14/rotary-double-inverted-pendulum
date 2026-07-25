@@ -39,18 +39,13 @@ class Encoder
 
         float CalculateVelocity();
             float encoder_velocity;
-            float prev_angle_inst_vel;
-            float prev_time_inst_vel;
-
-        float CalculateWindowVelocity();
-            float encoder_window_velocity;
-            float dthetas[ENC_VEL_SAMPLING_WINDOW_SIZE] = {};
-            float dts[ENC_VEL_SAMPLING_WINDOW_SIZE] = {};
+            float dthetas[ENC_VEL_SAMPLING_WINDOW_SIZE + 1] = {};
+            float dts[ENC_VEL_SAMPLING_WINDOW_SIZE + 1] = {};
 
         float zero_offset;
     public:
         Encoder(int i2cEncoderChannel);
-        
+
         void Service();
 
         float GetRawAngle();
