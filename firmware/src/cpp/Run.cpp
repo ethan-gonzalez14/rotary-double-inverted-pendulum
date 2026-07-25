@@ -20,11 +20,18 @@ extern "C" void RunRDIP(void)
     */
 
     //enc1->GetEncoderAngle();
-    //printVal("Unwrapped Angle:    ");
-    //printVal(enc1->GetUnwrappedAngle());
-    //printVal("Velocity: ");
+    printVal("Unwrapped Angle:    ");
+    printVal(enc1->GetUnwrappedAngle());
+    HAL_Delay(2);
+
+    printVal("Velocity: ");
     printVal(enc1->GetVelocity());
     HAL_GPIO_TogglePin(SLED.port, SLED.pin);
-    
-    HAL_Delay(10);
+    HAL_Delay(2);
+
+    printVal("Window Velocity: ");
+    printVal(enc1->GetWindowVelocity());
+    //HAL_GPIO_TogglePin(SLED.port, SLED.pin);
+    HAL_Delay(2);
+
 }

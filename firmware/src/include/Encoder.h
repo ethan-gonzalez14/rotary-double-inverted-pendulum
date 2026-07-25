@@ -39,6 +39,10 @@ class Encoder
             float prev_angle_inst_vel;
             float prev_time_inst_vel;
 
+        float CalculateWindowVelocity();
+            float encoder_window_velocity;
+            float dthetas[ENC_VEL_SAMPLING_WINDOW_SIZE] = {};
+            float dts[ENC_VEL_SAMPLING_WINDOW_SIZE] = {};
 
         float zero_offset;
     public:
@@ -49,7 +53,9 @@ class Encoder
         float GetUnwrappedAngle();
 
         float SetZeroOffset();
+
         float GetVelocity();
+        float GetWindowVelocity();
     
 
 };
