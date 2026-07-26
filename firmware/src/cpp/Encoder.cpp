@@ -7,14 +7,10 @@ Encoder::Encoder(int i2cEncoderChannel)
 {
     if(i2cEncoderChannel == 1)
     {
-        enc_sda_pin = SDA_ENC2;
-        enc_scl_pin = SCL_ENC2;
         hi2c = &hi2c2;
     }
     else
     {
-        enc_sda_pin = SDA_ENC1;
-        enc_scl_pin = SCL_ENC1;
         hi2c = &hi2c1; 
     }
 

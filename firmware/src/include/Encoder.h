@@ -26,6 +26,8 @@ class Encoder
         uint32_t current_tick;
         uint32_t last_tick;
 
+        bool motor_enc;
+
         float CalculateRawAngle();
             float raw_encoder_angle;
 
