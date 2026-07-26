@@ -55,6 +55,8 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     src/cpp/Run.cpp
     src/cpp/Encoder.cpp
     src/cpp/Logger.cpp
+    src/cpp/Motor.cpp
+    src/cpp/MotorEncoder.cpp
 )
 
 # Add include paths

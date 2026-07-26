@@ -30,7 +30,6 @@ void Motor::Service()
             HAL_GPIO_WritePin(DIR_MOTOR.port, DIR_MOTOR.pin, GPIO_PIN_RESET);
         }
     }
-    pulse_value = 0.0;
 }
 
 void Motor::SetVel(float vel)

@@ -4,6 +4,7 @@
 #include "Logger.h"
 #include "Encoder.h"
 #include "Motor.h"
+#include "MotorEncoder.h"
 
 using namespace GPIO;
 

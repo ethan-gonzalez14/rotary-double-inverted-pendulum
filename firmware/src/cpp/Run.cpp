@@ -6,25 +6,20 @@ extern "C" void InitRDIP(void)
 
     motor = new Motor();
 
+    motorEncoder = new MotorEncoder();
 }
-#include "usbd_cdc_if.h"
 
 extern "C" void RunRDIP(void)   
 {
     //enc1->Service(); //Update internal values
     
     motor->Service();
+    motorEncoder->Service();
     Logger::Service();
 
-    //if(HAL_GetTick() - last >= 100)
-    //{
-        //last = HAL_GetTick();
-
-        
-    //}
-
-    motor->SetVel(-180.0);
-
+    motor->SetVel(360.0);
+    //printVal(HAL_GPIO_ReadPin(GPIOB, GPIO_PIN_1));
+    printVal(motorEncoder->GetSpeed());
     /*
     printVal("Unwrapped Angle:    ");
     printVal(enc1->GetUnwrappedAngle());
