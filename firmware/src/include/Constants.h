@@ -15,6 +15,8 @@ const uint16_t MOTOR_LOOP_TIME = 20; // 20ms = 50hz loop
 const uint16_t MOTOR_ENCODER_LOOP_TIME = 1; //
 const uint16_t MOTOR_ENCODER_VEL_SAMPLING_WINDOW_SIZE = 8; //
 
+const uint16_t CONTROL_SYSTEM_LOOP_TIME = 20;
+
 
 struct GPIOpin
 {
@@ -33,6 +35,8 @@ namespace GPIO
     inline constexpr GPIOpin SCL_ENC2{GPIOA, GPIO_PIN_9};
     //Motor pins
     inline constexpr GPIOpin DIR_MOTOR{GPIOA, GPIO_PIN_3};
-
+    //Input
+    inline constexpr GPIOpin BTN1{GPIOB, GPIO_PIN_11};
+    inline constexpr GPIOpin BTN2{GPIOB, GPIO_PIN_12};
 }
 

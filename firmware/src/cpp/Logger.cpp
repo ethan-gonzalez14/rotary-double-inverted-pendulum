@@ -23,7 +23,7 @@ namespace Logger
             
             if(!msg_buffer.empty())
             {
-                uint8_t status = CDC_Transmit_FS(
+                CDC_Transmit_FS(
                     (uint8_t*)msg_buffer.c_str(),
                     msg_buffer.length()
                 );
