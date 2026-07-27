@@ -6,6 +6,8 @@
 #include "Motor.h"
 #include "MotorEncoder.h"
 
+#include "Control.h"
+
 using namespace GPIO;
 
 //C++ and C compatibility 
@@ -15,11 +17,10 @@ extern "C" {
 
 void InitRDIP(void);
 void RunRDIP(void);
-void RunGetData(void);
 
-Encoder *enc1;
+bool ready;
 
-Motor *motor;
+Control *rdip;
 
 #ifdef __cplusplus
 }

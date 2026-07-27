@@ -2,24 +2,43 @@
 
 extern "C" void InitRDIP(void)
 {
-    enc1 = new Encoder(0);
+    rdip = new Control();
 
-    motor = new Motor();
-
-    motorEncoder = new MotorEncoder();
+    ready = 0;
 }
 
 extern "C" void RunRDIP(void)   
 {
-    //enc1->Service(); //Update internal values
-    
-    motor->Service();
-    motorEncoder->Service();
+    rdip->Service();
+    //motor->Service();
+    //encoder->Service();
+    //motorEncoder->Service();
     Logger::Service();
 
-    motor->SetVel(360.0);
-    //printVal(HAL_GPIO_ReadPin(GPIOB, GPIO_PIN_1));
-    printVal(motorEncoder->GetSpeed());
+    while(HAL_GPIO_ReadPin(BTN2.port, BTN2.pin) != GPIO_PIN_RESET && !ready){ Logger::Service(); printVal("Press button #2 to start\r\n"); } // Don't start until input is received 
+    ready = 1;
+    
+
+
+    
+
+    
+    rdip->BalanceSinglePendulum();
+
+    if(HAL_GPIO_ReadPin(BTN1.port, BTN1.pin) == GPIO_PIN_RESET)
+    {
+        HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_SET);
+    }
+    else if (HAL_GPIO_ReadPin(BTN2.port, BTN2.pin) == GPIO_PIN_RESET)
+    {
+        HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_SET);
+    }
+    else
+    {
+        HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_RESET);
+    }
+    
+    //printVal("works!");
     /*
     printVal("Unwrapped Angle:    ");
     printVal(enc1->GetUnwrappedAngle());

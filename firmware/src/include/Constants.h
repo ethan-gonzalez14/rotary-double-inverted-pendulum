@@ -3,7 +3,7 @@
 
 const uint32_t CLOCK_FREQUENCY = 144e6;
 
-const uint8_t ENC_VEL_SAMPLING_WINDOW_SIZE = 1; // how many dtheta/dt samples to take to calculate velocity
+const uint8_t ENC_VEL_SAMPLING_WINDOW_SIZE = 8; // how many dtheta/dt samples to take to calculate velocity
 const uint16_t ENCODER_LOOP_TIME = 1; // 1ms = 1khz loop
 
 const uint16_t LOGGER_LOOP_TIME = 20; // 20ms = 50hz loop
@@ -15,7 +15,7 @@ const uint16_t MOTOR_LOOP_TIME = 20; // 20ms = 50hz loop
 const uint16_t MOTOR_ENCODER_LOOP_TIME = 1; //
 const uint16_t MOTOR_ENCODER_VEL_SAMPLING_WINDOW_SIZE = 8; //
 
-const uint16_t CONTROL_SYSTEM_LOOP_TIME = 20;
+const uint16_t CONTROL_SYSTEM_LOOP_TIME = 2;
 
 
 struct GPIOpin
