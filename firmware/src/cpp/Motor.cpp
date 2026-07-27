@@ -11,6 +11,8 @@ Motor::Motor()
     pulse_value = 0.0;
     motor_dir = 0;
 
+    TIM2 -> CCR1 = pulse_value; // initial speed = 0
+
 }
 
 void Motor::Service()

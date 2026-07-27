@@ -15,14 +15,17 @@ class ControlMath
 
             float PI_error;
             float PI_error_integral;
+            float PI_INT_LIM;
 
             float PI_cmd;
 
     public:
         ControlMath();
 
+        static void Limit(float &val, float min, float max);
+
         float GetPI(float target, float current);
-        void SetInitPI(float K, float TAU);
+        void SetInitPI(float K, float TAU, float INT_LIM);
 
 
 
