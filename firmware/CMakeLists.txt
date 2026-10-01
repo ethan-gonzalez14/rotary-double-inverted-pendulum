@@ -57,6 +57,10 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     src/cpp/Logger.cpp
     src/cpp/Motor.cpp
     src/cpp/MotorEncoder.cpp
+    src/cpp/ControlMath.cpp
+    src/cpp/Control.cpp
+    FATFS/Target/user_diskio_spi.c
+
 )
 
 # Add include paths

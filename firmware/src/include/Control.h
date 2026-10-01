@@ -9,9 +9,6 @@
 class Control
 {
     private:
-        Encoder *enc1;
-
-        Motor *motor;
 
         ControlMath *piVel;
         ControlMath *piPos;
@@ -19,10 +16,17 @@ class Control
         uint32_t current_tick;
 
         uint32_t last_tick;
+
+        float err_int;
     public:
         Control();
+
+        Encoder *enc1;
+
+        Motor *motor;
+
         void Service();
-        
+
         void BalanceSinglePendulum();
 
 };

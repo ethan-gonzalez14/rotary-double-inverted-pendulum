@@ -4,6 +4,11 @@
 #include <string>
 #include "Constants.h"
 
+extern "C" int _write(int file, char *ptr, int len) //printf debugging 
+{
+    CDC_Transmit_FS((uint8_t *)ptr, len);
+    return len;
+}
 namespace // Keep these variables private to the file without making a class
 {
     uint32_t current_tick = 0;
