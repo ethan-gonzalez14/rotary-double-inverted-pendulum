@@ -11,25 +11,26 @@ extern "C" {
 class MotorEncoder
 {
     private:
-        uint32_t current_tick;
-        uint32_t last_tick;
+        static uint32_t current_tick;
+        static uint32_t last_tick;
 
-        uint16_t ticks_period;
-        uint16_t last_input_capture;
+        static volatile uint16_t ticks_period;
+        static volatile uint16_t current_input_capture;
+        static volatile uint16_t last_input_capture;
 
-        void CalculateSpeed();
+        static void CalculateSpeed();
 
-        float encoder_frequency;
+        static volatile float encoder_frequency;
 
-        float motor_speed;
+        static float motor_speed;
         
     public:
-        MotorEncoder();
+        static void Init();
+
+        static void Service();
+        static void CaptureCallback(TIM_HandleTypeDef *htim);
         
-        void Service();
-        void CaptureCallback(TIM_HandleTypeDef *htim);
-        
-        float GetSpeed();
+        static float GetSpeed();
 };
 
 extern MotorEncoder* motorEncoder;

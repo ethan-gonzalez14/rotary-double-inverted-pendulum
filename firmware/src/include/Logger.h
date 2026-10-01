@@ -1,4 +1,7 @@
 #pragma once
+#include <stdio.h>
+
+extern "C" int _write(int file, char *ptr, int len); //printf debugging
 
 namespace Logger
 {

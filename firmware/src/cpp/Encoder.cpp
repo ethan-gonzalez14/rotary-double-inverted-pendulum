@@ -43,8 +43,8 @@ void Encoder::Service()
 float Encoder::CalculateRawAngle()
 {
     //Read the most significant and least significant registers, storing them in index 0 and 1 of 'i2c_data'
-    HAL_I2C_Mem_Read(hi2c, ENCODER_ADDRESS, MSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[0], 1, HAL_MAX_DELAY);
-    HAL_I2C_Mem_Read(hi2c, ENCODER_ADDRESS, LSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[1], 1, HAL_MAX_DELAY);
+    HAL_I2C_Mem_Read(hi2c, ENCODER_ADDRESS, MSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[0], 1, 1);
+    HAL_I2C_Mem_Read(hi2c, ENCODER_ADDRESS, LSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[1], 1, 1);
 
     raw_encoder_angle = (360.0 / 16384.0) * ((uint16_t)(i2c_data[0] << 6) | (uint16_t)(i2c_data[1] >> 2));
     return raw_encoder_angle;
@@ -110,7 +110,7 @@ float Encoder::CalculateVelocity()
 
     if(dt <= 0.0) return 0.0;
     encoder_velocity = dtheta / (dt / 1000.0);
-    return encoder_velocity; //good at slower speeds, but includes latency
+    return encoder_velocity; 
 }
 float Encoder::GetVelocity()
 {

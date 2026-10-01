@@ -22,6 +22,9 @@ bool ready;
 
 Control *rdip;
 
+uint32_t m_time;
+
+
 #ifdef __cplusplus
 }
 #endif
