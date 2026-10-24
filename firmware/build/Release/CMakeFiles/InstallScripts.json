@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/build/Release/cmake_install.cmake",
+		"C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/build/Release/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

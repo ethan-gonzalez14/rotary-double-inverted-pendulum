@@ -32,6 +32,7 @@ extern "C" {
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 
+
 /* USER CODE END Includes */
 
 /* Exported types ------------------------------------------------------------*/
@@ -63,6 +64,8 @@ void Error_Handler(void);
 #define GPIO1_GPIO_Port GPIOA
 #define GPIO2_Pin GPIO_PIN_1
 #define GPIO2_GPIO_Port GPIOA
+#define STATUS_LED_Pin GPIO_PIN_3
+#define STATUS_LED_GPIO_Port GPIOA
 
 /* USER CODE BEGIN Private defines */
 

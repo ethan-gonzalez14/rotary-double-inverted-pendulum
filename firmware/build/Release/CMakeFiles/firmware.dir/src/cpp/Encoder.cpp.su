@@ -1,0 +1,11 @@
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:43:7:float Encoder::CalculateRawAngle()	32	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:52:7:float Encoder::CalculateWrappedAngle()	16	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:59:7:float Encoder::CalculateUnwrappedAngle()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:75:7:float Encoder::GetRawAngle()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:79:7:float Encoder::GetWrappedAngle()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:83:7:float Encoder::GetUnwrappedAngle()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:87:7:float Encoder::SetZeroOffset()	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:6:1:Encoder::Encoder(int)	16	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:93:7:float Encoder::CalculateVelocity()	32	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:28:6:void Encoder::Service()	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Encoder.cpp:115:7:float Encoder::GetVelocity()	0	static
