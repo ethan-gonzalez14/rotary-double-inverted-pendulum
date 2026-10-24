@@ -1,0 +1,4 @@
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/ControlMath.cpp:3:1:ControlMath::ControlMath()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/ControlMath.cpp:17:6:static void ControlMath::Limit(float&, float, float)	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/ControlMath.cpp:37:7:float ControlMath::GetPI(float, float)	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/ControlMath.cpp:45:6:void ControlMath::SetInitPI(float, float, float)	0	static

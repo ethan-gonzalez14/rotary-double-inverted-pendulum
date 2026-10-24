@@ -1,0 +1,6 @@
+C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/arm-none-eabi/include/c++/15.3.1/bits/basic_string.h:1580:7:std::__cxx11::basic_string<_CharT, _Traits, _Alloc>& std::__cxx11::basic_string<_CharT, _Traits, _Alloc>::append(const _CharT*) [with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>]	16	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Logger.cpp:7:16:int _write(int, char*, int)	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Logger.cpp:21:10:void Logger::Service()	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Logger.cpp:41:6:void printVal(float)	56	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Logger.cpp:59:6:void printVal(const char*)	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/double-rotary-inverted-pendulum/firmware/src/cpp/Logger.cpp:63:1:cpp)	8	static

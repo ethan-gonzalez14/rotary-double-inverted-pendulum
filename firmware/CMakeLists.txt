@@ -35,7 +35,8 @@ message("Build type: " ${CMAKE_BUILD_TYPE})
 enable_language(C CXX ASM)
 
 # Create an executable object type
-add_executable(${CMAKE_PROJECT_NAME})
+add_executable(${CMAKE_PROJECT_NAME}
+    src/cpp/FOC.cpp)
 
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)
@@ -59,8 +60,8 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     src/cpp/MotorEncoder.cpp
     src/cpp/ControlMath.cpp
     src/cpp/Control.cpp
-    FATFS/Target/user_diskio_spi.c
 
+    src/cpp/pwm_output.cpp
 )
 
 # Add include paths
