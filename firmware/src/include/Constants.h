@@ -10,7 +10,7 @@ const uint32_t CLOCK_FREQ = 144e6;
 /*
 
 */
-
+const float V_DC = 24.0f;
 
 const uint8_t ENC_VEL_SAMPLING_WINDOW_SIZE = 5; // how many dtheta/dt samples to take to calculate velocity
 const uint16_t ENCODER_LOOP_TIME = 1; // 1ms = 1khz loop
@@ -31,6 +31,7 @@ const uint16_t CONTROL_SYSTEM_LOOP_TIME = 5;
 */
 
 const float M_PI = 3.14159265358979323846f;
+const float DEG2RAD = M_PI / 180.0f;
 
 
 /*
