@@ -1,1 +1,1 @@
-A double inverted pendnulum on a rotating disk for faster acceleration without endstops, and custom encoders.
+This branch includes the PWM driver and FOC algorithm, which have not yet been tested.
