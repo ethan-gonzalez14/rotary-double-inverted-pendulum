@@ -2,25 +2,17 @@
 #include <math.h>
 extern "C" void InitRDIP(void)
 {
-    HAL_Delay(5000);
+    //HAL_Delay(5000);
     //ready = 0;    
-    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_3, GPIO_PIN_SET);
+    //HAL_GPIO_WritePin(GPIOA, GPIO_PIN_3, GPIO_PIN_SET);
 
     //MotorEncoder::Init();
 Logger::Service();
-m_time = 0.0f;
+//m_time = 0.0f;
 }
 extern "C" void RunRDIP(void)   
 {
-    if(HAL_GPIO_ReadPin(GPIOE, GPIO_PIN_2) == GPIO_PIN_RESET)
-    {
-        HAL_GPIO_WritePin(GPIOA, GPIO_PIN_3, GPIO_PIN_SET);
-        //HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_3);
-    }
-    else
-    {
-    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_3, GPIO_PIN_SET);
-    }    //HAL_Delay(1000);
+    
     //motor->Service();
     
     //motorEncoder->Service();
@@ -53,8 +45,22 @@ extern "C" void RunRDIP(void)
 
     printVal("Velocity: ");
     printVal(enc1->GetVelocity());
-    HAL_GPIO_TogglePin(SLED.port, SLED.pin);
     */
-
-
+    //HAL_GPIO_TogglePin(SLED.port, SLED.pin);
+    
+    
+    if(HAL_GPIO_ReadPin(GPIOE, GPIO_PIN_2) == GPIO_PIN_RESET)
+    {
+        HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_RESET);
+        //HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_3);
+        printVal("Button Pressed\r\n");
+    }
+    else
+    {
+        HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_SET);
+        printVal("Button Released\r\n");
+    }    
+    HAL_Delay(100);
+    
+    Logger::Service();
 }

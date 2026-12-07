@@ -59,7 +59,6 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     src/cpp/MotorEncoder.cpp
     src/cpp/ControlMath.cpp
     src/cpp/Control.cpp
-    FATFS/Target/user_diskio_spi.c
 
 )
 

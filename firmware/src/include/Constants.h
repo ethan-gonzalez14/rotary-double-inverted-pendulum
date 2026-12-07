@@ -27,7 +27,7 @@ struct GPIOpin
 namespace GPIO
 {
     //Status LED
-    inline constexpr GPIOpin SLED{GPIOA, GPIO_PIN_2};
+    inline constexpr GPIOpin SLED{GPIOA, GPIO_PIN_3};
     //MT6701 encoder I2C pins
     inline constexpr GPIOpin SDA_ENC1{GPIOB, GPIO_PIN_9};
     inline constexpr GPIOpin SCL_ENC1{GPIOA, GPIO_PIN_15};

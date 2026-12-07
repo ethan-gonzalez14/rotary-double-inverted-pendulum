@@ -1,1 +1,0 @@
-A double inverted pendnulum on a rotating disk for faster acceleration without endstops, and custom encoders.
