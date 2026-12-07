@@ -62,5 +62,4 @@ extern "C" void RunRDIP(void)
     }    
     HAL_Delay(100);
     
-    Logger::Service();
 }

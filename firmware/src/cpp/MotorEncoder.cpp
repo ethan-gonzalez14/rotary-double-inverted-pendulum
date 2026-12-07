@@ -54,7 +54,7 @@ void MotorEncoder::CaptureCallback(TIM_HandleTypeDef *htim)
             last_input_capture = current_input_capture;
             
             if(ticks_period <= 0) return;
-            encoder_frequency = (CLOCK_FREQUENCY / 144.0) / (float)ticks_period;
+            encoder_frequency = (CLOCK_FREQ / 144.0) / (float)ticks_period;
         }
     }
 }

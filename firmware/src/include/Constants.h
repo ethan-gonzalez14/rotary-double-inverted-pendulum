@@ -1,5 +1,6 @@
 #pragma once
 #include "main.h"
+#include <cmath>
 
 /*
  * System Constants
@@ -29,8 +30,6 @@ const uint16_t CONTROL_SYSTEM_LOOP_TIME = 5;
 /*
 * Math
 */
-
-const float M_PI = 3.14159265358979323846f;
 const float DEG2RAD = M_PI / 180.0f;
 
 

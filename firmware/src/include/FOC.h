@@ -1,7 +1,9 @@
 #pragma once
-
+#include <cmath>
 #include "Constants.h"
 #include "pwm_output.h"
+
+extern TIM_HandleTypeDef htim1;
 
 extern "C"
 {

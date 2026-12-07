@@ -1,0 +1,6 @@
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MotorEncoder.cpp:13:6:static void MotorEncoder::Init()	16	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MotorEncoder.cpp:28:6:static void MotorEncoder::Service()	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MotorEncoder.cpp:40:17:void HAL_TIM_IC_CaptureCallback(TIM_HandleTypeDef*)	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MotorEncoder.cpp:45:6:static void MotorEncoder::CaptureCallback(TIM_HandleTypeDef*)	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MotorEncoder.cpp:62:6:static void MotorEncoder::CalculateSpeed()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MotorEncoder.cpp:68:7:static float MotorEncoder::GetSpeed()	0	static

@@ -70,9 +70,9 @@ target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
 )
 
 # Add project symbols (macros)
-target_compile_definitions(${CMAKE_PROJECT_NAME} PRIVATE
-    -Ofast             
-    -fno-math-errno 
+target_compile_options(${CMAKE_PROJECT_NAME} PRIVATE
+    -Ofast
+    -fno-math-errno
 )
 
 # Remove wrong libob.a library dependency when using cpp files
