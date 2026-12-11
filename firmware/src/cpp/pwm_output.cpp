@@ -15,10 +15,10 @@ void pwm_output::Init(TIM_HandleTypeDef* timer)
 
     printVal(HAL_TIM_PWM_Start(htim, TIM_CHANNEL_1));
     printVal(HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_1));
-    //printVal(HAL_TIM_PWM_Start(htim, TIM_CHANNEL_2));
-    //printVal(HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_2));
-    //printVal(HAL_TIM_PWM_Start(htim, TIM_CHANNEL_3));
-    //printVal(HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_3));
+    printVal(HAL_TIM_PWM_Start(htim, TIM_CHANNEL_2));
+    printVal(HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_2));
+    printVal(HAL_TIM_PWM_Start(htim, TIM_CHANNEL_3));
+    printVal(HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_3));
 }
 
 void pwm_output::SetDutyCycle(uint8_t channel, float duty_cycle)
@@ -37,10 +37,10 @@ void pwm_output::SetDutyCycle(uint8_t channel, float duty_cycle)
             htim->Instance->CCR1 = pulse_ccr;
             break;
         case 2:
-            //htim->Instance->CCR2 = pulse_ccr;
+            htim->Instance->CCR2 = pulse_ccr;
             break;
         case 3:
-            //htim->Instance->CCR3 = pulse_ccr;
+            htim->Instance->CCR3 = pulse_ccr;
             break;
         default:
             printVal("Invalid PWM channel number!");

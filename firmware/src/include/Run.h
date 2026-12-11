@@ -22,7 +22,10 @@ Control *rdip;
 uint32_t m_time;
 
 MT6701 motorEncoder(0);
+uint32_t lastUpdate;
+float angle = 0.0f;
 
+const float amplitude = 0.05f;
 #ifdef __cplusplus
 }
 #endif
