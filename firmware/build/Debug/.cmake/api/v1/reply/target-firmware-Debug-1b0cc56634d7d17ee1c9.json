@@ -36,7 +36,7 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 45,
+				"line" : 46,
 				"parent" : 0
 			},
 			{
@@ -51,19 +51,19 @@
 			{
 				"command" : 2,
 				"file" : 0,
-				"line" : 82,
+				"line" : 81,
 				"parent" : 0
 			},
 			{
 				"command" : 3,
 				"file" : 0,
-				"line" : 73,
+				"line" : 72,
 				"parent" : 0
 			},
 			{
 				"command" : 4,
 				"file" : 0,
-				"line" : 68,
+				"line" : 67,
 				"parent" : 0
 			},
 			{
@@ -75,7 +75,7 @@
 			{
 				"command" : 5,
 				"file" : 0,
-				"line" : 55,
+				"line" : 56,
 				"parent" : 0
 			}
 		]
@@ -187,14 +187,11 @@
 			"sourceIndexes" : 
 			[
 				0,
-				11,
+				1,
 				12,
 				13,
 				14,
-				15,
-				16,
-				17,
-				18
+				15
 			]
 		},
 		{
@@ -281,7 +278,6 @@
 			},
 			"sourceIndexes" : 
 			[
-				1,
 				2,
 				3,
 				4,
@@ -289,7 +285,8 @@
 				6,
 				7,
 				8,
-				9
+				9,
+				10
 			]
 		},
 		{
@@ -368,7 +365,7 @@
 			"language" : "ASM",
 			"sourceIndexes" : 
 			[
-				10
+				11
 			]
 		}
 	],
@@ -456,27 +453,27 @@
 				7,
 				8,
 				9,
-				11,
+				10,
 				12,
 				13,
 				14,
-				15,
-				16,
-				17,
-				18
+				15
 			]
 		},
 		{
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				10
+				11
 			]
 		},
 		{
 			"name" : "Object Libraries",
 			"sourceIndexes" : 
 			[
+				16,
+				17,
+				18,
 				19,
 				20,
 				21,
@@ -503,10 +500,7 @@
 				42,
 				43,
 				44,
-				45,
-				46,
-				47,
-				48
+				45
 			]
 		}
 	],
@@ -516,6 +510,12 @@
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
 			"path" : "src/cpp/FOC.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/cpp/MT6701.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
@@ -587,31 +587,7 @@
 		{
 			"backtrace" : 9,
 			"compileGroupIndex" : 0,
-			"path" : "src/cpp/Encoder.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 9,
-			"compileGroupIndex" : 0,
 			"path" : "src/cpp/Logger.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 9,
-			"compileGroupIndex" : 0,
-			"path" : "src/cpp/Motor.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 9,
-			"compileGroupIndex" : 0,
-			"path" : "src/cpp/MotorEncoder.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 9,
-			"compileGroupIndex" : 0,
-			"path" : "src/cpp/ControlMath.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{

@@ -36,7 +36,8 @@ enable_language(C CXX ASM)
 
 # Create an executable object type
 add_executable(${CMAKE_PROJECT_NAME}
-    src/cpp/FOC.cpp)
+    src/cpp/FOC.cpp
+    src/cpp/MT6701.cpp)
 
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)
@@ -54,13 +55,11 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     src/cpp/Run.cpp
-    src/cpp/Encoder.cpp
     src/cpp/Logger.cpp
-    src/cpp/Motor.cpp
-    src/cpp/MotorEncoder.cpp
-    src/cpp/ControlMath.cpp
+    #src/cpp/ControlMath.cpp
+    src/cpp/MT6701.cpp
     src/cpp/Control.cpp
-
+    src/cpp/FOC.cpp
     src/cpp/pwm_output.cpp
 )
 

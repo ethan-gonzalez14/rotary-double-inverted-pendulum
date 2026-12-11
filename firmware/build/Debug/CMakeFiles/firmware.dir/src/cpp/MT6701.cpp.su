@@ -1,0 +1,11 @@
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:6:1:MT6701::MT6701(int)	24	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:51:7:float MT6701::CalculateRawAngle()	24	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:36:6:void MT6701::Service()	32	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:84:7:float MT6701::CalculateWrappedAngle()	16	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:91:7:float MT6701::CalculateUnwrappedAngle()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:107:7:float MT6701::GetRawAngle()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:111:7:float MT6701::GetWrappedAngle()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:115:7:float MT6701::GetUnwrappedAngle()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:119:7:float MT6701::SetZeroOffset()	24	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:125:7:float MT6701::CalculateVelocity()	32	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/MT6701.cpp:147:7:float MT6701::GetVelocity()	0	static

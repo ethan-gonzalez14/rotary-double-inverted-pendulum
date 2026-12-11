@@ -2,10 +2,7 @@
 
 #include "Constants.h"
 #include "Logger.h"
-#include "Encoder.h"
-#include "Motor.h"
-#include "MotorEncoder.h"
-
+#include "MT6701.h"
 #include "Control.h"
 
 using namespace GPIO;
@@ -24,6 +21,7 @@ Control *rdip;
 
 uint32_t m_time;
 
+MT6701 motorEncoder(0);
 
 #ifdef __cplusplus
 }

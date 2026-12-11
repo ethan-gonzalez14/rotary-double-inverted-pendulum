@@ -1,8 +1,16 @@
 #include "Run.h"
 #include <math.h>
+#include "pwm_output.h"
+
+extern TIM_HandleTypeDef htim1;
+extern SPI_HandleTypeDef hspi2;
+
 extern "C" void InitRDIP(void)
 {
-    //HAL_Delay(5000);
+    HAL_Delay(5000);
+
+    pwm_output::Init(&htim1);
+
     //ready = 0;    
     //HAL_GPIO_WritePin(GPIOA, GPIO_PIN_3, GPIO_PIN_SET);
 
@@ -53,13 +61,18 @@ extern "C" void RunRDIP(void)
     {
         HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_RESET);
         //HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_3);
-        printVal("Button Pressed\r\n");
+        //printVal("Button Pressed & PWM\r\n");
+        pwm_output::SetDutyCycle(1, 0.05f);
     }
     else
     {
         HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_SET);
+        pwm_output::SetDutyCycle(1, 0.0f);
         printVal("Button Released\r\n");
     }    
+    motorEncoder.Service();
+    printVal("Motor Encoder Angle:    ");
+    printVal(motorEncoder.GetRawAngle());
     HAL_Delay(100);
     
 }

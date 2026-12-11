@@ -2,9 +2,6 @@
 #include "main.h"
 #include "ControlMath.h"
 #include "Logger.h"
-#include "Encoder.h"
-#include "Motor.h"
-#include "MotorEncoder.h"
 
 class Control
 {
@@ -21,9 +18,8 @@ class Control
     public:
         Control();
 
-        Encoder *enc1;
 
-        Motor *motor;
+        //Motor *motor;
 
         void Service();
 

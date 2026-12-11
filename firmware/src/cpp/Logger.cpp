@@ -26,15 +26,16 @@ namespace Logger
         {
             last_tick = current_tick;
             
-            if(!msg_buffer.empty())
+            uint8_t result = CDC_Transmit_FS(
+            (uint8_t*)msg_buffer.c_str(),
+            msg_buffer.length() 
+            );
+
+            if (result == USBD_OK)
             {
-                CDC_Transmit_FS(
-                    (uint8_t*)msg_buffer.c_str(),
-                    msg_buffer.length()
-                );
+                msg_buffer.clear();
             }
-                //Clear to avoid reprinting when service() is called again but print isn't
-            msg_buffer.clear();
+            //Clear to avoid reprinting when service() is called again but print isn't
         }
     }
 }

@@ -3,12 +3,12 @@
 
 Control::Control()
 {
-    enc1 = new Encoder(0);
+    //enc1 = new Encoder(0);
 
-    motor = new Motor();
-    motor->SetVel(0.0);
+    //motor = new Motor();
+    //motor->SetVel(0.0);
 
-    enc1->SetZeroOffset();
+    //enc1->SetZeroOffset();
     //motorEncoder = new MotorEncoder();
 
     piVel = new ControlMath();
@@ -37,15 +37,15 @@ void Control::BalanceSinglePendulum()
     {
         last_tick = current_tick;
 
-    float current_vel = enc1->GetVelocity();
-    float current_pos = enc1->GetWrappedAngle();
+    float current_vel = 0.0;//enc1->GetVelocity();
+    float current_pos = 0.0;//enc1->GetWrappedAngle();
     
     //printVal("EncVel:   ");
-    printVal(current_vel);
+    //printVal(current_vel);
     //printVal("EncPos:   ");
     //printVal(current_pos);
     
-    float vel_goal = piPos->GetPI(180.0, current_pos);
+    float vel_goal = 0.0;//piPos->GetPI(180.0, current_pos);
     ControlMath::Limit(vel_goal, -270.0, 270.0);
     //printVal("VelGoal:  ");
     //printVal(vel_goal);
@@ -70,6 +70,6 @@ void Control::BalanceSinglePendulum()
     //printVal(motor_cmd);
 
     
-    motor->SetVel(motor_cmd);
+    //motor->SetVel(motor_cmd);
     }
 }

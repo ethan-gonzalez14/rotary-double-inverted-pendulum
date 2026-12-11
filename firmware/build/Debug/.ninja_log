@@ -1,24 +1,24 @@
 # ninja log v7
-3	309	8183074416260974	build.ninja	a41875a263ef3a74
-3	309	8183074416041389	C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/build/Debug/cmake_install.cmake	a41875a263ef3a74
-3	309	8183074416153636	C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/build/Debug/cmake/stm32cubemx/cmake_install.cmake	a41875a263ef3a74
-155	441	8183058783674350	CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj	debbbb5f2eef60e2
-133	482	8183058783464352	CMakeFiles/firmware.dir/Core/Src/sysmem.c.obj	d33605d97929c547
-144	754	8183058783574367	CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj	653edf478d092ca9
+58	614	8186616553709108	build.ninja	a41875a263ef3a74
+58	614	8186616553560178	C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/build/Debug/cmake_install.cmake	a41875a263ef3a74
+58	614	8186616553572172	C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/build/Debug/cmake/stm32cubemx/cmake_install.cmake	a41875a263ef3a74
+143	533	8183074427829832	CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj	558d28542cf193bc
+122	573	8183074427601322	CMakeFiles/firmware.dir/Core/Src/sysmem.c.obj	3d3fe5df311547bd
+133	623	8183074427726919	CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj	26095aa5f3b4c70a
 391	909	8183057976145101	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c.obj	50b844c4e537074
 370	920	8183057975931766	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj	8de09f00b0ea7c8c
 148	932	8183057973709875	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd_ex.c.obj	3ffee6838ec02816
-56	843	8183058782690789	CMakeFiles/firmware.dir/USB_Device/App/usb_device.c.obj	6a7f417e8351002e
-70	696	8183058782831027	CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj	d1c77fa4f6d861be
-123	669	8183058783364336	CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj	d7b0e7d5a1a362dc
-113	678	8183058783264258	CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj	f80f0ee2c82eedc0
+46	647	8183074426855416	CMakeFiles/firmware.dir/USB_Device/App/usb_device.c.obj	92986537d84ae7ef
+56	796	8183074426948763	CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj	b52e11a62c913796
+45	443	8183832477396819	CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj	470e59b70e6aa76a
+101	739	8183074427405313	CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj	bf1d3df1cac0a96d
 157	1001	8183057973806530	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_usb.c.obj	d2a3ee065040f176
-31	353	8183063588032231	CMakeFiles/firmware.dir/Core/Src/main.c.obj	6e418f94fab2fee
+173	1967	8186604160750225	CMakeFiles/firmware.dir/Core/Src/main.c.obj	c72074109e017b42
 138	1027	8183057973619795	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd.c.obj	4673db0c715ae6bf
-81	630	8183058782952121	CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj	b72c2d5343ae7766
+65	729	8183074427049863	CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj	bae4b4df7fe40a9b
 316	1095	8183057975393955	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj	f7021fdea70254bf
 128	1160	8183057973512331	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj	cd3b3c848081d2a8
-92	692	8183058783055805	CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj	8441efcfbb84d8f8
+74	955	8183074427137472	CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj	96a30e00558b2112
 932	1606	8183057981558084	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c.obj	5d8b07e368490395
 943	1631	8183057981666571	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj	445e32bfadc2233c
 921	1649	8183057981440948	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c.obj	6df08cc8aa3d3191
@@ -42,35 +42,20 @@
 1650	2319	8183057988725676	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim_ex.c.obj	37f2ecaee5744a06
 1686	2347	8183057989092171	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c.obj	13ab0655a0dd8601
 1631	2391	8183057988540038	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c.obj	c20a8f99a7518ad0
-769	1195	8183065055349841	firmware.elf	40188fc08220abbc
-74	438	8183065048381727	CMakeFiles/firmware.dir/src/cpp/MotorEncoder.cpp.obj	aebe4440a7e35313
-85	417	8183065048475861	CMakeFiles/firmware.dir/src/cpp/ControlMath.cpp.obj	36e8bc529ec54004
-45	627	8183065048108174	CMakeFiles/firmware.dir/src/cpp/Encoder.cpp.obj	194cea7dd3d605ff
-64	616	8183065048283110	CMakeFiles/firmware.dir/src/cpp/Motor.cpp.obj	1be711bb54cf2c
-31	599	8183065047964185	CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj	8de553ada4ad4b53
-55	769	8183065048190006	CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj	40d362c840c64601
-95	656	8183065048599655	CMakeFiles/firmware.dir/src/cpp/Control.cpp.obj	c23b342edc4ffd26
-143	533	8183074427829832	CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj	558d28542cf193bc
-122	573	8183074427601322	CMakeFiles/firmware.dir/Core/Src/sysmem.c.obj	3d3fe5df311547bd
-133	623	8183074427726919	CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj	26095aa5f3b4c70a
-46	647	8183074426855416	CMakeFiles/firmware.dir/USB_Device/App/usb_device.c.obj	92986537d84ae7ef
-65	729	8183074427049863	CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj	bae4b4df7fe40a9b
-101	739	8183074427405313	CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj	bf1d3df1cac0a96d
-56	796	8183074426948763	CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj	b52e11a62c913796
-112	851	8183074427503453	CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj	470e59b70e6aa76a
-74	955	8183074427137472	CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj	96a30e00558b2112
-91	1017	8183074427294408	CMakeFiles/firmware.dir/Core/Src/main.c.obj	c72074109e017b42
-35	1160	8183074426739079	CMakeFiles/firmware.dir/src/cpp/FOC.cpp.obj	51bb761ea6b9b393
-154	1177	8183074427932838	CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj	7fcca255d5fef4f8
-166	1265	8183074428052842	CMakeFiles/firmware.dir/src/cpp/Encoder.cpp.obj	cd1f2a2d571f93cf
-534	1379	8183074431729833	CMakeFiles/firmware.dir/src/cpp/Motor.cpp.obj	ad832d04183e0fa4
-623	1418	8183074432621600	CMakeFiles/firmware.dir/src/cpp/ControlMath.cpp.obj	e9e126855a0ff0ac
-647	1447	8183074432857567	CMakeFiles/firmware.dir/src/cpp/Control.cpp.obj	60fdff59bab2922a
-178	1499	8183074428179001	CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj	70d6101a5def0ebf
-729	1542	8183074433689952	CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj	c49c9e9aacdab3fd
-30	532	8183074760307043	CMakeFiles/firmware.dir/src/cpp/MotorEncoder.cpp.obj	bde0c5d946f77c69
-533	1047	8183074765385263	firmware.elf	11dde65773463113
-28	549	8183075067149067	CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj	7fcca255d5fef4f8
-549	1107	8183075072360397	firmware.elf	11dde65773463113
-42	594	8183076588447607	CMakeFiles/firmware.dir/Core/Src/main.c.obj	c72074109e017b42
-596	1398	8183076593982083	firmware.elf	11dde65773463113
+600	1002	8186614463386545	firmware.elf	e4700777b2cd5cf5
+286	2779	8185736272954373	CMakeFiles/firmware.dir/src/cpp/MotorEncoder.cpp.obj	bde0c5d946f77c69
+388	3047	8186407627750299	CMakeFiles/firmware.dir/src/cpp/ControlMath.cpp.obj	e9e126855a0ff0ac
+258	2770	8185736272677371	CMakeFiles/firmware.dir/src/cpp/Encoder.cpp.obj	cd1f2a2d571f93cf
+142	1379	8183095427796708	CMakeFiles/firmware.dir/src/cpp/Motor.cpp.obj	ad832d04183e0fa4
+30	676	8186444288821106	CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj	7fcca255d5fef4f8
+45	1196	8186439722274436	CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj	70d6101a5def0ebf
+56	878	8186439722383682	CMakeFiles/firmware.dir/src/cpp/Control.cpp.obj	60fdff59bab2922a
+12	934	8186439721943151	CMakeFiles/firmware.dir/src/cpp/FOC.cpp.obj	51bb761ea6b9b393
+66	899	8186439722476072	CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj	c49c9e9aacdab3fd
+28	599	8186614457668022	CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj	896dc1b719cbaf66
+23	304	8186616553709108	build.ninja	a41875a263ef3a74
+23	304	8186616553709108	C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/build/Debug/cmake_install.cmake	a41875a263ef3a74
+23	304	8186616553709108	C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/build/Debug/cmake/stm32cubemx/cmake_install.cmake	a41875a263ef3a74
+29	417	8186616555249258	CMakeFiles/firmware.dir/Core/Src/main.c.obj	c72074109e017b42
+21	602	8186616555086179	CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj	896dc1b719cbaf66
+603	1088	8186616560982805	firmware.elf	e4700777b2cd5cf5
