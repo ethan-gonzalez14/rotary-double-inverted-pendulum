@@ -58,7 +58,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     src/cpp/Logger.cpp
     #src/cpp/ControlMath.cpp
     src/cpp/MT6701.cpp
-    src/cpp/Control.cpp
+    #src/cpp/Control.cpp
     src/cpp/FOC.cpp
     src/cpp/pwm_output.cpp
 )

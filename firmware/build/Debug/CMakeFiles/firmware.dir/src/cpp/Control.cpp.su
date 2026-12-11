@@ -1,3 +1,0 @@
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Control.cpp:4:1:Control::Control()	24	static
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Control.cpp:26:6:void Control::Service()	0	static
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Control.cpp:32:6:void Control::BalanceSinglePendulum()	24	static

@@ -1,3 +1,6 @@
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Run.cpp:8:17:void InitRDIP()	8	static
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Run.cpp:21:17:void RunRDIP()	8	static
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Run.cpp:78:1:cpp)	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Run.cpp:10:17:void InitRDIP()	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Run.cpp:24:17:void RunRDIP()	32	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Run.cpp:80:6:void FOCLoop()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Run.cpp:84:6:void LQRLoop()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Run.cpp:89:17:void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef*)	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Run.cpp:101:1:cpp)	0	static

@@ -2,15 +2,18 @@
 #include <cmath>
 #include "pwm_output.h"
 
-extern TIM_HandleTypeDef htim1;
-extern SPI_HandleTypeDef hspi2;
+extern TIM_HandleTypeDef htim1; //PWM & 25kHz Loop
+extern TIM_HandleTypeDef htim6; //1kHz Loop
+
+extern SPI_HandleTypeDef hspi2; //Encoder SPI
 
 extern "C" void InitRDIP(void)
 {
     HAL_Delay(5000);
 
     pwm_output::Init(&htim1);
-
+    HAL_TIM_Base_Start_IT(&htim1);
+    HAL_TIM_Base_Start_IT(&htim6);
     //ready = 0;    
     //HAL_GPIO_WritePin(GPIOA, GPIO_PIN_3, GPIO_PIN_SET);
 
@@ -41,14 +44,12 @@ extern "C" void RunRDIP(void)
 
         pwm_output::SetPhaseDutyCycle(U, V, W);
 
-        angle += 0.02f;
+        angle += 0.1f;
 
         if (angle >= 2.0f * 3.14159f)
             angle -= 2.0f * 3.14159f;
 
-        motorEncoder.Service();
-        printVal("Motor Encoder Angle:    ");
-        printVal(motorEncoder.GetRawAngle());
+        
     }
 }
 
@@ -56,7 +57,41 @@ extern "C" void RunRDIP(void)
     {
         HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_SET);
         pwm_output::SetPhaseDutyCycle(0.0f, 0.0f, 0.0f);
-        printVal("Button Released\r\n");
+        //printVal("Button Released\r\n");
     }    
 
+    motorEncoder.Service();
+    /*
+    printVal("\r\nWrapped Angle:    ");
+    printVal(motorEncoder.GetRawAngle());
+    printVal("\r\nUnwrapped Angle:  ");
+    printVal(motorEncoder.GetUnwrappedAngle());
+    printVal("\r\nVelocity:         ");
+    printVal(motorEncoder.GetVelocity());
+    */
+
+    
+    HAL_Delay(500);
+}
+void FOCLoop(void)
+{
+
+}
+void LQRLoop(void)
+{
+    
+}
+
+extern "C" void HAL_TIM_PeriodElapsedCallback(
+    TIM_HandleTypeDef *htim)
+{
+    if (htim->Instance == TIM1)
+    {
+        FOCLoop();
+    }
+
+    else if (htim->Instance == TIM6)
+    {
+        LQRLoop();
+    }
 }

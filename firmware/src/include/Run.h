@@ -15,17 +15,24 @@ extern "C" {
 void InitRDIP(void);
 void RunRDIP(void);
 
-bool ready;
+void FOCLoop(void);
+void LQRLoop(void);
 
-Control *rdip;
+MT6701 motorEncoder(0);
+
+float mt6701_angle = 0.0f;
+float mt6701_velocity = 0.0f;
+
+bool ready;
 
 uint32_t m_time;
 
-MT6701 motorEncoder(0);
 uint32_t lastUpdate;
 float angle = 0.0f;
 
-const float amplitude = 0.05f;
+const float amplitude = 0.3f;
+
+
 #ifdef __cplusplus
 }
 #endif
