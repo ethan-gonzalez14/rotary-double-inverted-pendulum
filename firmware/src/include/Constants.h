@@ -12,6 +12,10 @@ const uint32_t CLOCK_FREQ = 144e6;
  * Encoder Constants
  */
 
+const float MOTOR_OFFSET = 133.3960f; // mechanical angle offset
+const float PENDULUM1_OFFSET = 0.0f; 
+const float PENDULUM2_OFFSET = 0.0f; 
+
 const float V_DC = 24.0f;
 
 const uint8_t ENC_VEL_SAMPLING_WINDOW_SIZE = 5; // how many dtheta/dt samples to take to calculate velocity
@@ -43,7 +47,7 @@ namespace GPIO
     inline constexpr GPIOpin SLED{GPIOA, GPIO_PIN_3};
     //MT6701 encoder SPI Chip Select pins
     inline constexpr GPIOpin MOTOR_ENC_CS{GPIOB, GPIO_PIN_12};
-    inline constexpr GPIOpin PENDULUM_ENC1_CS{/*    choose pins    */};
+    inline constexpr GPIOpin PENDULUM_ENC1_CS{GPIOA, GPIO_PIN_4};
     inline constexpr GPIOpin PENDULUM_ENC2_CS{/*    choose pins    */};
     //Motor pins
     //Input

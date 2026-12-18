@@ -14,7 +14,7 @@ MT6701::MT6701(int encID)
     else if(encID == 1)
     {
         CHIP_SELECT = PENDULUM_ENC1_CS;
-        hspi = &hspi2;
+        hspi = &hspi1;
     }
     else if(encID == 2)
     {
@@ -29,23 +29,20 @@ MT6701::MT6701(int encID)
     unwrap_prev_angle = 0.0;
 
     unwrapped_mt6701_angle = 0.0;
+    wrapped_mt6701_angle = 0.0;
 
-    SetZeroOffset();
+    angle_est = CalculateUnwrappedAngle();
+    vel_est = 0.0;
 }
 
 void MT6701::Service()
 {
     current_tick = HAL_GetTick();
 
-    if(current_tick - last_tick >= mt6701_LOOP_TIME)
-    {
-        last_tick = current_tick;
-        
-        CalculateRawAngle();
-        CalculateWrappedAngle();
-        CalculateUnwrappedAngle();
-        CalculateVelocity();
-    }
+    CalculateRawAngle();
+    CalculateWrappedAngle();
+    CalculateUnwrappedAngle();
+    CalculateVelocity();
 }
 
 float MT6701::CalculateRawAngle()
@@ -116,14 +113,14 @@ float MT6701::GetUnwrappedAngle()
 {
     return unwrapped_mt6701_angle;
 }
-float MT6701::SetZeroOffset()
+float MT6701::SetZeroOffset(float offset)
 {
-    CalculateRawAngle();
-    zero_offset = GetRawAngle();
+    zero_offset = offset;
     return zero_offset;
 }
 float MT6701::CalculateVelocity()
 {
+    /*  
     for(int i = 0; i < ENC_VEL_SAMPLING_WINDOW_SIZE; i++)
     {
         dthetas[i] = dthetas[i+1];
@@ -142,6 +139,12 @@ float MT6701::CalculateVelocity()
 
     if(dt <= 0.0) return 0.0;
     mt6701_velocity = dtheta / (dt / 1000.0);
+    */
+    
+    float error = GetUnwrappedAngle() - (angle_est + vel_est * LOOP_TIME);
+    angle_est += vel_est * LOOP_TIME + ALPHA * error;
+    vel_est += (BETA / LOOP_TIME) * error;
+    mt6701_velocity = vel_est;
     return mt6701_velocity; 
 }
 float MT6701::GetVelocity()

@@ -2,7 +2,7 @@
 
 ControlMath::ControlMath()
 {
-    DT = (float)CONTROL_SYSTEM_LOOP_TIME / 1000.0f;
+    DT = (float) 1.0f / 1000.0f;
 
 
     PI_K = 0.0;

@@ -2,13 +2,9 @@
 #include <cmath>
 #include "Constants.h"
 #include "pwm_output.h"
+#include "Logger.h"
 
-extern TIM_HandleTypeDef htim1;
-
-extern "C"
-{
-    TIM_HandleTypeDef* timer1 = &htim1; // timer for PWM output
-}
+//extern TIM_HandleTypeDef htim1;
 
 //  MOTOR CONSTANTS
 
@@ -21,10 +17,10 @@ const float K_e = (30.0f / M_PI) / (MOTOR_KV * std::sqrt(3.0f));
 
 const uint8_t MOTOR_POLE_PAIRS = 14;
 
-const float THETA_ELECTRICAL_OFFSET = 0.0f; // To be measured
+const float THETA_ELECTRICAL_OFFSET = -188.9209f * DEG2RAD; //296.2798f * DEG2RAD; <- for the magnet mounted w/o an arm for testing
 
-const float MAX_VOLTAGE = 8.0f;
-const float MAX_CURRENT = 1.0f; // A
+const float MAX_VOLTAGE = 16.0f;
+const float MAX_CURRENT = 1.5f; // A
 
 const float sqrt3_over2 = std::sqrt(3.0f) / 2.0f;
 
@@ -37,36 +33,37 @@ class FOC
             
         // Stationary frame components
             //electrical & mechanical angles + vel
-            static float m_theta_e;
+            inline static float m_theta_e;
             //voltage for each phase
-            static float m_volt_U;
-            static float m_volt_V;
-            static float m_volt_W;
+            inline static float m_volt_U;
+            inline static float m_volt_V;
+            inline static float m_volt_W;
             //current for each phase
-            static float m_current_U;
-            static float m_current_V;
-            static float m_current_W;
+            inline static float m_current_U;
+            inline static float m_current_V;
+            inline static float m_current_W;
 
         // Stationary orthogonal frame
-            static float m_u_alpha;
-            static float m_u_beta;
-            static float m_i_alpha;
-            static float m_i_beta;
+            inline static float m_u_alpha;
+            inline static float m_u_beta;
+            inline static float m_i_alpha;
+            inline static float m_i_beta;
 
         // Rotating Frame
-            static float m_u_d;
-            static float m_u_q;
-            static float m_i_d;
-            static float m_i_q;
+            inline static float m_u_d;
+            inline static float m_u_q;
+            inline static float m_i_d;
+            inline static float m_i_q;
 
         //duty cycle for each phase
-        static float duty_cycle_U;
-        static float duty_cycle_V;
-        static float duty_cycle_W;
+        inline static float duty_cycle_U;
+        inline static float duty_cycle_V;
+        inline static float duty_cycle_W;
 
     public:
         FOC();
         static void Init();
+        static void Service();
         static void CalculatePhaseVoltage(float desired_torque, float current_angle, float current_velocity);
-        static void SetPhasePWM(float duty_cycle_U, float duty_cycle_V, float duty_cycle_W);
+        static void SetPhasePWM(float U, float V, float W);
 };

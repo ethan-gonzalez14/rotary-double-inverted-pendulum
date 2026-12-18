@@ -4,10 +4,15 @@
 
 void FOC::Init()
 {
-    pwm_output::Init(timer1);
-    // initialize 1 mt6701 encoder
+    
+    duty_cycle_U = 0.0f;
+    duty_cycle_V = 0.0f;
+    duty_cycle_W = 0.0f;
 }
-
+void FOC::Service()
+{
+    SetPhasePWM(duty_cycle_U, duty_cycle_V, duty_cycle_W);
+}
 void FOC::CalculatePhaseVoltage(float desired_torque, float current_angle, float current_velocity)
 {
     current_angle *= DEG2RAD;
@@ -62,7 +67,7 @@ void FOC::CalculatePhaseVoltage(float desired_torque, float current_angle, float
     duty_cycle_W = 0.5f + m_volt_W / V_DC;
 }
 
-void FOC::SetPhasePWM(float duty_cycle_U, float duty_cycle_V, float duty_cycle_W)
+void FOC::SetPhasePWM(float U, float V, float W)
 {
-    pwm_output::SetPhaseDutyCycle(duty_cycle_U, duty_cycle_V, duty_cycle_W);
+    pwm_output::SetPhaseDutyCycle(U, V, W);
 }

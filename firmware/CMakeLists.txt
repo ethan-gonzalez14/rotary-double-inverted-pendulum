@@ -56,7 +56,7 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     src/cpp/Run.cpp
     src/cpp/Logger.cpp
-    #src/cpp/ControlMath.cpp
+    src/cpp/ControlMath.cpp
     src/cpp/MT6701.cpp
     #src/cpp/Control.cpp
     src/cpp/FOC.cpp

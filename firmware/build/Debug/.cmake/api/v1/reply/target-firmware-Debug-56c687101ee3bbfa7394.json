@@ -190,7 +190,8 @@
 				1,
 				12,
 				13,
-				14
+				14,
+				15
 			]
 		},
 		{
@@ -455,7 +456,8 @@
 				10,
 				12,
 				13,
-				14
+				14,
+				15
 			]
 		},
 		{
@@ -469,7 +471,6 @@
 			"name" : "Object Libraries",
 			"sourceIndexes" : 
 			[
-				15,
 				16,
 				17,
 				18,
@@ -498,7 +499,8 @@
 				41,
 				42,
 				43,
-				44
+				44,
+				45
 			]
 		}
 	],
@@ -586,6 +588,12 @@
 			"backtrace" : 9,
 			"compileGroupIndex" : 0,
 			"path" : "src/cpp/Logger.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 9,
+			"compileGroupIndex" : 0,
+			"path" : "src/cpp/ControlMath.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{

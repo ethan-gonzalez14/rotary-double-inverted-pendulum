@@ -2,11 +2,6 @@
 #include <cmath>
 #include "pwm_output.h"
 
-extern TIM_HandleTypeDef htim1; //PWM & 25kHz Loop
-extern TIM_HandleTypeDef htim6; //1kHz Loop
-
-extern SPI_HandleTypeDef hspi2; //Encoder SPI
-
 extern "C" void InitRDIP(void)
 {
     HAL_Delay(5000);
@@ -17,9 +12,10 @@ extern "C" void InitRDIP(void)
     //ready = 0;    
     //HAL_GPIO_WritePin(GPIOA, GPIO_PIN_3, GPIO_PIN_SET);
 
-    //MotorEncoder::Init();
-    lastUpdate = HAL_GetTick();
-Logger::Service();
+    motorEncoder.SetZeroOffset(MOTOR_OFFSET);
+    motorEncoder.Service();
+    
+    pendulumEncoder1.Service();
 }
 extern "C" void RunRDIP(void)   
 {
@@ -32,35 +28,18 @@ extern "C" void RunRDIP(void)
         //printVal("Button Pressed & PWM\r\n");
         //pwm_output::SetDutyCycle(3, 0.25f);
     
-        uint32_t now = HAL_GetTick();
-
-    if (now - lastUpdate >= 1)
-    {
-        lastUpdate = now;
-
-        float U = 0.5f + amplitude * sinf(angle);
-        float V = 0.5f + amplitude * sinf(angle - 2.0f * 3.14159f / 3.0f);
-        float W = 0.5f + amplitude * sinf(angle + 2.0f * 3.14159f / 3.0f);
-
-        pwm_output::SetPhaseDutyCycle(U, V, W);
-
-        angle += 0.1f;
-
-        if (angle >= 2.0f * 3.14159f)
-            angle -= 2.0f * 3.14159f;
-
-        
+       //pwm_output::SetPhaseDutyCycle(0.3f, 0.0f, 0.0f);
+       run = true; 
     }
-}
-
     else
     {
         HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_SET);
         pwm_output::SetPhaseDutyCycle(0.0f, 0.0f, 0.0f);
         //printVal("Button Released\r\n");
+        run = false;
     }    
 
-    motorEncoder.Service();
+    
     /*
     printVal("\r\nWrapped Angle:    ");
     printVal(motorEncoder.GetRawAngle());
@@ -70,12 +49,25 @@ extern "C" void RunRDIP(void)
     printVal(motorEncoder.GetVelocity());
     */
 
+    printVal("\r\nAngle:         ");
+    printVal(mt6701_angle);
+
     
-    HAL_Delay(500);
+    HAL_Delay(100);
 }
 void FOCLoop(void)
 {
+    //pwm_output::SetPhaseDutyCycle(0.3f, 0.0f, 0.0f);
+    motorEncoder.Service();
+    mt6701_velocity = motorEncoder.GetVelocity();
+    mt6701_angle = motorEncoder.GetWrappedAngle();
 
+    FOC::CalculatePhaseVoltage(0.05f, mt6701_angle, mt6701_velocity);
+    if(!run)
+    {
+        return;
+    }
+    FOC::Service();
 }
 void LQRLoop(void)
 {

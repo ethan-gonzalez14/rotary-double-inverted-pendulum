@@ -1,3 +1,4 @@
 C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/FOC.cpp:5:6:static void FOC::Init()	0	static
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/FOC.cpp:11:6:static void FOC::CalculatePhaseVoltage(float, float, float)	24	static
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/FOC.cpp:65:6:static void FOC::SetPhasePWM(float, float, float)	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/FOC.cpp:12:6:static void FOC::Service()	0	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/FOC.cpp:16:6:static void FOC::CalculatePhaseVoltage(float, float, float)	24	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/FOC.cpp:70:6:static void FOC::SetPhasePWM(float, float, float)	0	static

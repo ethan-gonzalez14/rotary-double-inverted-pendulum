@@ -5,8 +5,9 @@
 
 using namespace GPIO;
 
-static const uint8_t MSB_REG = 0x03;
-static const uint8_t LSB_REG = 0x04;
+static const float LOOP_TIME = 0.00004f; // 40us = 25kHz loop
+static const float ALPHA = 0.006f; 
+static const float BETA = 0.000009f; 
 
 extern "C" {
     extern SPI_HandleTypeDef hspi1;
@@ -37,8 +38,12 @@ class MT6701
 
         float CalculateVelocity();
             float mt6701_velocity;
-            float dthetas[ENC_VEL_SAMPLING_WINDOW_SIZE + 1] = {};
-            float dts[ENC_VEL_SAMPLING_WINDOW_SIZE + 1] = {};
+            //float dthetas[ENC_VEL_SAMPLING_WINDOW_SIZE + 1] = {};
+            //float dts[ENC_VEL_SAMPLING_WINDOW_SIZE + 1] = {};
+            float angle_est;
+            float vel_est;
+            
+            
 
         float zero_offset;
     public:
@@ -50,7 +55,7 @@ class MT6701
         float GetWrappedAngle();
         float GetUnwrappedAngle();
 
-        float SetZeroOffset();
+        float SetZeroOffset(float offset);
 
         float GetVelocity();
         float GetWindowVelocity();
