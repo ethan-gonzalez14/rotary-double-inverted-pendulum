@@ -18,7 +18,8 @@ void RunRDIP(void);
 extern TIM_HandleTypeDef htim1; //PWM & 25kHz Loop
 extern TIM_HandleTypeDef htim6; //1kHz Loop
 
-extern SPI_HandleTypeDef hspi2; //Encoder SPI
+extern SPI_HandleTypeDef hspi1; //Encoder SPI
+extern SPI_HandleTypeDef hspi2; 
 
 void FOCLoop(void);
 void LQRLoop(void);
@@ -26,19 +27,13 @@ void LQRLoop(void);
 MT6701 motorEncoder(0);
 MT6701 pendulumEncoder1(1);
 
-float mt6701_angle = 0.0f;
-float mt6701_velocity = 0.0f;
-float error_int = 0.0f;
+float motor_angle = 0.0f;
+float motor_velocity = 0.0f;
+
+float pendulum_angle1 = 0.0f;
+float pendulum_velocity1 = 0.0f;
 
 bool run = false;
-
-uint32_t m_time;
-
-uint32_t lastUpdate;
-float angle = 0.0f;
-
-const float amplitude = 0.3f;
-
 
 #ifdef __cplusplus
 }

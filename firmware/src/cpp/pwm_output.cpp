@@ -13,12 +13,12 @@ void pwm_output::Init(TIM_HandleTypeDef* timer)
     htim->Instance->CCR2 = 0;
     htim->Instance->CCR3 = 0;
 
-    printVal(HAL_TIM_PWM_Start(htim, TIM_CHANNEL_1));
-    printVal(HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_1));
-    printVal(HAL_TIM_PWM_Start(htim, TIM_CHANNEL_2));
-    printVal(HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_2));
-    printVal(HAL_TIM_PWM_Start(htim, TIM_CHANNEL_3));
-    printVal(HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_3));
+    HAL_TIM_PWM_Start(htim, TIM_CHANNEL_1);
+    HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_1);
+    HAL_TIM_PWM_Start(htim, TIM_CHANNEL_2);
+    HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_2);
+    HAL_TIM_PWM_Start(htim, TIM_CHANNEL_3);
+    HAL_TIMEx_PWMN_Start(htim, TIM_CHANNEL_3);
 }
 
 void pwm_output::SetDutyCycle(uint8_t channel, float duty_cycle)

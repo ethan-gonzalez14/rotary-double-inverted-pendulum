@@ -2,7 +2,6 @@
 #include "Logger.h"
 #include <cmath>
 
-
 MT6701::MT6701(int encID)
 {
     CHIP_SELECT = {nullptr, 0};
@@ -10,42 +9,49 @@ MT6701::MT6701(int encID)
     {
         CHIP_SELECT = MOTOR_ENC_CS;
         hspi = &hspi2;
+        LOOP_TIME = FOC_LOOP_TIME;
+        ALPHA = MOTOR_ALPHA;
+        BETA = MOTOR_BETA;
     }
     else if(encID == 1)
     {
         CHIP_SELECT = PENDULUM_ENC1_CS;
         hspi = &hspi1;
+        LOOP_TIME = LQR_LOOP_TIME;
+        ALPHA = PENDULUM_ALPHA;
+        BETA = PENDULUM_BETA;
     }
     else if(encID == 2)
     {
         CHIP_SELECT = PENDULUM_ENC2_CS;
         hspi = &hspi3;
+        LOOP_TIME = LQR_LOOP_TIME;
+        ALPHA = PENDULUM_ALPHA;
+        BETA = PENDULUM_BETA;
     }    
     
-    current_tick = 0;
-    last_tick = 0;
-
+    raw_mt6701_angle = 0.0;
     zero_offset = 0.0;
     unwrap_prev_angle = 0.0;
 
     unwrapped_mt6701_angle = 0.0;
     wrapped_mt6701_angle = 0.0;
 
-    angle_est = CalculateUnwrappedAngle();
+    
+    //CalculateRawAngle();
+    angle_est = 0.0;
     vel_est = 0.0;
 }
 
 void MT6701::Service()
 {
-    current_tick = HAL_GetTick();
-
     CalculateRawAngle();
     CalculateWrappedAngle();
     CalculateUnwrappedAngle();
     CalculateVelocity();
 }
 
-float MT6701::CalculateRawAngle()
+void MT6701::CalculateRawAngle()
 {
     //Read the most significant and least significant registers, storing them in index 0 and 1 of 'i2c_data'
     //HAL_I2C_Mem_Read(hi2c, mt6701_ADDRESS, MSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[0], 1, 1);
@@ -75,31 +81,27 @@ float MT6701::CalculateRawAngle()
     uint16_t angle = (raw >> 9) & 0x3FFF;
 
     raw_mt6701_angle = angle * (360.0f / 16384.0f);
-
-    return raw_mt6701_angle;
 }
-float MT6701::CalculateWrappedAngle()
+void MT6701::CalculateWrappedAngle()
 {
     float angle = GetRawAngle();
     angle -= zero_offset;
-    wrapped_mt6701_angle = std::fmod(360.0 + (std::fmod(angle, 360.0)), 360.0);
-    return wrapped_mt6701_angle;
+    wrapped_mt6701_angle = std::fmod(360.0f + (std::fmod(angle, 360.0f)), 360.0f);
 }
-float MT6701::CalculateUnwrappedAngle()
+void MT6701::CalculateUnwrappedAngle()
 {
     float angle = GetWrappedAngle();
     unwrap_dtheta = angle - unwrap_prev_angle;
     unwrap_prev_angle = angle;
-    if(unwrap_dtheta > 180.0)
+    if(unwrap_dtheta > 180.0f)
     {
-        unwrap_dtheta -= 360.0;
+        unwrap_dtheta -= 360.0f;
     }
-    else if(unwrap_dtheta < -180.0)
+    else if(unwrap_dtheta < -180.0f)
     {
-        unwrap_dtheta += 360.0;
+        unwrap_dtheta += 360.0f;
     }
     unwrapped_mt6701_angle += unwrap_dtheta;
-    return unwrapped_mt6701_angle;
 }
 float MT6701::GetRawAngle()
 {
@@ -113,39 +115,17 @@ float MT6701::GetUnwrappedAngle()
 {
     return unwrapped_mt6701_angle;
 }
-float MT6701::SetZeroOffset(float offset)
+void MT6701::SetZeroOffset(float offset)
 {
     zero_offset = offset;
-    return zero_offset;
 }
-float MT6701::CalculateVelocity()
+void MT6701::CalculateVelocity()
 {
-    /*  
-    for(int i = 0; i < ENC_VEL_SAMPLING_WINDOW_SIZE; i++)
-    {
-        dthetas[i] = dthetas[i+1];
-    }
-    float current_angle = GetUnwrappedAngle();
-    dthetas[ENC_VEL_SAMPLING_WINDOW_SIZE] = current_angle;
-    float dtheta = current_angle - dthetas[0];
-
-    for(int i = 0; i < ENC_VEL_SAMPLING_WINDOW_SIZE; i++)
-    {
-        dts[i] = dts[i+1];
-    }
-    float current_time = current_tick;
-    dts[ENC_VEL_SAMPLING_WINDOW_SIZE] = current_time;
-    float dt = current_time - dts[0];
-
-    if(dt <= 0.0) return 0.0;
-    mt6701_velocity = dtheta / (dt / 1000.0);
-    */
     
     float error = GetUnwrappedAngle() - (angle_est + vel_est * LOOP_TIME);
     angle_est += vel_est * LOOP_TIME + ALPHA * error;
     vel_est += (BETA / LOOP_TIME) * error;
     mt6701_velocity = vel_est;
-    return mt6701_velocity; 
 }
 float MT6701::GetVelocity()
 {

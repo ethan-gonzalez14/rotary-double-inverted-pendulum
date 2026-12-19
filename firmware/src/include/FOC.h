@@ -8,11 +8,11 @@
 
 //  MOTOR CONSTANTS
 
-const float MOTOR_KV = 25.0f; //    RPM/V
+const float MOTOR_KV = 21.5f; //    RPM/V
 const float MOTOR_PHASE_RESISTANCE = 5.5f; // Ohms
-const float MOTOR_PHASE_INDUCTANCE = 2.72f; // Henry - for lag compensation
+const float MOTOR_PHASE_INDUCTANCE = 0.00272f; // Henry - for lag compensation
 
-const float K_t = 0.205f; // Nm/A
+const float K_t = 0.450f; // Nm/A
 const float K_e = (30.0f / M_PI) / (MOTOR_KV * std::sqrt(3.0f));
 
 const uint8_t MOTOR_POLE_PAIRS = 14;

@@ -4,10 +4,13 @@
 #include "Logger.h"
 
 using namespace GPIO;
-
-static const float LOOP_TIME = 0.00004f; // 40us = 25kHz loop
-static const float ALPHA = 0.006f; 
-static const float BETA = 0.000009f; 
+//Constants for the Alpha-Beta velocity filter --- rough estimates base on bandwith
+static const float FOC_LOOP_TIME = 0.00004f; // 40us = 25kHz loop
+static const float MOTOR_ALPHA = 0.0248f; 
+static const float MOTOR_BETA = 0.000156f;
+static const float LQR_LOOP_TIME = 0.001f; // 1ms = 1kHz loop
+static const float PENDULUM_ALPHA = 0.31408f;
+static const float PENDULUM_BETA = 0.029514f;
 
 extern "C" {
     extern SPI_HandleTypeDef hspi1;
@@ -19,24 +22,25 @@ class MT6701
 {
     private:
         
-        uint32_t current_tick;
-        uint32_t last_tick;
+        float LOOP_TIME;
+        float ALPHA;
+        float BETA;
 
         GPIOpin CHIP_SELECT;
         SPI_HandleTypeDef *hspi;
 
-        float CalculateRawAngle();
+        void CalculateRawAngle();
             float raw_mt6701_angle;
 
-        float CalculateWrappedAngle();
+        void CalculateWrappedAngle();
             float wrapped_mt6701_angle;
         
-        float CalculateUnwrappedAngle();
+        void CalculateUnwrappedAngle();
             float unwrapped_mt6701_angle;
             float unwrap_dtheta;
             float unwrap_prev_angle;
 
-        float CalculateVelocity();
+        void CalculateVelocity();
             float mt6701_velocity;
             //float dthetas[ENC_VEL_SAMPLING_WINDOW_SIZE + 1] = {};
             //float dts[ENC_VEL_SAMPLING_WINDOW_SIZE + 1] = {};
@@ -55,7 +59,7 @@ class MT6701
         float GetWrappedAngle();
         float GetUnwrappedAngle();
 
-        float SetZeroOffset(float offset);
+        void SetZeroOffset(float offset);
 
         float GetVelocity();
         float GetWindowVelocity();

@@ -25,9 +25,9 @@ void FOC::CalculatePhaseVoltage(float desired_torque, float current_angle, float
 
     m_u_q += K_e * current_velocity; // back-EMF compensation
 
-    //m_u_d = -m_i_q * MOTOR_PHASE_INDUCTANCE * MOTOR_POLE_PAIRS * current_velocity; // lag compensation
+    m_u_d = -m_i_q * MOTOR_PHASE_INDUCTANCE * MOTOR_POLE_PAIRS * current_velocity; // lag compensation
 
-    m_u_d = 0.0f; // start with 0 for now
+    //m_u_d = 0.0f; // start with 0 for now
 
     float magnitude = sqrtf(m_u_d * m_u_d + m_u_q * m_u_q);
     if (magnitude > MAX_VOLTAGE)

@@ -6,16 +6,19 @@ extern "C" void InitRDIP(void)
 {
     HAL_Delay(5000);
 
+    motorEncoder.SetZeroOffset(MOTOR_OFFSET);
+    motorEncoder.Service();
+    pendulumEncoder1.SetZeroOffset(PENDULUM1_OFFSET);
+    pendulumEncoder1.Service();
+
     pwm_output::Init(&htim1);
     HAL_TIM_Base_Start_IT(&htim1);
     HAL_TIM_Base_Start_IT(&htim6);
-    //ready = 0;    
-    //HAL_GPIO_WritePin(GPIOA, GPIO_PIN_3, GPIO_PIN_SET);
 
-    motorEncoder.SetZeroOffset(MOTOR_OFFSET);
-    motorEncoder.Service();
-    
-    pendulumEncoder1.Service();
+    printVal("Initialized");
+
+    Logger::Service();
+    HAL_Delay(2000);
 }
 extern "C" void RunRDIP(void)   
 {
@@ -24,18 +27,12 @@ extern "C" void RunRDIP(void)
     if(HAL_GPIO_ReadPin(GPIOE, GPIO_PIN_2) == GPIO_PIN_RESET)
     {
         HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_RESET);
-        //HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_3);
-        //printVal("Button Pressed & PWM\r\n");
-        //pwm_output::SetDutyCycle(3, 0.25f);
-    
-       //pwm_output::SetPhaseDutyCycle(0.3f, 0.0f, 0.0f);
-       run = true; 
+        run = true; 
     }
     else
     {
         HAL_GPIO_WritePin(SLED.port, SLED.pin, GPIO_PIN_SET);
         pwm_output::SetPhaseDutyCycle(0.0f, 0.0f, 0.0f);
-        //printVal("Button Released\r\n");
         run = false;
     }    
 
@@ -49,29 +46,46 @@ extern "C" void RunRDIP(void)
     printVal(motorEncoder.GetVelocity());
     */
 
-    printVal("\r\nAngle:         ");
-    printVal(mt6701_angle);
+    printVal("\nPendulum Angle:         ");
+    printVal(pendulum_angle1);
+    printVal("\nPendulum Velocity:      ");
+    printVal(pendulum_velocity1);
+    printVal("\nMotor Angle:         ");
+    printVal(motor_angle);
+    printVal("\nMotor Velocity:      ");
+    printVal(motor_velocity);
 
     
     HAL_Delay(100);
 }
 void FOCLoop(void)
 {
-    //pwm_output::SetPhaseDutyCycle(0.3f, 0.0f, 0.0f);
     motorEncoder.Service();
-    mt6701_velocity = motorEncoder.GetVelocity();
-    mt6701_angle = motorEncoder.GetWrappedAngle();
+    
+    motor_angle = motorEncoder.GetWrappedAngle();
+    motor_velocity = motorEncoder.GetVelocity();
 
-    FOC::CalculatePhaseVoltage(0.05f, mt6701_angle, mt6701_velocity);
-    if(!run)
+    FOC::CalculatePhaseVoltage(0.03f, motor_angle, motor_velocity);
+    
+    motor_angle = motorEncoder.GetUnwrappedAngle();
+
+
+    
+    if(motor_angle < -80.0f || motor_angle > 80.0f)
     {
-        return;
+        pwm_output::SetPhaseDutyCycle(0.0f, 0.0f, 0.0f); // Brake mode if motor passes bounds
     }
-    FOC::Service();
+    else if(run) //only run the motor if the button is pressed
+    {
+        FOC::Service();
+    }
 }
 void LQRLoop(void)
 {
-    
+    pendulumEncoder1.Service();
+
+    pendulum_angle1 = pendulumEncoder1.GetUnwrappedAngle();
+    pendulum_velocity1 = pendulumEncoder1.GetVelocity();
 }
 
 extern "C" void HAL_TIM_PeriodElapsedCallback(
