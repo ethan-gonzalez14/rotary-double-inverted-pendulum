@@ -1,5 +1,5 @@
 C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Logger.cpp:7:16:int _write(int, char*, int)	16	static
 C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Logger.cpp:21:10:void Logger::Service()	8	static
 C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Logger.cpp:42:6:void printVal(float)	56	static
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Logger.cpp:60:6:void printVal(const char*)	8	static
-C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Logger.cpp:64:1:cpp)	4	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Logger.cpp:61:6:void printVal(const char*)	8	static
+C:/Users/Ethan Gonzalez/Desktop/Projects/rotary-double-inverted-pendulum/firmware/src/cpp/Logger.cpp:65:1:cpp)	4	static

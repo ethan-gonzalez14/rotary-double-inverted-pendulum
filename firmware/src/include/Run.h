@@ -33,6 +33,8 @@ float motor_velocity = 0.0f;
 float pendulum_angle1 = 0.0f;
 float pendulum_velocity1 = 0.0f;
 
+float goal_torque = 0.0f;
+
 bool run = false;
 
 #ifdef __cplusplus

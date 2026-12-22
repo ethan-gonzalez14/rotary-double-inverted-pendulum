@@ -13,7 +13,7 @@ const uint32_t CLOCK_FREQ = 144e6;
  */
 
 const float MOTOR_OFFSET = 133.3960f; // mechanical angle offset
-const float PENDULUM1_OFFSET = 297.794f; 
+const float PENDULUM1_OFFSET = 297.794f - 180.0f; 
 const float PENDULUM2_OFFSET = 0.0f; 
 
 const float V_DC = 24.0f;

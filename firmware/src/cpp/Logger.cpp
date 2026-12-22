@@ -25,7 +25,7 @@ namespace Logger
         if(current_tick - last_tick >= LOGGER_LOOP_TIME)
         {
             last_tick = current_tick;
-            
+            if (msg_buffer.empty()) return;
             uint8_t result = CDC_Transmit_FS(
             (uint8_t*)msg_buffer.c_str(),
             msg_buffer.length() 
@@ -44,6 +44,7 @@ void printVal(float value)
     
     //Store integer and decimal parts separately to then concatenate 
     int valInt = (int)value;
+    if(value < 0.0f && valInt == 0) valInt = -valInt;
 
     float decPart = (value - valInt) * 10000.0; //6 decimal places
     if (decPart < 0) decPart = -decPart;

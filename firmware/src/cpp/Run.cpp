@@ -4,7 +4,7 @@
 
 extern "C" void InitRDIP(void)
 {
-    HAL_Delay(5000);
+    HAL_Delay(1000);
 
     motorEncoder.SetZeroOffset(MOTOR_OFFSET);
     motorEncoder.Service();
@@ -46,17 +46,17 @@ extern "C" void RunRDIP(void)
     printVal(motorEncoder.GetVelocity());
     */
 
-    printVal("\nPendulum Angle:         ");
-    printVal(pendulum_angle1);
-    printVal("\nPendulum Velocity:      ");
-    printVal(pendulum_velocity1);
+    //printVal("\nPendulum Angle:         ");
+    //printVal(pendulum_angle1);
+    //printVal("\nPendulum Velocity:      ");
+    //printVal(pendulum_velocity1);
     printVal("\nMotor Angle:         ");
     printVal(motor_angle);
     printVal("\nMotor Velocity:      ");
     printVal(motor_velocity);
 
     
-    HAL_Delay(100);
+    HAL_Delay(2);
 }
 void FOCLoop(void)
 {
@@ -65,15 +65,14 @@ void FOCLoop(void)
     motor_angle = motorEncoder.GetWrappedAngle();
     motor_velocity = motorEncoder.GetVelocity();
 
-    FOC::CalculatePhaseVoltage(0.03f, motor_angle, motor_velocity);
+    FOC::CalculatePhaseVoltage(0.03, motor_angle, motor_velocity);
     
     motor_angle = motorEncoder.GetUnwrappedAngle();
 
-
     
-    if(motor_angle < -80.0f || motor_angle > 80.0f)
+    if(motor_angle < -80.0f || motor_angle > 80.0f) //if the motor is outside of bounds, stop it
     {
-        pwm_output::SetPhaseDutyCycle(0.0f, 0.0f, 0.0f); // Brake mode if motor passes bounds
+        pwm_output::SetPhaseDutyCycle(0.0f, 0.0f, 0.0f); // Brake mode if the motor passes bounds
     }
     else if(run) //only run the motor if the button is pressed
     {
@@ -82,10 +81,11 @@ void FOCLoop(void)
 }
 void LQRLoop(void)
 {
-    pendulumEncoder1.Service();
+    //pendulumEncoder1.Service();
 
-    pendulum_angle1 = pendulumEncoder1.GetUnwrappedAngle();
-    pendulum_velocity1 = pendulumEncoder1.GetVelocity();
+    //pendulum_angle1 = pendulumEncoder1.GetUnwrappedAngle();
+    //pendulum_velocity1 = pendulumEncoder1.GetVelocity();
+
 }
 
 extern "C" void HAL_TIM_PeriodElapsedCallback(

@@ -27,8 +27,6 @@ void FOC::CalculatePhaseVoltage(float desired_torque, float current_angle, float
 
     m_u_d = -m_i_q * MOTOR_PHASE_INDUCTANCE * MOTOR_POLE_PAIRS * current_velocity; // lag compensation
 
-    //m_u_d = 0.0f; // start with 0 for now
-
     float magnitude = sqrtf(m_u_d * m_u_d + m_u_q * m_u_q);
     if (magnitude > MAX_VOLTAGE)
     {
@@ -41,7 +39,7 @@ void FOC::CalculatePhaseVoltage(float desired_torque, float current_angle, float
     float cos_theta = cosf(m_theta_e);
 
     /*
-        Only if using phase-current measurements; skipped when estimating current
+        Only for phase-current measurements; skipped when estimating current as my pcb has no current sensing
 
         //Clarke Transform: uvw -> alpha-beta
         m_i_alpha = TWO_THIRDS * (m_current_U - 0.5f * (m_current_V + m_current_W));
@@ -62,9 +60,20 @@ void FOC::CalculatePhaseVoltage(float desired_torque, float current_angle, float
     m_volt_W = -0.5f * m_u_alpha - (sqrt3_over2) * m_u_beta;
 
     // Convert voltage to duty cycle
-    duty_cycle_U = 0.5f + m_volt_U / V_DC;
-    duty_cycle_V = 0.5f + m_volt_V / V_DC;
-    duty_cycle_W = 0.5f + m_volt_W / V_DC;
+
+    float u_max = std::max({m_volt_U, m_volt_V, m_volt_W});
+    float u_min = std::min({m_volt_U, m_volt_V, m_volt_W});
+
+    float u_offset = 0.5f * (u_max + u_min);
+
+    float u_a_svpwm = m_volt_U - u_offset;
+    float u_b_svpwm = m_volt_V - u_offset;
+    float u_c_svpwm = m_volt_W - u_offset;
+
+    duty_cycle_U = 0.5f + u_a_svpwm / V_DC;
+    duty_cycle_V = 0.5f + u_b_svpwm / V_DC;
+    duty_cycle_W = 0.5f + u_c_svpwm / V_DC;
+
 }
 
 void FOC::SetPhasePWM(float U, float V, float W)
