@@ -46,33 +46,33 @@ extern "C" void RunRDIP(void)
     printVal(motorEncoder.GetVelocity());
     */
 
-    //printVal("\nPendulum Angle:         ");
-    //printVal(pendulum_angle1);
-    //printVal("\nPendulum Velocity:      ");
-    //printVal(pendulum_velocity1);
+    printVal("\nPendulum Angle:         ");
+    printVal(pendulum_angle1);
+    printVal("\nPendulum Velocity:      ");
+    printVal(pendulum_velocity1);
     printVal("\nMotor Angle:         ");
     printVal(motor_angle);
     printVal("\nMotor Velocity:      ");
     printVal(motor_velocity);
-
+    printVal("\nGoal Torque:         ");
+    printVal(goal_torque);
     
-    HAL_Delay(2);
+    HAL_Delay(200);
 }
 void FOCLoop(void)
 {
     motorEncoder.Service();
     
-    motor_angle = motorEncoder.GetWrappedAngle();
-    motor_velocity = motorEncoder.GetVelocity();
+    motor_angle = motorEncoder.GetUnwrappedAngle() * DEG2RAD;
+    motor_velocity = motorEncoder.GetVelocity() * DEG2RAD;
 
-    FOC::CalculatePhaseVoltage(0.03, motor_angle, motor_velocity);
-    
-    motor_angle = motorEncoder.GetUnwrappedAngle();
+    goal_torque = (0.07161972f * motor_angle) + (0.89582747f * pendulum_angle1) + (0.04167855f * motor_velocity) + (0.08459775f * pendulum_velocity1);
 
-    
-    if(motor_angle < -80.0f || motor_angle > 80.0f) //if the motor is outside of bounds, stop it
+    FOC::CalculatePhaseVoltage(goal_torque, motor_angle * RAD2DEG, motor_velocity * RAD2DEG);
+        
+    if(motorEncoder.GetUnwrappedAngle() < -80.0f || motorEncoder.GetUnwrappedAngle() > 80.0f) //if the motor is outside of bounds, stop it
     {
-        pwm_output::SetPhaseDutyCycle(0.0f, 0.0f, 0.0f); // Brake mode if the motor passes bounds
+        //pwm_output::SetPhaseDutyCycle(0.0f, 0.0f, 0.0f); // Brake mode if the motor passes bounds
     }
     else if(run) //only run the motor if the button is pressed
     {
@@ -81,10 +81,10 @@ void FOCLoop(void)
 }
 void LQRLoop(void)
 {
-    //pendulumEncoder1.Service();
+    pendulumEncoder1.Service();
 
-    //pendulum_angle1 = pendulumEncoder1.GetUnwrappedAngle();
-    //pendulum_velocity1 = pendulumEncoder1.GetVelocity();
+    pendulum_angle1 = (-1.0) * pendulumEncoder1.GetUnwrappedAngle() * DEG2RAD;
+    pendulum_velocity1 = (-1.0) * pendulumEncoder1.GetVelocity() * DEG2RAD;
 
 }
 

@@ -43,15 +43,16 @@ void printVal(float value)
 {
     
     //Store integer and decimal parts separately to then concatenate 
+    bool neg = value < 0.0f;
+    if (neg) value = -value;
     int valInt = (int)value;
-    if(value < 0.0f && valInt == 0) valInt = -valInt;
 
     float decPart = (value - valInt) * 10000.0; //6 decimal places
-    if (decPart < 0) decPart = -decPart;
     int valDec = (int)(decPart + 0.5);
 
     char float_msg[32];
-    snprintf(float_msg, sizeof(float_msg), "%d.%04d\r\n", valInt, valDec);  
+    if (neg) snprintf(float_msg, sizeof(float_msg), "-%d.%04d\r\n", valInt, valDec);
+    else snprintf(float_msg, sizeof(float_msg), "%d.%04d\r\n", valInt, valDec);  
 
     if(msg_buffer.length() + strlen(float_msg) >= MAX_LOGGER_BUFFER_SIZE) return;
     

@@ -4769,6 +4769,8 @@ Discarded input sections
                 0x00000000       0x70 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
  .text._ZN6MT670111GetRawAngleEv
                 0x00000000        0x8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
+ .text._ZN6MT670115GetWrappedAngleEv
+                0x00000000        0x8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
  .text._ZN6MT670117CalculateVelocityEv
                 0x00000000       0x40 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
  .debug_macro   0x00000000      0xc58 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
@@ -6048,13 +6050,7 @@ Discarded input sections
  .text          0x00000000        0x0 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
  .data          0x00000000        0x0 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
  .bss           0x00000000        0x0 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .text.LQRLoop  0x00000000        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .bss.goal_torque
-                0x00000000        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .bss.pendulum_velocity1
-                0x00000000        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .bss.pendulum_angle1
-                0x00000000        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+ .text.LQRLoop  0x00000000       0x48 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
  .debug_macro   0x00000000      0xc58 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
  .debug_macro   0x00000000      0x173 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
  .debug_macro   0x00000000       0x2e CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
@@ -7919,7 +7915,7 @@ LOAD C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../li
                 0x08000000                g_pfnVectors
                 0x080001d8                        . = ALIGN (0x4)
 
-.text           0x080001e0     0xfa34
+.text           0x080001e0     0xfb44
                 0x080001e0                        . = ALIGN (0x4)
  *(.text)
  .text          0x080001e0      0x378 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_addsubdf3.o)
@@ -8450,771 +8446,769 @@ LOAD C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../li
  .text._ZN6MT67017ServiceEv
                 0x0800a714       0xc8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
                 0x0800a714                MT6701::Service()
- .text._ZN6MT670115GetWrappedAngleEv
-                0x0800a7dc        0x8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
-                0x0800a7dc                MT6701::GetWrappedAngle()
  .text._ZN6MT670117GetUnwrappedAngleEv
-                0x0800a7e4        0x8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
-                0x0800a7e4                MT6701::GetUnwrappedAngle()
+                0x0800a7dc        0x8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
+                0x0800a7dc                MT6701::GetUnwrappedAngle()
  .text._ZN6MT670113SetZeroOffsetEf
-                0x0800a7ec        0x8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
-                0x0800a7ec                MT6701::SetZeroOffset(float)
+                0x0800a7e4        0x8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
+                0x0800a7e4                MT6701::SetZeroOffset(float)
  .text._ZN6MT670111GetVelocityEv
-                0x0800a7f4        0x8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
-                0x0800a7f4                MT6701::GetVelocity()
+                0x0800a7ec        0x8 CMakeFiles/firmware.dir/src/cpp/MT6701.cpp.obj
+                0x0800a7ec                MT6701::GetVelocity()
  .text.MX_USB_Device_Init
-                0x0800a7fc       0x74 CMakeFiles/firmware.dir/USB_Device/App/usb_device.c.obj
-                0x0800a7fc                MX_USB_Device_Init
+                0x0800a7f4       0x74 CMakeFiles/firmware.dir/USB_Device/App/usb_device.c.obj
+                0x0800a7f4                MX_USB_Device_Init
  .text.USBD_CDC_DeviceDescriptor
-                0x0800a870        0xc CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
-                0x0800a870                USBD_CDC_DeviceDescriptor
+                0x0800a868        0xc CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800a868                USBD_CDC_DeviceDescriptor
  .text.USBD_CDC_LangIDStrDescriptor
-                0x0800a87c        0xc CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
-                0x0800a87c                USBD_CDC_LangIDStrDescriptor
+                0x0800a874        0xc CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800a874                USBD_CDC_LangIDStrDescriptor
  .text.USBD_CDC_ManufacturerStrDescriptor
-                0x0800a888       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
-                0x0800a888                USBD_CDC_ManufacturerStrDescriptor
+                0x0800a880       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800a880                USBD_CDC_ManufacturerStrDescriptor
  .text.USBD_CDC_ProductStrDescriptor
-                0x0800a8a0       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
-                0x0800a8a0                USBD_CDC_ProductStrDescriptor
+                0x0800a898       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800a898                USBD_CDC_ProductStrDescriptor
  .text.USBD_CDC_ConfigStrDescriptor
-                0x0800a8b8       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
-                0x0800a8b8                USBD_CDC_ConfigStrDescriptor
+                0x0800a8b0       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800a8b0                USBD_CDC_ConfigStrDescriptor
  .text.USBD_CDC_InterfaceStrDescriptor
-                0x0800a8d0       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
-                0x0800a8d0                USBD_CDC_InterfaceStrDescriptor
+                0x0800a8c8       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800a8c8                USBD_CDC_InterfaceStrDescriptor
  .text.USBD_CDC_SerialStrDescriptor
-                0x0800a8e8      0x138 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
-                0x0800a8e8                USBD_CDC_SerialStrDescriptor
+                0x0800a8e0      0x138 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800a8e0                USBD_CDC_SerialStrDescriptor
  .text.CDC_DeInit_FS
-                0x0800aa20        0x4 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
+                0x0800aa18        0x4 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
  .text.CDC_Control_FS
-                0x0800aa24        0x4 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
+                0x0800aa1c        0x4 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
  .text.CDC_TransmitCplt_FS
-                0x0800aa28        0x4 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
+                0x0800aa20        0x4 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
  .text.CDC_Receive_FS
-                0x0800aa2c       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
+                0x0800aa24       0x18 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
  .text.CDC_Init_FS
-                0x0800aa44       0x24 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
+                0x0800aa3c       0x24 CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
  .text.CDC_Transmit_FS
-                0x0800aa68       0x2c CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
-                0x0800aa68                CDC_Transmit_FS
+                0x0800aa60       0x2c CMakeFiles/firmware.dir/USB_Device/App/usbd_cdc_if.c.obj
+                0x0800aa60                CDC_Transmit_FS
  .text.HAL_PCD_MspInit
-                0x0800aa94       0x68 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800aa94                HAL_PCD_MspInit
+                0x0800aa8c       0x68 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800aa8c                HAL_PCD_MspInit
  .text.HAL_PCD_SetupStageCallback
-                0x0800aafc        0xc CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800aafc                HAL_PCD_SetupStageCallback
+                0x0800aaf4        0xc CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800aaf4                HAL_PCD_SetupStageCallback
  .text.HAL_PCD_DataOutStageCallback
-                0x0800ab08       0x14 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ab08                HAL_PCD_DataOutStageCallback
+                0x0800ab00       0x14 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ab00                HAL_PCD_DataOutStageCallback
  .text.HAL_PCD_DataInStageCallback
-                0x0800ab1c       0x14 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ab1c                HAL_PCD_DataInStageCallback
+                0x0800ab14       0x14 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ab14                HAL_PCD_DataInStageCallback
  .text.HAL_PCD_SOFCallback
-                0x0800ab30        0x8 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ab30                HAL_PCD_SOFCallback
+                0x0800ab28        0x8 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ab28                HAL_PCD_SOFCallback
  .text.HAL_PCD_ResetCallback
-                0x0800ab38       0x24 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ab38                HAL_PCD_ResetCallback
+                0x0800ab30       0x24 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ab30                HAL_PCD_ResetCallback
  .text.HAL_PCD_SuspendCallback
-                0x0800ab5c       0x20 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ab5c                HAL_PCD_SuspendCallback
+                0x0800ab54       0x20 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ab54                HAL_PCD_SuspendCallback
  .text.HAL_PCD_ResumeCallback
-                0x0800ab7c       0x34 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ab7c                HAL_PCD_ResumeCallback
+                0x0800ab74       0x34 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ab74                HAL_PCD_ResumeCallback
  .text.USBD_LL_Init
-                0x0800abb0       0x88 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800abb0                USBD_LL_Init
+                0x0800aba8       0x88 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800aba8                USBD_LL_Init
  .text.USBD_LL_Start
-                0x0800ac38       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ac38                USBD_LL_Start
+                0x0800ac30       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ac30                USBD_LL_Start
  .text.USBD_LL_OpenEP
-                0x0800ac50       0x1c CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ac50                USBD_LL_OpenEP
+                0x0800ac48       0x1c CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ac48                USBD_LL_OpenEP
  .text.USBD_LL_CloseEP
-                0x0800ac6c       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ac6c                USBD_LL_CloseEP
+                0x0800ac64       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ac64                USBD_LL_CloseEP
  .text.USBD_LL_StallEP
-                0x0800ac84       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ac84                USBD_LL_StallEP
+                0x0800ac7c       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ac7c                USBD_LL_StallEP
  .text.USBD_LL_ClearStallEP
-                0x0800ac9c       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ac9c                USBD_LL_ClearStallEP
+                0x0800ac94       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ac94                USBD_LL_ClearStallEP
  .text.USBD_LL_IsStallEP
-                0x0800acb4       0x28 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800acb4                USBD_LL_IsStallEP
+                0x0800acac       0x28 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800acac                USBD_LL_IsStallEP
  .text.USBD_LL_SetUSBAddress
-                0x0800acdc       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800acdc                USBD_LL_SetUSBAddress
+                0x0800acd4       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800acd4                USBD_LL_SetUSBAddress
  .text.USBD_LL_Transmit
-                0x0800acf4       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800acf4                USBD_LL_Transmit
+                0x0800acec       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800acec                USBD_LL_Transmit
  .text.USBD_LL_PrepareReceive
-                0x0800ad0c       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ad0c                USBD_LL_PrepareReceive
+                0x0800ad04       0x18 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ad04                USBD_LL_PrepareReceive
  .text.USBD_LL_GetRxDataSize
-                0x0800ad24        0x8 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ad24                USBD_LL_GetRxDataSize
+                0x0800ad1c        0x8 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ad1c                USBD_LL_GetRxDataSize
  .text.HAL_PCDEx_LPM_Callback
-                0x0800ad2c       0x68 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ad2c                HAL_PCDEx_LPM_Callback
+                0x0800ad24       0x68 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ad24                HAL_PCDEx_LPM_Callback
  .text.USBD_static_malloc
-                0x0800ad94        0x8 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ad94                USBD_static_malloc
+                0x0800ad8c        0x8 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ad8c                USBD_static_malloc
  .text.USBD_static_free
-                0x0800ad9c        0x4 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
-                0x0800ad9c                USBD_static_free
+                0x0800ad94        0x4 CMakeFiles/firmware.dir/USB_Device/Target/usbd_conf.c.obj
+                0x0800ad94                USBD_static_free
  .text.SystemClock_Config
-                0x0800ada0       0x78 CMakeFiles/firmware.dir/Core/Src/main.c.obj
-                0x0800ada0                SystemClock_Config
+                0x0800ad98       0x78 CMakeFiles/firmware.dir/Core/Src/main.c.obj
+                0x0800ad98                SystemClock_Config
  .text.startup.main
-                0x0800ae18      0x420 CMakeFiles/firmware.dir/Core/Src/main.c.obj
-                0x0800ae18                main
+                0x0800ae10      0x420 CMakeFiles/firmware.dir/Core/Src/main.c.obj
+                0x0800ae10                main
  .text.Error_Handler
-                0x0800b238        0x4 CMakeFiles/firmware.dir/Core/Src/main.c.obj
-                0x0800b238                Error_Handler
+                0x0800b230        0x4 CMakeFiles/firmware.dir/Core/Src/main.c.obj
+                0x0800b230                Error_Handler
  .text.NMI_Handler
-                0x0800b23c        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b23c                NMI_Handler
+                0x0800b234        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b234                NMI_Handler
  .text.HardFault_Handler
-                0x0800b240        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b240                HardFault_Handler
+                0x0800b238        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b238                HardFault_Handler
  .text.MemManage_Handler
-                0x0800b244        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b244                MemManage_Handler
+                0x0800b23c        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b23c                MemManage_Handler
  .text.BusFault_Handler
-                0x0800b248        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b248                BusFault_Handler
+                0x0800b240        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b240                BusFault_Handler
  .text.UsageFault_Handler
-                0x0800b24c        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b24c                UsageFault_Handler
+                0x0800b244        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b244                UsageFault_Handler
  .text.SVC_Handler
-                0x0800b250        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b250                SVC_Handler
+                0x0800b248        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b248                SVC_Handler
  .text.DebugMon_Handler
-                0x0800b254        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b254                DebugMon_Handler
+                0x0800b24c        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b24c                DebugMon_Handler
  .text.PendSV_Handler
-                0x0800b258        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b258                PendSV_Handler
+                0x0800b250        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b250                PendSV_Handler
  .text.SysTick_Handler
-                0x0800b25c        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b25c                SysTick_Handler
+                0x0800b254        0x4 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b254                SysTick_Handler
  .text.USB_LP_IRQHandler
-                0x0800b260        0xc CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b260                USB_LP_IRQHandler
+                0x0800b258        0xc CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b258                USB_LP_IRQHandler
  .text.TIM1_UP_TIM16_IRQHandler
-                0x0800b26c        0xc CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b26c                TIM1_UP_TIM16_IRQHandler
+                0x0800b264        0xc CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b264                TIM1_UP_TIM16_IRQHandler
  .text.TIM6_DAC_IRQHandler
-                0x0800b278        0xc CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
-                0x0800b278                TIM6_DAC_IRQHandler
+                0x0800b270        0xc CMakeFiles/firmware.dir/Core/Src/stm32g4xx_it.c.obj
+                0x0800b270                TIM6_DAC_IRQHandler
  .text.HAL_MspInit
-                0x0800b284       0x34 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
-                0x0800b284                HAL_MspInit
+                0x0800b27c       0x34 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x0800b27c                HAL_MspInit
  .text.HAL_CORDIC_MspInit
-                0x0800b2b8       0x2c CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
-                0x0800b2b8                HAL_CORDIC_MspInit
- *fill*         0x0800b2e4        0x4 
+                0x0800b2b0       0x2c CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x0800b2b0                HAL_CORDIC_MspInit
+ *fill*         0x0800b2dc        0x4 
  .text.HAL_I2C_MspInit
-                0x0800b2e8      0x110 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
-                0x0800b2e8                HAL_I2C_MspInit
+                0x0800b2e0      0x110 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x0800b2e0                HAL_I2C_MspInit
  .text.HAL_SPI_MspInit
-                0x0800b3f8      0x11c CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
-                0x0800b3f8                HAL_SPI_MspInit
+                0x0800b3f0      0x11c CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x0800b3f0                HAL_SPI_MspInit
  .text.HAL_TIM_Base_MspInit
-                0x0800b514       0x78 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
-                0x0800b514                HAL_TIM_Base_MspInit
- *fill*         0x0800b58c        0x4 
+                0x0800b50c       0x78 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x0800b50c                HAL_TIM_Base_MspInit
+ *fill*         0x0800b584        0x4 
  .text.HAL_TIM_MspPostInit
-                0x0800b590       0x60 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
-                0x0800b590                HAL_TIM_MspPostInit
+                0x0800b588       0x60 CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x0800b588                HAL_TIM_MspPostInit
  .text.HAL_UART_MspInit
-                0x0800b5f0       0x9c CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
-                0x0800b5f0                HAL_UART_MspInit
- .text._sbrk    0x0800b68c       0x48 CMakeFiles/firmware.dir/Core/Src/sysmem.c.obj
-                0x0800b68c                _sbrk
- .text._getpid  0x0800b6d4        0x4 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
-                0x0800b6d4                _getpid
- .text._kill    0x0800b6d8       0x10 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
-                0x0800b6d8                _kill
- .text._exit    0x0800b6e8        0xc CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
-                0x0800b6e8                _exit
- .text._read    0x0800b6f4       0x1c CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
-                0x0800b6f4                _read
- .text._close   0x0800b710        0x8 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
-                0x0800b710                _close
- .text._fstat   0x0800b718        0xc CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
-                0x0800b718                _fstat
- .text._isatty  0x0800b724        0x4 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
-                0x0800b724                _isatty
- .text._lseek   0x0800b728        0x4 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
-                0x0800b728                _lseek
+                0x0800b5e8       0x9c CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
+                0x0800b5e8                HAL_UART_MspInit
+ .text._sbrk    0x0800b684       0x48 CMakeFiles/firmware.dir/Core/Src/sysmem.c.obj
+                0x0800b684                _sbrk
+ .text._getpid  0x0800b6cc        0x4 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
+                0x0800b6cc                _getpid
+ .text._kill    0x0800b6d0       0x10 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
+                0x0800b6d0                _kill
+ .text._exit    0x0800b6e0        0xc CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
+                0x0800b6e0                _exit
+ .text._read    0x0800b6ec       0x1c CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
+                0x0800b6ec                _read
+ .text._close   0x0800b708        0x8 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
+                0x0800b708                _close
+ .text._fstat   0x0800b710        0xc CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
+                0x0800b710                _fstat
+ .text._isatty  0x0800b71c        0x4 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
+                0x0800b71c                _isatty
+ .text._lseek   0x0800b720        0x4 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
+                0x0800b720                _lseek
  .text.Reset_Handler
-                0x0800b72c       0x50 CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj
-                0x0800b72c                Reset_Handler
+                0x0800b724       0x50 CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj
+                0x0800b724                Reset_Handler
  .text.Default_Handler
-                0x0800b77c        0x2 CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj
-                0x0800b77c                RTC_Alarm_IRQHandler
-                0x0800b77c                EXTI2_IRQHandler
-                0x0800b77c                TIM8_TRG_COM_IRQHandler
-                0x0800b77c                TIM8_CC_IRQHandler
-                0x0800b77c                TIM1_CC_IRQHandler
-                0x0800b77c                USB_HP_IRQHandler
-                0x0800b77c                CORDIC_IRQHandler
-                0x0800b77c                EXTI3_IRQHandler
-                0x0800b77c                I2C3_ER_IRQHandler
-                0x0800b77c                EXTI0_IRQHandler
-                0x0800b77c                I2C2_EV_IRQHandler
-                0x0800b77c                FPU_IRQHandler
-                0x0800b77c                FDCAN1_IT1_IRQHandler
-                0x0800b77c                ADC1_2_IRQHandler
-                0x0800b77c                SPI1_IRQHandler
-                0x0800b77c                TIM8_UP_IRQHandler
-                0x0800b77c                DMA2_Channel2_IRQHandler
-                0x0800b77c                DMA1_Channel4_IRQHandler
-                0x0800b77c                USART3_IRQHandler
-                0x0800b77c                TIM4_IRQHandler
-                0x0800b77c                DMA2_Channel1_IRQHandler
-                0x0800b77c                I2C1_EV_IRQHandler
-                0x0800b77c                DMA1_Channel6_IRQHandler
-                0x0800b77c                UART4_IRQHandler
-                0x0800b77c                DMA2_Channel4_IRQHandler
-                0x0800b77c                TIM3_IRQHandler
-                0x0800b77c                RCC_IRQHandler
-                0x0800b77c                DMA1_Channel1_IRQHandler
-                0x0800b77c                Default_Handler
-                0x0800b77c                RTC_TAMP_LSECSS_IRQHandler
-                0x0800b77c                FMAC_IRQHandler
-                0x0800b77c                EXTI15_10_IRQHandler
-                0x0800b77c                TIM7_IRQHandler
-                0x0800b77c                UCPD1_IRQHandler
-                0x0800b77c                I2C3_EV_IRQHandler
-                0x0800b77c                EXTI9_5_IRQHandler
-                0x0800b77c                RTC_WKUP_IRQHandler
-                0x0800b77c                PVD_PVM_IRQHandler
-                0x0800b77c                SPI2_IRQHandler
-                0x0800b77c                DMA2_Channel5_IRQHandler
-                0x0800b77c                CRS_IRQHandler
-                0x0800b77c                DMA1_Channel5_IRQHandler
-                0x0800b77c                EXTI4_IRQHandler
-                0x0800b77c                RNG_IRQHandler
-                0x0800b77c                TIM1_TRG_COM_TIM17_IRQHandler
-                0x0800b77c                DMA1_Channel3_IRQHandler
-                0x0800b77c                WWDG_IRQHandler
-                0x0800b77c                LPUART1_IRQHandler
-                0x0800b77c                DMA2_Channel6_IRQHandler
-                0x0800b77c                FDCAN1_IT0_IRQHandler
-                0x0800b77c                TIM2_IRQHandler
-                0x0800b77c                COMP1_2_3_IRQHandler
-                0x0800b77c                EXTI1_IRQHandler
-                0x0800b77c                USART2_IRQHandler
-                0x0800b77c                I2C2_ER_IRQHandler
-                0x0800b77c                DMA1_Channel2_IRQHandler
-                0x0800b77c                TIM8_BRK_IRQHandler
-                0x0800b77c                FLASH_IRQHandler
-                0x0800b77c                USART1_IRQHandler
-                0x0800b77c                SPI3_IRQHandler
-                0x0800b77c                I2C1_ER_IRQHandler
-                0x0800b77c                LPTIM1_IRQHandler
-                0x0800b77c                DMAMUX_OVR_IRQHandler
-                0x0800b77c                USBWakeUp_IRQHandler
-                0x0800b77c                SAI1_IRQHandler
-                0x0800b77c                DMA2_Channel3_IRQHandler
-                0x0800b77c                COMP4_IRQHandler
-                0x0800b77c                TIM1_BRK_TIM15_IRQHandler
- *fill*         0x0800b77e        0x2 
+                0x0800b774        0x2 CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj
+                0x0800b774                RTC_Alarm_IRQHandler
+                0x0800b774                EXTI2_IRQHandler
+                0x0800b774                TIM8_TRG_COM_IRQHandler
+                0x0800b774                TIM8_CC_IRQHandler
+                0x0800b774                TIM1_CC_IRQHandler
+                0x0800b774                USB_HP_IRQHandler
+                0x0800b774                CORDIC_IRQHandler
+                0x0800b774                EXTI3_IRQHandler
+                0x0800b774                I2C3_ER_IRQHandler
+                0x0800b774                EXTI0_IRQHandler
+                0x0800b774                I2C2_EV_IRQHandler
+                0x0800b774                FPU_IRQHandler
+                0x0800b774                FDCAN1_IT1_IRQHandler
+                0x0800b774                ADC1_2_IRQHandler
+                0x0800b774                SPI1_IRQHandler
+                0x0800b774                TIM8_UP_IRQHandler
+                0x0800b774                DMA2_Channel2_IRQHandler
+                0x0800b774                DMA1_Channel4_IRQHandler
+                0x0800b774                USART3_IRQHandler
+                0x0800b774                TIM4_IRQHandler
+                0x0800b774                DMA2_Channel1_IRQHandler
+                0x0800b774                I2C1_EV_IRQHandler
+                0x0800b774                DMA1_Channel6_IRQHandler
+                0x0800b774                UART4_IRQHandler
+                0x0800b774                DMA2_Channel4_IRQHandler
+                0x0800b774                TIM3_IRQHandler
+                0x0800b774                RCC_IRQHandler
+                0x0800b774                DMA1_Channel1_IRQHandler
+                0x0800b774                Default_Handler
+                0x0800b774                RTC_TAMP_LSECSS_IRQHandler
+                0x0800b774                FMAC_IRQHandler
+                0x0800b774                EXTI15_10_IRQHandler
+                0x0800b774                TIM7_IRQHandler
+                0x0800b774                UCPD1_IRQHandler
+                0x0800b774                I2C3_EV_IRQHandler
+                0x0800b774                EXTI9_5_IRQHandler
+                0x0800b774                RTC_WKUP_IRQHandler
+                0x0800b774                PVD_PVM_IRQHandler
+                0x0800b774                SPI2_IRQHandler
+                0x0800b774                DMA2_Channel5_IRQHandler
+                0x0800b774                CRS_IRQHandler
+                0x0800b774                DMA1_Channel5_IRQHandler
+                0x0800b774                EXTI4_IRQHandler
+                0x0800b774                RNG_IRQHandler
+                0x0800b774                TIM1_TRG_COM_TIM17_IRQHandler
+                0x0800b774                DMA1_Channel3_IRQHandler
+                0x0800b774                WWDG_IRQHandler
+                0x0800b774                LPUART1_IRQHandler
+                0x0800b774                DMA2_Channel6_IRQHandler
+                0x0800b774                FDCAN1_IT0_IRQHandler
+                0x0800b774                TIM2_IRQHandler
+                0x0800b774                COMP1_2_3_IRQHandler
+                0x0800b774                EXTI1_IRQHandler
+                0x0800b774                USART2_IRQHandler
+                0x0800b774                I2C2_ER_IRQHandler
+                0x0800b774                DMA1_Channel2_IRQHandler
+                0x0800b774                TIM8_BRK_IRQHandler
+                0x0800b774                FLASH_IRQHandler
+                0x0800b774                USART1_IRQHandler
+                0x0800b774                SPI3_IRQHandler
+                0x0800b774                I2C1_ER_IRQHandler
+                0x0800b774                LPTIM1_IRQHandler
+                0x0800b774                DMAMUX_OVR_IRQHandler
+                0x0800b774                USBWakeUp_IRQHandler
+                0x0800b774                SAI1_IRQHandler
+                0x0800b774                DMA2_Channel3_IRQHandler
+                0x0800b774                COMP4_IRQHandler
+                0x0800b774                TIM1_BRK_TIM15_IRQHandler
+ *fill*         0x0800b776        0x2 
  .text.InitRDIP
-                0x0800b780       0x70 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
-                0x0800b780                InitRDIP
- .text.RunRDIP  0x0800b7f0       0x88 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
-                0x0800b7f0                RunRDIP
- .text.FOCLoop  0x0800b878       0x9c CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
-                0x0800b878                FOCLoop
+                0x0800b778       0x70 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x0800b778                InitRDIP
+ .text.RunRDIP  0x0800b7e8       0xd4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x0800b7e8                RunRDIP
+ .text.FOCLoop  0x0800b8bc       0xf8 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x0800b8bc                FOCLoop
  .text.HAL_TIM_PeriodElapsedCallback
-                0x0800b914       0x14 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
-                0x0800b914                HAL_TIM_PeriodElapsedCallback
+                0x0800b9b4       0x68 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x0800b9b4                HAL_TIM_PeriodElapsedCallback
  .text.startup._GLOBAL__sub_I_motorEncoder
-                0x0800b928       0x20 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .text._write   0x0800b948       0x14 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
-                0x0800b948                _write
+                0x0800ba1c       0x20 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+ .text._write   0x0800ba3c       0x14 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x0800ba3c                _write
  .text._ZN6Logger7ServiceEv
-                0x0800b95c       0x34 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
-                0x0800b95c                Logger::Service()
+                0x0800ba50       0x34 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x0800ba50                Logger::Service()
  .text._Z8printValf
-                0x0800b990       0x7c CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
-                0x0800b990                printVal(float)
+                0x0800ba84       0x98 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x0800ba84                printVal(float)
  .text._Z8printValPKc
-                0x0800ba0c       0x2c CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
-                0x0800ba0c                printVal(char const*)
+                0x0800bb1c       0x2c CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x0800bb1c                printVal(char const*)
  .text.startup._GLOBAL__sub_I__write
-                0x0800ba38       0x28 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x0800bb48       0x28 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
  .text._ZN10pwm_output4InitEP17TIM_HandleTypeDef
-                0x0800ba60       0x50 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
-                0x0800ba60                pwm_output::Init(TIM_HandleTypeDef*)
+                0x0800bb70       0x50 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+                0x0800bb70                pwm_output::Init(TIM_HandleTypeDef*)
  .text._ZN10pwm_output17SetPhaseDutyCycleEfff
-                0x0800bab0       0xb0 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
-                0x0800bab0                pwm_output::SetPhaseDutyCycle(float, float, float)
+                0x0800bbc0       0xb0 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+                0x0800bbc0                pwm_output::SetPhaseDutyCycle(float, float, float)
  .text.__aeabi_atexit
-                0x0800bb60        0xa C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(atexit_arm.o)
-                0x0800bb60                __aeabi_atexit
+                0x0800bc70        0xa C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(atexit_arm.o)
+                0x0800bc70                __aeabi_atexit
  .text._ZNSt11char_traitsIcE4copyEPcPKcj.isra.0
-                0x0800bb6a        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+                0x0800bc7a        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
  .text._ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE11_S_allocateERS3_j
-                0x0800bb72       0x12 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
-                0x0800bb72                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_S_allocate(std::allocator<char>&, unsigned int)
+                0x0800bc82       0x12 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+                0x0800bc82                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_S_allocate(std::allocator<char>&, unsigned int)
  .text._ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERjj
-                0x0800bb84       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
-                0x0800bb84                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_create(unsigned int&, unsigned int)
+                0x0800bc94       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+                0x0800bc94                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_create(unsigned int&, unsigned int)
  .text._ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv
-                0x0800bbc0       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
-                0x0800bbc0                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()
+                0x0800bcd0       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+                0x0800bcd0                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()
  .text._ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7_S_copyEPcPKcj
-                0x0800bbd0        0xe C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
-                0x0800bbd0                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_S_copy(char*, char const*, unsigned int)
+                0x0800bce0        0xe C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+                0x0800bce0                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_S_copy(char*, char const*, unsigned int)
  .text._ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_mutateEjjPKcj
-                0x0800bbde       0x7c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
-                0x0800bbde                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned int, unsigned int, char const*, unsigned int)
+                0x0800bcee       0x7c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+                0x0800bcee                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned int, unsigned int, char const*, unsigned int)
  .text._ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEED2Ev
-                0x0800bc5a        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
-                0x0800bc5a                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string()
-                0x0800bc5a                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string()
+                0x0800bd6a        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+                0x0800bd6a                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string()
+                0x0800bd6a                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::~basic_string()
  .text._ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcj
-                0x0800bc66       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
-                0x0800bc66                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned int)
- .text._ZdlPv   0x0800bca6        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(del_op.o)
-                0x0800bca6                operator delete(void*)
- .text._Znwj    0x0800bcaa       0x22 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_op.o)
-                0x0800bcaa                operator new(unsigned int)
+                0x0800bd76       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+                0x0800bd76                std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_append(char const*, unsigned int)
+ .text._ZdlPv   0x0800bdb6        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(del_op.o)
+                0x0800bdb6                operator delete(void*)
+ .text._Znwj    0x0800bdba       0x22 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_op.o)
+                0x0800bdba                operator new(unsigned int)
  .text.unlikely._ZSt17__throw_bad_allocv
-                0x0800bccc        0x6 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(functexcept.o)
-                0x0800bccc                std::__throw_bad_alloc()
+                0x0800bddc        0x6 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(functexcept.o)
+                0x0800bddc                std::__throw_bad_alloc()
  .text.unlikely._ZSt20__throw_length_errorPKc
-                0x0800bcd2        0x6 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(functexcept.o)
-                0x0800bcd2                std::__throw_length_error(char const*)
+                0x0800bde2        0x6 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(functexcept.o)
+                0x0800bde2                std::__throw_length_error(char const*)
  .text._ZSt15get_new_handlerv
-                0x0800bcd8       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_handler.o)
-                0x0800bcd8                std::get_new_handler()
- .text.fmodf    0x0800bce8       0x58 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_fmod.o)
-                0x0800bce8                fmodf
- .text.cosf     0x0800bd40       0x70 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
-                0x0800bd40                cosf
- .text.sinf     0x0800bdb0       0x74 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
-                0x0800bdb0                sinf
+                0x0800bde8       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_handler.o)
+                0x0800bde8                std::get_new_handler()
+ .text.fmodf    0x0800bdf8       0x58 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_fmod.o)
+                0x0800bdf8                fmodf
+ .text.cosf     0x0800be50       0x70 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
+                0x0800be50                cosf
+ .text.sinf     0x0800bec0       0x74 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+                0x0800bec0                sinf
  .text.__kernel_cosf
-                0x0800be24      0x104 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
-                0x0800be24                __kernel_cosf
+                0x0800bf34      0x104 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+                0x0800bf34                __kernel_cosf
  .text.__kernel_sinf
-                0x0800bf28       0x90 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
-                0x0800bf28                __kernel_sinf
+                0x0800c038       0x90 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+                0x0800c038                __kernel_sinf
  .text.__ieee754_fmodf
-                0x0800bfb8      0x188 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_fmod.o)
-                0x0800bfb8                __ieee754_fmodf
+                0x0800c0c8      0x188 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_fmod.o)
+                0x0800c0c8                __ieee754_fmodf
  .text.__ieee754_rem_pio2f
-                0x0800c140      0x26c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
-                0x0800c140                __ieee754_rem_pio2f
- .text.fabsf    0x0800c3ac       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
-                0x0800c3ac                fabsf
+                0x0800c250      0x26c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+                0x0800c250                __ieee754_rem_pio2f
+ .text.fabsf    0x0800c4bc       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+                0x0800c4bc                fabsf
  .text.__kernel_rem_pio2f
-                0x0800c3bc      0x694 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
-                0x0800c3bc                __kernel_rem_pio2f
- .text.scalbnf  0x0800ca50       0xdc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
-                0x0800ca50                scalbnf
- .text.floorf   0x0800cb2c       0x94 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
-                0x0800cb2c                floorf
+                0x0800c4cc      0x694 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x0800c4cc                __kernel_rem_pio2f
+ .text.scalbnf  0x0800cb60       0xdc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+                0x0800cb60                scalbnf
+ .text.floorf   0x0800cc3c       0x94 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+                0x0800cc3c                floorf
  .text.__udivmoddi4
-                0x0800cbc0      0x320 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x0800cbc0                __udivmoddi4
- .text.abort    0x0800cee0        0xe C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-abort.o)
-                0x0800cee0                abort
- *fill*         0x0800ceee        0x2 
- .text.malloc   0x0800cef0       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-malloc.o)
-                0x0800cef0                malloc
- .text.free     0x0800cf00       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-malloc.o)
-                0x0800cf00                free
+                0x0800ccd0      0x320 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x0800ccd0                __udivmoddi4
+ .text.abort    0x0800cff0        0xe C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-abort.o)
+                0x0800cff0                abort
+ *fill*         0x0800cffe        0x2 
+ .text.malloc   0x0800d000       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-malloc.o)
+                0x0800d000                malloc
+ .text.free     0x0800d010       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-malloc.o)
+                0x0800d010                free
  .text.sbrk_aligned
-                0x0800cf10       0x44 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+                0x0800d020       0x44 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
  .text._malloc_r
-                0x0800cf54       0xf8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
-                0x0800cf54                _malloc_r
+                0x0800d064       0xf8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+                0x0800d064                _malloc_r
  .text.__malloc_lock
-                0x0800d04c        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
-                0x0800d04c                __malloc_lock
+                0x0800d15c        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+                0x0800d15c                __malloc_lock
  .text.__malloc_unlock
-                0x0800d058        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
-                0x0800d058                __malloc_unlock
+                0x0800d168        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+                0x0800d168                __malloc_unlock
  .text.__cxa_atexit
-                0x0800d064       0x1c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-cxa_atexit.o)
-                0x0800d064                __cxa_atexit
- .text.__cvt    0x0800d080       0xbe C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
-                0x0800d080                __cvt
+                0x0800d174       0x1c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-cxa_atexit.o)
+                0x0800d174                __cxa_atexit
+ .text.__cvt    0x0800d190       0xbe C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
+                0x0800d190                __cvt
  .text.__exponent
-                0x0800d13e       0x76 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
-                0x0800d13e                __exponent
+                0x0800d24e       0x76 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
+                0x0800d24e                __exponent
  .text._printf_float
-                0x0800d1b4      0x448 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
-                0x0800d1b4                _printf_float
+                0x0800d2c4      0x448 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
+                0x0800d2c4                _printf_float
  .text._printf_common
-                0x0800d5fc       0xea C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_i.o)
-                0x0800d5fc                _printf_common
- *fill*         0x0800d6e6        0x2 
+                0x0800d70c       0xea C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_i.o)
+                0x0800d70c                _printf_common
+ *fill*         0x0800d7f6        0x2 
  .text._printf_i
-                0x0800d6e8      0x254 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_i.o)
-                0x0800d6e8                _printf_i
- .text.std      0x0800d93c       0x6c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                0x0800d7f8      0x254 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_i.o)
+                0x0800d7f8                _printf_i
+ .text.std      0x0800da4c       0x6c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
  .text.stdio_exit_handler
-                0x0800d9a8       0x18 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                0x0800dab8       0x18 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
  .text.cleanup_stdio
-                0x0800d9c0       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                0x0800dad0       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
  .text.global_stdio_init.part.0
-                0x0800da00       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                0x0800db10       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
  .text.__sfp_lock_acquire
-                0x0800da40        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
-                0x0800da40                __sfp_lock_acquire
+                0x0800db50        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                0x0800db50                __sfp_lock_acquire
  .text.__sfp_lock_release
-                0x0800da4c        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
-                0x0800da4c                __sfp_lock_release
- .text.__sinit  0x0800da58       0x30 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
-                0x0800da58                __sinit
+                0x0800db5c        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                0x0800db5c                __sfp_lock_release
+ .text.__sinit  0x0800db68       0x30 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                0x0800db68                __sinit
  .text._fwalk_sglue
-                0x0800da88       0x3a C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
-                0x0800da88                _fwalk_sglue
- *fill*         0x0800dac2        0x2 
+                0x0800db98       0x3a C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
+                0x0800db98                _fwalk_sglue
+ *fill*         0x0800dbd2        0x2 
  .text.snprintf
-                0x0800dac4       0x64 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-snprintf.o)
-                0x0800dac4                sniprintf
-                0x0800dac4                snprintf
- .text.__sread  0x0800db28       0x22 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
-                0x0800db28                __sread
+                0x0800dbd4       0x64 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-snprintf.o)
+                0x0800dbd4                sniprintf
+                0x0800dbd4                snprintf
+ .text.__sread  0x0800dc38       0x22 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+                0x0800dc38                __sread
  .text.__swrite
-                0x0800db4a       0x38 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
-                0x0800db4a                __swrite
- .text.__sseek  0x0800db82       0x26 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
-                0x0800db82                __sseek
+                0x0800dc5a       0x38 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+                0x0800dc5a                __swrite
+ .text.__sseek  0x0800dc92       0x26 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+                0x0800dc92                __sseek
  .text.__sclose
-                0x0800dba8        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
-                0x0800dba8                __sclose
- .text.memmove  0x0800dbb0       0x32 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memmove.o)
-                0x0800dbb0                memmove
- .text.memset   0x0800dbe2       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
-                0x0800dbe2                memset
+                0x0800dcb8        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+                0x0800dcb8                __sclose
+ .text.memmove  0x0800dcc0       0x32 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memmove.o)
+                0x0800dcc0                memmove
+ .text.memset   0x0800dcf2       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+                0x0800dcf2                memset
  .text._raise_r
-                0x0800dbf2       0x50 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signal.o)
-                0x0800dbf2                _raise_r
- *fill*         0x0800dc42        0x2 
- .text.raise    0x0800dc44       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signal.o)
-                0x0800dc44                raise
+                0x0800dd02       0x50 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signal.o)
+                0x0800dd02                _raise_r
+ *fill*         0x0800dd52        0x2 
+ .text.raise    0x0800dd54       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signal.o)
+                0x0800dd54                raise
  .text._localeconv_r
-                0x0800dc54        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-localeconv.o)
-                0x0800dc54                _localeconv_r
+                0x0800dd64        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-localeconv.o)
+                0x0800dd64                _localeconv_r
  .text._close_r
-                0x0800dc5c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
-                0x0800dc5c                _close_r
+                0x0800dd6c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
+                0x0800dd6c                _close_r
  .text._lseek_r
-                0x0800dc7c       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
-                0x0800dc7c                _lseek_r
- .text._read_r  0x0800dca0       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
-                0x0800dca0                _read_r
- .text._kill_r  0x0800dcc4       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signalr.o)
-                0x0800dcc4                _kill_r
+                0x0800dd8c       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
+                0x0800dd8c                _lseek_r
+ .text._read_r  0x0800ddb0       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
+                0x0800ddb0                _read_r
+ .text._kill_r  0x0800ddd4       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signalr.o)
+                0x0800ddd4                _kill_r
  .text._getpid_r
-                0x0800dce8        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signalr.o)
-                0x0800dce8                _getpid_r
- .text._sbrk_r  0x0800dcec       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
-                0x0800dcec                _sbrk_r
+                0x0800ddf8        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signalr.o)
+                0x0800ddf8                _getpid_r
+ .text._sbrk_r  0x0800ddfc       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
+                0x0800ddfc                _sbrk_r
  .text._write_r
-                0x0800dd0c       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
-                0x0800dd0c                _write_r
- .text.__errno  0x0800dd30        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
-                0x0800dd30                __errno
+                0x0800de1c       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
+                0x0800de1c                _write_r
+ .text.__errno  0x0800de40        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
+                0x0800de40                __errno
  .text.__libc_init_array
-                0x0800dd3c       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
-                0x0800dd3c                __libc_init_array
+                0x0800de4c       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+                0x0800de4c                __libc_init_array
  .text.__retarget_lock_init_recursive
-                0x0800dd84        0x2 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
-                0x0800dd84                __retarget_lock_init_recursive
+                0x0800de94        0x2 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+                0x0800de94                __retarget_lock_init_recursive
  .text.__retarget_lock_acquire_recursive
-                0x0800dd86        0x2 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
-                0x0800dd86                __retarget_lock_acquire_recursive
+                0x0800de96        0x2 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+                0x0800de96                __retarget_lock_acquire_recursive
  .text.__retarget_lock_release_recursive
-                0x0800dd88        0x2 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
-                0x0800dd88                __retarget_lock_release_recursive
- .text.memcpy   0x0800dd8a       0x1c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memcpy-stub.o)
-                0x0800dd8a                memcpy
- .text.quorem   0x0800dda6      0x110 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-dtoa.o)
- *fill*         0x0800deb6        0x2 
- .text._dtoa_r  0x0800deb8      0xbac C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-dtoa.o)
-                0x0800deb8                _dtoa_r
- .text._free_r  0x0800ea64       0x98 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
-                0x0800ea64                _free_r
- .text._Balloc  0x0800eafc       0x7c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800eafc                _Balloc
- .text._Bfree   0x0800eb78       0x44 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800eb78                _Bfree
+                0x0800de98        0x2 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+                0x0800de98                __retarget_lock_release_recursive
+ .text.memcpy   0x0800de9a       0x1c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memcpy-stub.o)
+                0x0800de9a                memcpy
+ .text.quorem   0x0800deb6      0x110 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-dtoa.o)
+ *fill*         0x0800dfc6        0x2 
+ .text._dtoa_r  0x0800dfc8      0xbac C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-dtoa.o)
+                0x0800dfc8                _dtoa_r
+ .text._free_r  0x0800eb74       0x98 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
+                0x0800eb74                _free_r
+ .text._Balloc  0x0800ec0c       0x7c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800ec0c                _Balloc
+ .text._Bfree   0x0800ec88       0x44 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800ec88                _Bfree
  .text.__multadd
-                0x0800ebbc       0x8c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800ebbc                __multadd
+                0x0800eccc       0x8c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800eccc                __multadd
  .text.__hi0bits
-                0x0800ec48       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800ec48                __hi0bits
+                0x0800ed58       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800ed58                __hi0bits
  .text.__lo0bits
-                0x0800ec84       0x5c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800ec84                __lo0bits
- .text.__i2b    0x0800ece0       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800ece0                __i2b
+                0x0800ed94       0x5c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800ed94                __lo0bits
+ .text.__i2b    0x0800edf0       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800edf0                __i2b
  .text.__multiply
-                0x0800ed0c      0x16c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800ed0c                __multiply
+                0x0800ee1c      0x16c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800ee1c                __multiply
  .text.__pow5mult
-                0x0800ee78       0xb8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800ee78                __pow5mult
+                0x0800ef88       0xb8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800ef88                __pow5mult
  .text.__lshift
-                0x0800ef30       0xe4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800ef30                __lshift
- .text.__mcmp   0x0800f014       0x36 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800f014                __mcmp
- *fill*         0x0800f04a        0x2 
- .text.__mdiff  0x0800f04c      0x130 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800f04c                __mdiff
- .text.__d2b    0x0800f17c       0xb0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x0800f17c                __d2b
+                0x0800f040       0xe4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800f040                __lshift
+ .text.__mcmp   0x0800f124       0x36 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800f124                __mcmp
+ *fill*         0x0800f15a        0x2 
+ .text.__mdiff  0x0800f15c      0x130 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800f15c                __mdiff
+ .text.__d2b    0x0800f28c       0xb0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x0800f28c                __d2b
  .text.__ssputs_r
-                0x0800f22c       0xc0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-svfprintf.o)
-                0x0800f22c                __ssputs_r
+                0x0800f33c       0xc0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-svfprintf.o)
+                0x0800f33c                __ssputs_r
  .text._svfprintf_r
-                0x0800f2ec      0x1f0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-svfprintf.o)
-                0x0800f2ec                _svfiprintf_r
-                0x0800f2ec                _svfprintf_r
+                0x0800f3fc      0x1f0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-svfprintf.o)
+                0x0800f3fc                _svfiprintf_r
+                0x0800f3fc                _svfprintf_r
  .text.__sflush_r
-                0x0800f4dc      0x100 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
-                0x0800f4dc                __sflush_r
+                0x0800f5ec      0x100 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+                0x0800f5ec                __sflush_r
  .text._fflush_r
-                0x0800f5dc       0x50 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
-                0x0800f5dc                _fflush_r
+                0x0800f6ec       0x50 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+                0x0800f6ec                _fflush_r
  .text.__assert_func
-                0x0800f62c       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-assert.o)
-                0x0800f62c                __assert_func
+                0x0800f73c       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-assert.o)
+                0x0800f73c                __assert_func
  .text._calloc_r
-                0x0800f668       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-callocr.o)
-                0x0800f668                _calloc_r
+                0x0800f778       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-callocr.o)
+                0x0800f778                _calloc_r
  .text.__ascii_mbtowc
-                0x0800f690       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mbtowc_r.o)
-                0x0800f690                __ascii_mbtowc
+                0x0800f7a0       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mbtowc_r.o)
+                0x0800f7a0                __ascii_mbtowc
  .text._realloc_r
-                0x0800f6b4       0x5c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reallocr.o)
-                0x0800f6b4                _realloc_r
+                0x0800f7c4       0x5c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reallocr.o)
+                0x0800f7c4                _realloc_r
  .text.__ascii_wctomb
-                0x0800f710       0x1a C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wctomb_r.o)
-                0x0800f710                __ascii_wctomb
- *fill*         0x0800f72a        0x2 
- .text.fprintf  0x0800f72c       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fprintf.o)
-                0x0800f72c                fiprintf
-                0x0800f72c                fprintf
+                0x0800f820       0x1a C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wctomb_r.o)
+                0x0800f820                __ascii_wctomb
+ *fill*         0x0800f83a        0x2 
+ .text.fprintf  0x0800f83c       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fprintf.o)
+                0x0800f83c                fiprintf
+                0x0800f83c                fprintf
  .text._malloc_usable_size_r
-                0x0800f750       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-msizer.o)
-                0x0800f750                _malloc_usable_size_r
+                0x0800f860       0x10 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-msizer.o)
+                0x0800f860                _malloc_usable_size_r
  .text.__sfputc_r
-                0x0800f760       0x2a C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
+                0x0800f870       0x2a C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
  .text.__sfputs_r
-                0x0800f78a       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
-                0x0800f78a                __sfputs_r
- *fill*         0x0800f7ae        0x2 
+                0x0800f89a       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
+                0x0800f89a                __sfputs_r
+ *fill*         0x0800f8be        0x2 
  .text._vfprintf_r
-                0x0800f7b0      0x228 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
-                0x0800f7b0                _vfprintf_r
-                0x0800f7b0                _vfiprintf_r
+                0x0800f8c0      0x228 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
+                0x0800f8c0                _vfprintf_r
+                0x0800f8c0                _vfiprintf_r
  .text.__swbuf_r
-                0x0800f9d8       0x7a C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wbuf.o)
-                0x0800f9d8                __swbuf_r
- *fill*         0x0800fa52        0x2 
+                0x0800fae8       0x7a C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wbuf.o)
+                0x0800fae8                __swbuf_r
+ *fill*         0x0800fb62        0x2 
  .text.__swsetup_r
-                0x0800fa54       0xa8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wsetup.o)
-                0x0800fa54                __swsetup_r
+                0x0800fb64       0xa8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wsetup.o)
+                0x0800fb64                __swsetup_r
  .text.__swhatbuf_r
-                0x0800fafc       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-makebuf.o)
-                0x0800fafc                __swhatbuf_r
+                0x0800fc0c       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-makebuf.o)
+                0x0800fc0c                __swhatbuf_r
  .text.__smakebuf_r
-                0x0800fb44       0x72 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-makebuf.o)
-                0x0800fb44                __smakebuf_r
- *fill*         0x0800fbb6        0x2 
+                0x0800fc54       0x72 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-makebuf.o)
+                0x0800fc54                __smakebuf_r
+ *fill*         0x0800fcc6        0x2 
  .text._fstat_r
-                0x0800fbb8       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fstatr.o)
-                0x0800fbb8                _fstat_r
+                0x0800fcc8       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fstatr.o)
+                0x0800fcc8                _fstat_r
  .text._isatty_r
-                0x0800fbdc       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-isattyr.o)
-                0x0800fbdc                _isatty_r
+                0x0800fcec       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-isattyr.o)
+                0x0800fcec                _isatty_r
  *(.glue_7)
- .glue_7        0x0800fbfc        0x0 linker stubs
+ .glue_7        0x0800fd0c        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x0800fbfc        0x0 linker stubs
+ .glue_7t       0x0800fd0c        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x0800fbfc        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x0800fd0c        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x0800fbfc        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0800fbfc                _init
- .init          0x0800fc00        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x0800fd0c        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0800fd0c                _init
+ .init          0x0800fd10        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x0800fc08        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0800fc08                _fini
- .fini          0x0800fc0c        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x0800fc14                        . = ALIGN (0x4)
-                0x0800fc14                        _etext = .
+ .fini          0x0800fd18        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0800fd18                _fini
+ .fini          0x0800fd1c        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0800fd24                        . = ALIGN (0x4)
+                0x0800fd24                        _etext = .
 
-.vfp11_veneer   0x0800fc14        0x0
- .vfp11_veneer  0x0800fc14        0x0 linker stubs
+.vfp11_veneer   0x0800fd24        0x0
+ .vfp11_veneer  0x0800fd24        0x0 linker stubs
 
-.v4_bx          0x0800fc14        0x0
- .v4_bx         0x0800fc14        0x0 linker stubs
+.v4_bx          0x0800fd24        0x0
+ .v4_bx         0x0800fd24        0x0 linker stubs
 
-.iplt           0x0800fc14        0x0
- .iplt          0x0800fc14        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x0800fd24        0x0
+ .iplt          0x0800fd24        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x0800fc18      0x86c
-                0x0800fc18                        . = ALIGN (0x4)
+.rodata         0x0800fd28      0x8cc
+                0x0800fd28                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.AHBPrescTable
-                0x0800fc18       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
-                0x0800fc18                AHBPrescTable
+                0x0800fd28       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
+                0x0800fd28                AHBPrescTable
  .rodata.APBPrescTable
-                0x0800fc28        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
-                0x0800fc28                APBPrescTable
+                0x0800fd38        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
+                0x0800fd38                APBPrescTable
  .rodata.UARTPrescTable
-                0x0800fc30       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c.obj
-                0x0800fc30                UARTPrescTable
+                0x0800fd40       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c.obj
+                0x0800fd40                UARTPrescTable
  .rodata.numerator.1
-                0x0800fc48        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj
+                0x0800fd58        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj
  .rodata.denominator.0
-                0x0800fc50        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj
+                0x0800fd60        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj
  .rodata.USBD_CDC_ManufacturerStrDescriptor.str1.4
-                0x0800fc58       0xab CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800fd68      0x107 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
                                  0x13 (size before relaxing)
  .rodata.USBD_CDC_ProductStrDescriptor.str1.4
-                0x0800fd03        0x0 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800fe6f        0x0 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
                                  0x16 (size before relaxing)
  .rodata.USBD_CDC_ConfigStrDescriptor.str1.4
-                0x0800fd03        0x0 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800fe6f        0x0 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
                                   0xb (size before relaxing)
  .rodata.USBD_CDC_InterfaceStrDescriptor.str1.4
-                0x0800fd03        0x0 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
+                0x0800fe6f        0x0 CMakeFiles/firmware.dir/USB_Device/App/usbd_desc.c.obj
                                   0xe (size before relaxing)
  .rodata.InitRDIP.str1.4
-                0x0800fd03        0x0 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x0800fe6f        0x0 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
                                   0xc (size before relaxing)
  .rodata.RunRDIP.str1.4
-                0x0800fd03        0x0 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
-                                 0x2f (size before relaxing)
+                0x0800fe6f        0x0 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                                 0x7f (size before relaxing)
  .rodata._Z8printValf.str1.4
-                0x0800fd03        0x0 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
-                                  0xa (size before relaxing)
+                0x0800fe6f        0x0 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                                 0x16 (size before relaxing)
  .rodata._ZN10pwm_output4InitEP17TIM_HandleTypeDef.str1.4
-                0x0800fd03        0x0 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+                0x0800fe6f        0x0 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
                                  0x1b (size before relaxing)
  .rodata._ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERjj.str1.1
-                0x0800fd03      0x1a9 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+                0x0800fe6f      0x1a9 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
                                  0x18 (size before relaxing)
- .rodata.Zero   0x0800feac        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_fmod.o)
+ .rodata.Zero   0x08010018        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_fmod.o)
  .rodata.npio2_hw
-                0x0800feb4       0x80 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+                0x08010020       0x80 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
  .rodata.two_over_pi
-                0x0800ff34      0x318 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
- .rodata.PIo2   0x0801024c       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x080100a0      0x318 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .rodata.PIo2   0x080103b8       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
  .rodata.init_jk
-                0x08010278        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+                0x080103e4        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
  .rodata._printf_float.str1.1
-                0x08010284        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
+                0x080103f0        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
                                  0x12 (size before relaxing)
  .rodata._printf_i.str1.1
-                0x08010284        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_i.o)
+                0x080103f0        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_i.o)
                                  0x22 (size before relaxing)
  .rodata._dtoa_r.str1.1
-                0x08010284        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-dtoa.o)
+                0x080103f0        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-dtoa.o)
                                  0x9f (size before relaxing)
  .rodata._Balloc.str1.1
-                0x08010284        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x080103f0        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
                                  0x80 (size before relaxing)
  .rodata.__multadd.str1.1
-                0x08010284        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x080103f0        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
                                  0x11 (size before relaxing)
- .rodata.p05.0  0x08010284        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+ .rodata.p05.0  0x080103f0        0xc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+ *fill*         0x080103fc        0x4 
  .rodata.__mprec_bigtens
-                0x08010290       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x08010290                __mprec_bigtens
+                0x08010400       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x08010400                __mprec_bigtens
  .rodata.__mprec_tens
-                0x080102b8       0xc8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
-                0x080102b8                __mprec_tens
+                0x08010428       0xc8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+                0x08010428                __mprec_tens
  .rodata._svfprintf_r.str1.1
-                0x08010380        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-svfprintf.o)
+                0x080104f0        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-svfprintf.o)
                                  0x11 (size before relaxing)
  .rodata._setlocale_r.str1.1
-                0x08010380        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-locale.o)
+                0x080104f0        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-locale.o)
                                   0x9 (size before relaxing)
  .rodata.str1.1
-                0x08010380        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-locale.o)
+                0x080104f0        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-locale.o)
                                   0x2 (size before relaxing)
  .rodata.__assert_func.str1.1
-                0x08010380        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-assert.o)
+                0x080104f0        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-assert.o)
                                  0x3d (size before relaxing)
  .rodata._ctype_
-                0x08010380      0x101 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-ctype_.o)
-                0x08010380                _ctype_
+                0x080104f0      0x101 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-ctype_.o)
+                0x080104f0                _ctype_
  .rodata._vfprintf_r.str1.1
-                0x08010481        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
+                0x080105f1        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
                                  0x11 (size before relaxing)
-                0x08010484                        . = ALIGN (0x4)
- *fill*         0x08010481        0x3 
+                0x080105f4                        . = ALIGN (0x4)
+ *fill*         0x080105f1        0x3 
 
-.ARM.extab      0x08010484        0x0
-                0x08010484                        . = ALIGN (0x4)
+.ARM.extab      0x080105f4        0x0
+                0x080105f4                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08010484                        . = ALIGN (0x4)
+                0x080105f4                        . = ALIGN (0x4)
 
-.ARM            0x08010484        0x8
-                0x08010484                        . = ALIGN (0x4)
-                0x08010484                        __exidx_start = .
+.ARM            0x080105f4        0x8
+                0x080105f4                        . = ALIGN (0x4)
+                0x080105f4                        __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x08010484        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memchr.o)
- .ARM.exidx     0x0801048c        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-strlen.o)
+ .ARM.exidx     0x080105f4        0x8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memchr.o)
+ .ARM.exidx     0x080105fc        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-strlen.o)
                                   0x8 (size before relaxing)
  .ARM.exidx.text.__udivmoddi4
-                0x0801048c        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x080105fc        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
                                   0x8 (size before relaxing)
-                0x0801048c                        __exidx_end = .
-                0x0801048c                        . = ALIGN (0x4)
+                0x080105fc                        __exidx_end = .
+                0x080105fc                        . = ALIGN (0x4)
 
-.preinit_array  0x0801048c        0x0
-                0x0801048c                        . = ALIGN (0x4)
-                0x0801048c                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x080105fc        0x0
+                0x080105fc                        . = ALIGN (0x4)
+                0x080105fc                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x0801048c                        PROVIDE (__preinit_array_end = .)
-                0x0801048c                        . = ALIGN (0x4)
+                0x080105fc                        PROVIDE (__preinit_array_end = .)
+                0x080105fc                        . = ALIGN (0x4)
 
-.init_array     0x0801048c        0xc
-                0x0801048c                        . = ALIGN (0x4)
-                0x0801048c                        PROVIDE (__init_array_start = .)
+.init_array     0x080105fc        0xc
+                0x080105fc                        . = ALIGN (0x4)
+                0x080105fc                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x0801048c        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
- .init_array    0x08010490        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .init_array    0x08010494        0x4 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
-                0x08010498                        PROVIDE (__init_array_end = .)
-                0x08010498                        . = ALIGN (0x4)
+ .init_array    0x080105fc        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .init_array    0x08010600        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+ .init_array    0x08010604        0x4 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x08010608                        PROVIDE (__init_array_end = .)
+                0x08010608                        . = ALIGN (0x4)
 
-.fini_array     0x08010498        0x4
-                0x08010498                        . = ALIGN (0x4)
+.fini_array     0x08010608        0x4
+                0x08010608                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08010498        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x08010608        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x0801049c                        . = ALIGN (0x4)
-                0x0801049c                        _sidata = LOADADDR (.data)
+                0x0801060c                        . = ALIGN (0x4)
+                0x0801060c                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x0801049c        0x0
- .rel.iplt      0x0801049c        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x0801060c        0x0
+ .rel.iplt      0x0801060c        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.data           0x20000000      0x350 load address 0x0801049c
+.data           0x20000000      0x350 load address 0x0801060c
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -9279,16 +9273,16 @@ LOAD C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../li
                 0x20000350                        . = ALIGN (0x4)
 
 .tm_clone_table
-                0x20000350        0x0 load address 0x080107ec
+                0x20000350        0x0 load address 0x0801095c
  .tm_clone_table
                 0x20000350        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  .tm_clone_table
                 0x20000350        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtend.o
 
-.igot.plt       0x20000350        0x0 load address 0x080107ec
+.igot.plt       0x20000350        0x0 load address 0x0801095c
  .igot.plt      0x20000350        0x0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.tdata          0x20000350        0x0 load address 0x080107ec
+.tdata          0x20000350        0x0 load address 0x0801095c
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x20000350                        . = ALIGN (0x4)
                 0x20000350                        _edata = .
@@ -9305,7 +9299,7 @@ LOAD C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../li
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x20000350        0x0 load address 0x080107ec
+.tbss           0x20000350        0x0 load address 0x0801095c
                 0x20000350                        _sbss = .
                 0x20000350                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -9322,7 +9316,7 @@ LOAD C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../li
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x20000350     0x1748 load address 0x080107ec
+.bss            0x20000350     0x1754 load address 0x0801095c
  *(.bss)
  *(.bss*)
  .bss.completed.1
@@ -9410,66 +9404,76 @@ LOAD C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../li
  .bss.run       0x200018a4        0x1 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
                 0x200018a4                run
  *fill*         0x200018a5        0x3 
- .bss.motor_velocity
+ .bss.goal_torque
                 0x200018a8        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
-                0x200018a8                motor_velocity
- .bss.motor_angle
+                0x200018a8                goal_torque
+ .bss.pendulum_velocity1
                 0x200018ac        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
-                0x200018ac                motor_angle
+                0x200018ac                pendulum_velocity1
+ .bss.pendulum_angle1
+                0x200018b0        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x200018b0                pendulum_angle1
+ .bss.motor_velocity
+                0x200018b4        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x200018b4                motor_velocity
+ .bss.motor_angle
+                0x200018b8        0x4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x200018b8                motor_angle
  .bss.pendulumEncoder1
-                0x200018b0       0x3c CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
-                0x200018b0                pendulumEncoder1
+                0x200018bc       0x3c CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x200018bc                pendulumEncoder1
  .bss.motorEncoder
-                0x200018ec       0x3c CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
-                0x200018ec                motorEncoder
+                0x200018f8       0x3c CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x200018f8                motorEncoder
  .bss._ZN12_GLOBAL__N_1L10msg_bufferE
-                0x20001928       0x18 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x20001934       0x18 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
  .bss._ZN12_GLOBAL__N_1L9last_tickE
-                0x20001940        0x4 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x2000194c        0x4 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
  .bss._ZN10pwm_output4htimE
-                0x20001944        0x4 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
-                0x20001944                pwm_output::htim
+                0x20001950        0x4 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+                0x20001950                pwm_output::htim
  .bss._ZN12_GLOBAL__N_1L13__new_handlerE
-                0x20001948        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_handler.o)
+                0x20001954        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_handler.o)
  .bss.__malloc_sbrk_start
-                0x2000194c        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
-                0x2000194c                __malloc_sbrk_start
+                0x20001958        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+                0x20001958                __malloc_sbrk_start
  .bss.__malloc_free_list
-                0x20001950        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
-                0x20001950                __malloc_free_list
- .bss.__sf      0x20001954      0x138 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
-                0x20001954                __sf
+                0x2000195c        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+                0x2000195c                __malloc_free_list
+ .bss.__sf      0x20001960      0x138 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                0x20001960                __sf
  .bss.__stdio_exit_handler
-                0x20001a8c        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
-                0x20001a8c                __stdio_exit_handler
- .bss.errno     0x20001a90        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
-                0x20001a90                errno
+                0x20001a98        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+                0x20001a98                __stdio_exit_handler
+ .bss.errno     0x20001a9c        0x4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+                0x20001a9c                errno
  .bss.__lock___malloc_recursive_mutex
-                0x20001a94        0x1 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
-                0x20001a94                __lock___malloc_recursive_mutex
+                0x20001aa0        0x1 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+                0x20001aa0                __lock___malloc_recursive_mutex
  .bss.__lock___sfp_recursive_mutex
-                0x20001a95        0x1 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
-                0x20001a95                __lock___sfp_recursive_mutex
+                0x20001aa1        0x1 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+                0x20001aa1                __lock___sfp_recursive_mutex
  *(COMMON)
-                0x20001a98                        . = ALIGN (0x4)
- *fill*         0x20001a96        0x2 
-                0x20001a98                        _ebss = .
-                0x20001a98                        __bss_end__ = _ebss
+                0x20001aa4                        . = ALIGN (0x4)
+ *fill*         0x20001aa2        0x2 
+                0x20001aa4                        _ebss = .
+                0x20001aa4                        __bss_end__ = _ebss
                 [!provide]                        PROVIDE (__bss_end = .)
                 [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
                 [!provide]                        PROVIDE (__bss_start = __tbss_start)
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x20001a98      0x600 load address 0x080107ec
-                0x20001a98                        . = ALIGN (0x8)
+                0x20001aa4      0x604 load address 0x0801095c
+                0x20001aa8                        . = ALIGN (0x8)
+ *fill*         0x20001aa4        0x4 
                 [!provide]                        PROVIDE (end = .)
-                0x20001a98                        PROVIDE (_end = .)
-                0x20001c98                        . = (. + _Min_Heap_Size)
- *fill*         0x20001a98      0x200 
-                0x20002098                        . = (. + _Min_Stack_Size)
- *fill*         0x20001c98      0x400 
-                0x20002098                        . = ALIGN (0x8)
+                0x20001aa8                        PROVIDE (_end = .)
+                0x20001ca8                        . = (. + _Min_Heap_Size)
+ *fill*         0x20001aa8      0x200 
+                0x200020a8                        . = (. + _Min_Stack_Size)
+ *fill*         0x20001ca8      0x400 
+                0x200020a8                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a:*(*)
@@ -9785,7 +9789,7 @@ LOAD linker stubs
  .comment       0x00000046        0x0 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
                                  0x47 (size before relaxing)
 
-.debug_info     0x00000000    0x2e01e
+.debug_info     0x00000000    0x2e0f1
  .debug_info    0x00000000      0x58e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_info    0x0000058e     0x166a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd.c.obj
  .debug_info    0x00001bf8      0x80a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd_ex.c.obj
@@ -9820,11 +9824,11 @@ LOAD linker stubs
  .debug_info    0x000253f9      0x186 CMakeFiles/firmware.dir/Core/Src/sysmem.c.obj
  .debug_info    0x0002557f      0x7af CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
  .debug_info    0x00025d2e       0x30 CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj
- .debug_info    0x00025d5e     0x16f3 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .debug_info    0x00027451     0x5df1 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
- .debug_info    0x0002d242      0xddc CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+ .debug_info    0x00025d5e     0x17bf CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+ .debug_info    0x0002751d     0x5df8 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+ .debug_info    0x0002d315      0xddc CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
 
-.debug_abbrev   0x00000000     0x68eb
+.debug_abbrev   0x00000000     0x6900
  .debug_abbrev  0x00000000      0x11a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_abbrev  0x0000011a      0x2b9 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd.c.obj
  .debug_abbrev  0x000003d3      0x228 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd_ex.c.obj
@@ -9859,9 +9863,9 @@ LOAD linker stubs
  .debug_abbrev  0x00005274       0xdc CMakeFiles/firmware.dir/Core/Src/sysmem.c.obj
  .debug_abbrev  0x00005350      0x20d CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
  .debug_abbrev  0x0000555d       0x24 CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj
- .debug_abbrev  0x00005581      0x4f4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .debug_abbrev  0x00005a75      0xa41 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
- .debug_abbrev  0x000064b6      0x435 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+ .debug_abbrev  0x00005581      0x4f5 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+ .debug_abbrev  0x00005a76      0xa55 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+ .debug_abbrev  0x000064cb      0x435 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
 
 .debug_aranges  0x00000000     0x1dc0
  .debug_aranges
@@ -9940,7 +9944,7 @@ LOAD linker stubs
                 0x00001d80       0x40 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
 
 .debug_rnglists
-                0x00000000     0x1a9c
+                0x00000000     0x1aa9
  .debug_rnglists
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_rnglists
@@ -10010,11 +10014,11 @@ LOAD linker stubs
  .debug_rnglists
                 0x00001903       0x19 CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj
  .debug_rnglists
-                0x0000191c       0x51 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x0000191c       0x5d CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
  .debug_rnglists
-                0x0000196d       0xd0 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x00001979       0xd1 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
  .debug_rnglists
-                0x00001a3d       0x5f CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+                0x00001a4a       0x5f CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
 
 .debug_macro    0x00000000    0x313e8
  .debug_macro   0x00000000      0x22a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
@@ -10251,7 +10255,7 @@ LOAD linker stubs
  .debug_macro   0x000307b5      0x6d7 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
  .debug_macro   0x00030e8c      0x55c CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
 
-.debug_line     0x00000000    0x2a99d
+.debug_line     0x00000000    0x2aabd
  .debug_line    0x00000000      0x890 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_line    0x00000890     0x13e9 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd.c.obj
  .debug_line    0x00001c79      0x9aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd_ex.c.obj
@@ -10286,9 +10290,9 @@ LOAD linker stubs
  .debug_line    0x00026481      0x363 CMakeFiles/firmware.dir/Core/Src/sysmem.c.obj
  .debug_line    0x000267e4      0x707 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
  .debug_line    0x00026eeb       0x7b CMakeFiles/firmware.dir/startup_stm32g431xx.s.obj
- .debug_line    0x00026f66     0x114c CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .debug_line    0x000280b2     0x1797 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
- .debug_line    0x00029849     0x1154 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+ .debug_line    0x00026f66     0x123f CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+ .debug_line    0x000281a5     0x17c4 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+ .debug_line    0x00029969     0x1154 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
 
 .debug_str      0x00000000    0xe5cbe
  .debug_str     0x00000000    0xe5cbe cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
@@ -10366,7 +10370,7 @@ LOAD linker stubs
  .debug_str     0x000e5cbe        0x0 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
                               0xd273d (size before relaxing)
 
-.debug_frame    0x00000000     0x9f24
+.debug_frame    0x00000000     0x9f60
  .debug_frame   0x00000000       0x58 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32g4xx.c.obj
  .debug_frame   0x00000058      0x56c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd.c.obj
  .debug_frame   0x000005c4      0x14c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd_ex.c.obj
@@ -10400,83 +10404,83 @@ LOAD linker stubs
  .debug_frame   0x0000713c      0x17c CMakeFiles/firmware.dir/Core/Src/stm32g4xx_hal_msp.c.obj
  .debug_frame   0x000072b8       0x28 CMakeFiles/firmware.dir/Core/Src/sysmem.c.obj
  .debug_frame   0x000072e0      0x190 CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
- .debug_frame   0x00007470       0xac CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
- .debug_frame   0x0000751c       0xa8 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
- .debug_frame   0x000075c4       0x6c CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
- .debug_frame   0x00007630       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(atexit_arm.o)
- .debug_frame   0x00007650     0x1210 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
- .debug_frame   0x00008860       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(del_op.o)
- .debug_frame   0x00008880       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_op.o)
- .debug_frame   0x000088a8      0x184 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(functexcept.o)
- .debug_frame   0x00008a2c       0x30 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_handler.o)
- .debug_frame   0x00008a5c       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_fmod.o)
- .debug_frame   0x00008aa4       0x34 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
- .debug_frame   0x00008ad8       0x34 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
- .debug_frame   0x00008b0c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
- .debug_frame   0x00008b2c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
- .debug_frame   0x00008b4c       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_fmod.o)
- .debug_frame   0x00008b78       0x38 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
- .debug_frame   0x00008bb0       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
- .debug_frame   0x00008bd0       0x5c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
- .debug_frame   0x00008c2c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
- .debug_frame   0x00008c4c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
- .debug_frame   0x00008c6c       0xac C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_addsubdf3.o)
- .debug_frame   0x00008d18       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixdfsi.o)
- .debug_frame   0x00008d3c       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
- .debug_frame   0x00008d68       0x44 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
- .debug_frame   0x00008dac       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-abort.o)
- .debug_frame   0x00008dd4       0x30 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-malloc.o)
- .debug_frame   0x00008e04       0x50 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
- .debug_frame   0x00008e54       0x30 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
- .debug_frame   0x00008e84       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-cxa_atexit.o)
- .debug_frame   0x00008eac       0x90 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
- .debug_frame   0x00008f3c       0x60 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_i.o)
- .debug_frame   0x00008f9c      0x144 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
- .debug_frame   0x000090e0       0x34 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
- .debug_frame   0x00009114       0x7c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-snprintf.o)
- .debug_frame   0x00009190       0x88 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
- .debug_frame   0x00009218       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memmove.o)
- .debug_frame   0x00009240       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
- .debug_frame   0x00009260       0xcc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signal.o)
- .debug_frame   0x0000932c       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-localeconv.o)
- .debug_frame   0x0000936c       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
- .debug_frame   0x00009398       0x38 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
- .debug_frame   0x000093d0       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
- .debug_frame   0x000093fc       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
- .debug_frame   0x00009428       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signalr.o)
- .debug_frame   0x00009464       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
- .debug_frame   0x00009490       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
- .debug_frame   0x000094bc       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
- .debug_frame   0x000094dc       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
- .debug_frame   0x00009508       0xb0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
- .debug_frame   0x000095b8       0x4c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memchr.o)
- .debug_frame   0x00009604       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memcpy-stub.o)
- .debug_frame   0x0000962c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-strlen.o)
- .debug_frame   0x0000964c       0x6c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-dtoa.o)
- .debug_frame   0x000096b8       0x38 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
- .debug_frame   0x000096f0      0x258 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
- .debug_frame   0x00009948       0x90 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-svfprintf.o)
- .debug_frame   0x000099d8       0x5c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
- .debug_frame   0x00009a34       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-locale.o)
- .debug_frame   0x00009a7c       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-assert.o)
- .debug_frame   0x00009abc       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-callocr.o)
- .debug_frame   0x00009ae8       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mbtowc_r.o)
- .debug_frame   0x00009b30       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reallocr.o)
- .debug_frame   0x00009b6c       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wctomb_r.o)
- .debug_frame   0x00009ba8       0x64 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fprintf.o)
- .debug_frame   0x00009c0c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-msizer.o)
- .debug_frame   0x00009c2c       0xa8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
- .debug_frame   0x00009cd4       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wbuf.o)
- .debug_frame   0x00009d14       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wsetup.o)
- .debug_frame   0x00009d40       0x58 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-makebuf.o)
- .debug_frame   0x00009d98       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fstatr.o)
- .debug_frame   0x00009dc4       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-isattyr.o)
- .debug_frame   0x00009df0       0x50 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_muldivdf3.o)
- .debug_frame   0x00009e40       0xc4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_cmpdf2.o)
- .debug_frame   0x00009f04       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_unorddf2.o)
+ .debug_frame   0x00007470       0xe4 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+ .debug_frame   0x00007554       0xac CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+ .debug_frame   0x00007600       0x6c CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+ .debug_frame   0x0000766c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(atexit_arm.o)
+ .debug_frame   0x0000768c     0x1210 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(string-inst.o)
+ .debug_frame   0x0000889c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(del_op.o)
+ .debug_frame   0x000088bc       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_op.o)
+ .debug_frame   0x000088e4      0x184 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(functexcept.o)
+ .debug_frame   0x00008a68       0x30 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libstdc++_nano.a(new_handler.o)
+ .debug_frame   0x00008a98       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-wf_fmod.o)
+ .debug_frame   0x00008ae0       0x34 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_cos.o)
+ .debug_frame   0x00008b14       0x34 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_sin.o)
+ .debug_frame   0x00008b48       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_cos.o)
+ .debug_frame   0x00008b68       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_sin.o)
+ .debug_frame   0x00008b88       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_fmod.o)
+ .debug_frame   0x00008bb4       0x38 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-ef_rem_pio2.o)
+ .debug_frame   0x00008bec       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_fabs.o)
+ .debug_frame   0x00008c0c       0x5c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-kf_rem_pio2.o)
+ .debug_frame   0x00008c68       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_scalbn.o)
+ .debug_frame   0x00008c88       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(libm_a-sf_floor.o)
+ .debug_frame   0x00008ca8       0xac C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_addsubdf3.o)
+ .debug_frame   0x00008d54       0x24 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_fixdfsi.o)
+ .debug_frame   0x00008d78       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x00008da4       0x44 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00008de8       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-abort.o)
+ .debug_frame   0x00008e10       0x30 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-malloc.o)
+ .debug_frame   0x00008e40       0x50 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00008e90       0x30 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00008ec0       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-cxa_atexit.o)
+ .debug_frame   0x00008ee8       0x90 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_float.o)
+ .debug_frame   0x00008f78       0x60 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_frame   0x00008fd8      0x144 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-findfp.o)
+ .debug_frame   0x0000911c       0x34 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00009150       0x7c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-snprintf.o)
+ .debug_frame   0x000091cc       0x88 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00009254       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memmove.o)
+ .debug_frame   0x0000927c       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x0000929c       0xcc C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signal.o)
+ .debug_frame   0x00009368       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-localeconv.o)
+ .debug_frame   0x000093a8       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-closer.o)
+ .debug_frame   0x000093d4       0x38 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reent.o)
+ .debug_frame   0x0000940c       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00009438       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-readr.o)
+ .debug_frame   0x00009464       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-signalr.o)
+ .debug_frame   0x000094a0       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x000094cc       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-writer.o)
+ .debug_frame   0x000094f8       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-errno.o)
+ .debug_frame   0x00009518       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-init.o)
+ .debug_frame   0x00009544       0xb0 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-lock.o)
+ .debug_frame   0x000095f4       0x4c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memchr.o)
+ .debug_frame   0x00009640       0x28 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-memcpy-stub.o)
+ .debug_frame   0x00009668       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-strlen.o)
+ .debug_frame   0x00009688       0x6c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-dtoa.o)
+ .debug_frame   0x000096f4       0x38 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-freer.o)
+ .debug_frame   0x0000972c      0x258 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mprec.o)
+ .debug_frame   0x00009984       0x90 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_frame   0x00009a14       0x5c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00009a70       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-locale.o)
+ .debug_frame   0x00009ab8       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-assert.o)
+ .debug_frame   0x00009af8       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-callocr.o)
+ .debug_frame   0x00009b24       0x48 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-mbtowc_r.o)
+ .debug_frame   0x00009b6c       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-reallocr.o)
+ .debug_frame   0x00009ba8       0x3c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wctomb_r.o)
+ .debug_frame   0x00009be4       0x64 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fprintf.o)
+ .debug_frame   0x00009c48       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-msizer.o)
+ .debug_frame   0x00009c68       0xa8 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-nano-vfprintf.o)
+ .debug_frame   0x00009d10       0x40 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wbuf.o)
+ .debug_frame   0x00009d50       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-wsetup.o)
+ .debug_frame   0x00009d7c       0x58 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-makebuf.o)
+ .debug_frame   0x00009dd4       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-fstatr.o)
+ .debug_frame   0x00009e00       0x2c C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(libc_a-isattyr.o)
+ .debug_frame   0x00009e2c       0x50 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_muldivdf3.o)
+ .debug_frame   0x00009e7c       0xc4 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_cmpdf2.o)
+ .debug_frame   0x00009f40       0x20 C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7e-m+fp/hard\libgcc.a(_arm_unorddf2.o)
 
 .debug_loclists
-                0x00000000     0x1f69
+                0x00000000     0x1e06
  .debug_loclists
                 0x00000000      0x288 CMakeFiles/firmware.dir/src/cpp/FOC.cpp.obj
  .debug_loclists
@@ -10494,11 +10498,11 @@ LOAD linker stubs
  .debug_loclists
                 0x00001513      0x2cd CMakeFiles/firmware.dir/Core/Src/syscalls.c.obj
  .debug_loclists
-                0x000017e0       0x29 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
+                0x000017e0       0x40 CMakeFiles/firmware.dir/src/cpp/Run.cpp.obj
  .debug_loclists
-                0x00001809      0x46a CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
+                0x00001820      0x2f0 CMakeFiles/firmware.dir/src/cpp/Logger.cpp.obj
  .debug_loclists
-                0x00001c73      0x2f6 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
+                0x00001b10      0x2f6 CMakeFiles/firmware.dir/src/cpp/pwm_output.cpp.obj
 
 .debug_line_str
                 0x00000000      0x2d8
