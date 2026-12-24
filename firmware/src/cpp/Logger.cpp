@@ -4,22 +4,32 @@
 #include <string>
 #include "Constants.h"
 
+extern "C" uint8_t UserRxBufferFS[APP_RX_DATA_SIZE];
+
 extern "C" int _write(int file, char *ptr, int len) //printf debugging 
 {
     CDC_Transmit_FS((uint8_t *)ptr, len);
     return len;
 }
-namespace // Keep these variables private to the file without making a class
+namespace // only within the class
 {
     uint32_t current_tick = 0;
     uint32_t last_tick = 0;    
     
     std::string msg_buffer = "";
+    std::string rx_buffer = "";
 }
 namespace Logger
 {
+    std::string rx_lines = "";
     void Service()
     {
+        if (UserRxBufferFS[0] != '\0')
+        {
+            rx_lines.append((char*)UserRxBufferFS, strnlen((char*)UserRxBufferFS, APP_RX_DATA_SIZE));
+            std::memset(UserRxBufferFS, 0, APP_RX_DATA_SIZE);
+        }
+
         current_tick = HAL_GetTick();
 
         if(current_tick - last_tick >= LOGGER_LOOP_TIME)

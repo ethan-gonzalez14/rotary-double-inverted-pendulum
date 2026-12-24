@@ -53,17 +53,11 @@ void MT6701::Service()
 
 void MT6701::CalculateRawAngle()
 {
-    //Read the most significant and least significant registers, storing them in index 0 and 1 of 'i2c_data'
-    //HAL_I2C_Mem_Read(hi2c, mt6701_ADDRESS, MSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[0], 1, 1);
-    //HAL_I2C_Mem_Read(hi2c, MT6701_ADDRESS, LSB_REG, I2C_MEMADD_SIZE_8BIT, &i2c_data[1], 1, 1);
-
-    //raw_mt6701_angle = (360.0 / 16384.0) * ((uint16_t)(i2c_data[0] << 6) | (uint16_t)(i2c_data[1] >> 2));
-    //Read SPI and calculate angle
     uint8_t tx[3] = {0, 0, 0};
     uint8_t rx[3] = {0};
 
     HAL_GPIO_WritePin(CHIP_SELECT.port, CHIP_SELECT.pin, GPIO_PIN_RESET);
-    __ASM volatile (".rept 150; nop; .endr;"); //wait at least 100ns
+    __ASM volatile (".rept 150; nop; .endr;"); //wait at least 150ns
     HAL_SPI_TransmitReceive(
         hspi,
         tx,

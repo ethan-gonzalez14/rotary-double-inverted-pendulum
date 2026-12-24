@@ -35,7 +35,11 @@ float pendulum_velocity1 = 0.0f;
 
 float goal_torque = 0.0f;
 
-bool run = false;
+// Dashboard & Control flags/variables
+
+bool can_run = false;
+bool button_can_run = false;
+bool enable_led = false;
 
 #ifdef __cplusplus
 }
