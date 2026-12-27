@@ -24,7 +24,7 @@ MT6701::MT6701(int encID)
     else if(encID == 2)
     {
         CHIP_SELECT = PENDULUM_ENC2_CS;
-        hspi = &hspi3;
+        hspi = &hspi1;
         LOOP_TIME = LQR_LOOP_TIME;
         ALPHA = PENDULUM_ALPHA;
         BETA = PENDULUM_BETA;

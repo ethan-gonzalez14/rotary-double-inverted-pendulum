@@ -11,6 +11,8 @@ extern "C" void InitRDIP(void)
     motorEncoder.Service();
     pendulumEncoder1.SetZeroOffset(PENDULUM1_OFFSET);
     pendulumEncoder1.Service();
+    pendulumEncoder2.SetZeroOffset(PENDULUM2_OFFSET);
+    pendulumEncoder2.Service();
 
     pwm_output::Init(&htim1);
     HAL_TIM_Base_Start_IT(&htim1);
@@ -35,9 +37,13 @@ extern "C" void RunRDIP(void)
     printVal(pendulum_angle1 * RAD2DEG);
     printVal("\nPendulum 1 Velocity:      ");
     printVal(pendulum_velocity1 * RAD2DEG);
-    printVal("\nMotor Angle:         ");
+    printVal("\nPendulum 2 Angle:         ");
+    printVal(pendulum_angle2 * RAD2DEG);
+    printVal("\nPendulum 2 Velocity:      ");
+    printVal(pendulum_velocity2 * RAD2DEG);
+    printVal("\nMotor Angle:              ");
     printVal(motor_angle * RAD2DEG);
-    printVal("\nMotor Velocity:      ");
+    printVal("\nMotor Velocity:           ");
     printVal(motor_velocity * RAD2DEG);
     printVal("\nCommanded Torque:         ");
     printVal(goal_torque);
@@ -57,6 +63,7 @@ void FOCLoop(void)
     goal_torque = (0.07161972f * motor_angle) + (0.89582747f * pendulum_angle1) + (0.04167855f * motor_velocity) + (0.08459775f * pendulum_velocity1);
 
     goal_torque = std::clamp(goal_torque, -0.5f, 0.5f);
+
     FOC::CalculatePhaseVoltage(goal_torque, motor_angle * RAD2DEG, motor_velocity * RAD2DEG);
 
     if(motorEncoder.GetUnwrappedAngle() < -80.0f || motorEncoder.GetUnwrappedAngle() > 80.0f || can_run == false) //if the motor is outside of bounds, stop it
@@ -71,9 +78,13 @@ void FOCLoop(void)
 void LQRLoop(void)
 {
     pendulumEncoder1.Service();
+    pendulumEncoder2.Service();
 
-    pendulum_angle1 = (-1.0) * pendulumEncoder1.GetUnwrappedAngle() * DEG2RAD;
-    pendulum_velocity1 = (-1.0) * pendulumEncoder1.GetVelocity() * DEG2RAD;
+    pendulum_angle1 = (-1.0f) * pendulumEncoder1.GetUnwrappedAngle() * DEG2RAD;
+    pendulum_velocity1 = (-1.0f) * pendulumEncoder1.GetVelocity() * DEG2RAD;
+
+    pendulum_angle2 = (-1.0f) * pendulumEncoder2.GetUnwrappedAngle() * DEG2RAD;
+    pendulum_velocity2 = (-1.0f) * pendulumEncoder2.GetVelocity() * DEG2RAD;
 
 }
 

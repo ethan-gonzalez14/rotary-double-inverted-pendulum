@@ -21,6 +21,7 @@ FIELDS = [
     ("Pendulum 1 Velocity", 1, 1),
     ("Pendulum 2 Angle", 2, 0),
     ("Pendulum 2 Velocity", 2, 1),
+    ("Commanded Torque", 3, 0, 2),
 ]
 
 
@@ -57,12 +58,12 @@ class RDIPWindow(QMainWindow):
             "background-color: #6b7f94; color: white; border-radius: 10px;"
             "padding: 12px; font-size: 16px; font-weight: bold;"
         )
-        for name, row, col in FIELDS:
+        for name, row, col, *colspan in FIELDS:
             box = QLabel(f"{name}\n0.0")
             box.setAlignment(Qt.AlignCenter)
             box.setMinimumSize(180, 90)
             box.setStyleSheet(box_style)
-            grid.addWidget(box, row, col)
+            grid.addWidget(box, row, col, 1, colspan[0] if colspan else 1)
             self.value_boxes[name] = box
         layout.addLayout(grid)
 
@@ -81,7 +82,7 @@ class RDIPWindow(QMainWindow):
         if self.ser:
             self.ser.write(b"\nSET_LED_ON\n")
             self.enabled.setText("ENABLED")
-            self.enabled.setStyleSheet("font-size: 20px; font-weight: bold; color: red;")
+            self.enabled.setStyleSheet("font-size: 20px; font-weight: bold; color: green;")
             
 
     def disable(self):
@@ -99,7 +100,7 @@ class RDIPWindow(QMainWindow):
                 self.status.setText("CONNECTED")
                 self.status.setStyleSheet("font-size: 20px; font-weight: bold; color: green;")
                 self.enabled.setText("ENABLED")
-                self.enabled.setStyleSheet("font-size: 20px; font-weight: bold; color: red;")
+                self.enabled.setStyleSheet("font-size: 20px; font-weight: bold; color: green;")
 
             text = self.ser.read(self.ser.in_waiting).decode(errors="ignore")
         except Exception:
@@ -107,7 +108,7 @@ class RDIPWindow(QMainWindow):
             self.status.setText("DISCONNECTED")
             self.status.setStyleSheet("font-size: 20px; font-weight: bold; color: red;")
             self.enabled.setText("DISABLED")
-            self.enabled.setStyleSheet("font-size: 20px; font-weight: bold; color: red;")
+            self.enabled.setStyleSheet("font-size: 20px; font-weight: bold; color: green;")
             return
 
         if not text:

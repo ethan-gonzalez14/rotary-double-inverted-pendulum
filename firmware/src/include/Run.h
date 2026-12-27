@@ -26,12 +26,16 @@ void LQRLoop(void);
 
 MT6701 motorEncoder(0);
 MT6701 pendulumEncoder1(1);
+MT6701 pendulumEncoder2(2);
 
 float motor_angle = 0.0f;
 float motor_velocity = 0.0f;
 
 float pendulum_angle1 = 0.0f;
 float pendulum_velocity1 = 0.0f;
+
+float pendulum_angle2 = 0.0f;
+float pendulum_velocity2 = 0.0f;
 
 float goal_torque = 0.0f;
 

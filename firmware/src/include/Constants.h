@@ -14,8 +14,8 @@ const float V_DC = 24.0f; // motor voltage
  */
 
 const float MOTOR_OFFSET = 133.3960f; // mechanical angle offset
-const float PENDULUM1_OFFSET = 297.794f - 180.0f; 
-const float PENDULUM2_OFFSET = 0.0f; 
+const float PENDULUM1_OFFSET = 297.794f - 180.0f - 0.0673f;
+const float PENDULUM2_OFFSET = 308.4082f - 1.604f + 1.25f; 
 
 const uint16_t LOGGER_LOOP_TIME = 20; // 20ms = 50hz loop
 const uint16_t MAX_LOGGER_BUFFER_SIZE = 512;
@@ -44,7 +44,7 @@ namespace GPIO
     //MT6701 encoder SPI Chip Select pins
     inline constexpr GPIOpin MOTOR_ENC_CS{GPIOB, GPIO_PIN_12};
     inline constexpr GPIOpin PENDULUM_ENC1_CS{GPIOA, GPIO_PIN_4};
-    inline constexpr GPIOpin PENDULUM_ENC2_CS{/*    choose pins    */};
+    inline constexpr GPIOpin PENDULUM_ENC2_CS{GPIOC, GPIO_PIN_12};
     //Motor pins
     //Input
     inline constexpr GPIOpin BTN{GPIOE, GPIO_PIN_2};
