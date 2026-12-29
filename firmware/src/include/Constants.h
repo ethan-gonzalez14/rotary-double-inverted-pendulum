@@ -14,8 +14,8 @@ const float V_DC = 24.0f; // motor voltage
  */
 
 const float MOTOR_OFFSET = 133.3960f; // mechanical angle offset
-const float PENDULUM1_OFFSET = 297.794f - 180.0f - 0.0673f;
-const float PENDULUM2_OFFSET = 308.4082f - 1.604f + 1.25f; 
+const float PENDULUM1_OFFSET = -115.3564f + 180.0f - 0.4174;
+const float PENDULUM2_OFFSET = 2.0215f -0.0659f; 
 
 const uint16_t LOGGER_LOOP_TIME = 20; // 20ms = 50hz loop
 const uint16_t MAX_LOGGER_BUFFER_SIZE = 512;

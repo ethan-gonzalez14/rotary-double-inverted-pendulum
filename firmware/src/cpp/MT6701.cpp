@@ -30,17 +30,18 @@ MT6701::MT6701(int encID)
         BETA = PENDULUM_BETA;
     }    
     
-    raw_mt6701_angle = 0.0;
-    zero_offset = 0.0;
-    unwrap_prev_angle = 0.0;
+    raw_mt6701_angle = 0.0f;
+    zero_offset = 0.0f;
 
-    unwrapped_mt6701_angle = 0.0;
-    wrapped_mt6701_angle = 0.0;
+    unwrap_prev_angle = 0.0f;
+    unwrapped_mt6701_angle = 0.0f;
+    
+    wrapped_mt6701_angle = 0.0f;
 
     
     //CalculateRawAngle();
-    angle_est = 0.0;
-    vel_est = 0.0;
+    angle_est = 0.0f;
+    vel_est = 0.0f;
 }
 
 void MT6701::Service()
@@ -87,7 +88,7 @@ void MT6701::CalculateUnwrappedAngle()
     float angle = GetWrappedAngle();
     unwrap_dtheta = angle - unwrap_prev_angle;
     unwrap_prev_angle = angle;
-    if(unwrap_dtheta > 180.0f)
+    if(unwrap_dtheta >= 180.0f)
     {
         unwrap_dtheta -= 360.0f;
     }

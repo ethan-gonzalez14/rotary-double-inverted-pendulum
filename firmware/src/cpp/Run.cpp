@@ -59,8 +59,10 @@ void FOCLoop(void)
     
     motor_angle = motorEncoder.GetUnwrappedAngle() * DEG2RAD;
     motor_velocity = motorEncoder.GetVelocity() * DEG2RAD;
-
-    goal_torque = (0.07161972f * motor_angle) + (0.89582747f * pendulum_angle1) + (0.04167855f * motor_velocity) + (0.08459775f * pendulum_velocity1);
+    
+    
+    //goal_torque = (0.05413942f * motor_angle) + (0.83367477f * pendulum_angle1) + (0.04069083f * motor_velocity) + (0.08122234f * pendulum_velocity1);
+    goal_torque = (-0.01653987f * motor_angle) + (-1.04864097f * pendulum_angle1) + (-4.36726521f * pendulum_angle2) + (-0.03929778f * motor_velocity) + (-0.4522498f * pendulum_velocity1) + (-0.56301116f * pendulum_velocity2);
 
     goal_torque = std::clamp(goal_torque, -0.5f, 0.5f);
 

@@ -8,9 +8,12 @@ using namespace GPIO;
 static const float FOC_LOOP_TIME = 0.00004f; // 40us = 25kHz loop
 static const float MOTOR_ALPHA = 0.0248f; 
 static const float MOTOR_BETA = 0.000156f;
-static const float LQR_LOOP_TIME = 0.001f; // 1ms = 1kHz loop
-static const float PENDULUM_ALPHA = 0.31408f;
-static const float PENDULUM_BETA = 0.029514f;
+// static const float LQR_LOOP_TIME = 0.001f; // 1ms = 1kHz loop
+// static const float PENDULUM_ALPHA = 0.31408f;
+// static const float PENDULUM_BETA = 0.029514f;
+static const float LQR_LOOP_TIME  = 0.001f;      // 1ms = 1kHz loop
+static const float PENDULUM_ALPHA = 0.11625f;    // ~10 Hz critically damped (r = 0.94008)
+static const float PENDULUM_BETA  = 0.00359f;
 
 extern "C" {
     extern SPI_HandleTypeDef hspi1;
