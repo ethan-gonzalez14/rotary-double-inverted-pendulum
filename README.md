@@ -4,11 +4,20 @@
 
 **Work in progress**
 
+## Repository Structure
+
+- [`firmware/src/cpp/`](firmware/src/cpp) and [`firmware/src/include/`](firmware/src/include) — C++ firmware source code.
+- [`hardware/pcb/`](hardware/pcb) — PCB schematic images
+- [`hardware/cad/`](hardware/cad) — 3D CAD files
+- [`media/`](media/) — images and videos of designs and working demonstrations.
+- [`README.md`](README.md) — project overview and development status.
+
 ## Overview
 
 A rotary double inverted pendulum is a system consisting of two connected pendulums that must be balanced in an upright position using a rotating motor-driven arm. This project involves custom PCB design, magnetic position sensing, motor control, and control theory to stabilize 2 pendulums.
 
 ## Current Project Status
+
 So far, stabilization of a single pendulum has been achieved. 
 
 ![Single Pendulum Stabilization](media/RDIP_single-pendulum-stabilization.gif)
@@ -52,11 +61,3 @@ All 3D printed parts were designed in SolidWorks.
 - **Rotary arm assembly:** Houses the magnet for the motor's encoder and connects to the first pendulum joint.
 - **Pendulum joints:** Two custom housings, each containing an encoder PCB, a shafts attached to a diametric magnet, and two ball bearing.
 - **Link attachments:** Connection from the aluminum pendulum links to their encoder shaft.
-
-## Repository Structure
-
-- `firmware/` — All STM32 firmware source code, configuration, and build files.
-- `firmware/src/` — C++ classes for field-oriented control, encoder communication, feedback stabilization, and logging.
-- `hardware/` — Hardware documentation, CAD files, and circuit schematics.
-- `media/` — Images and videos of designs and working demonstrations.
-- `README.md` — Project overview and development status.
